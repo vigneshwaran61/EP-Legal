@@ -1,0 +1,1686 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="LOT_UPLOAD">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DocumentType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="LotNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="LotUserCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="LotYear" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FileExtension" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FilePath" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="LOT_UPLOADResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="LOT_UPLOADResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfString">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="string" nillable="true" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="BATCH_UPLOAD">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DocumentType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchUserCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="LotNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FileExtension" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FilePath" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BATCH_UPLOADResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BATCH_UPLOADResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BATCH_ALLOCATION_UPLOAD">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DocumentType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchAllocationNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchAllocationUserCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="LotNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorSubGLCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FileExtension" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FilePath" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VendorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="IsContractFlag" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BATCH_ALLOCATION_UPLOADResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BATCH_ALLOCATION_UPLOADResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RECALL_NOTICE_UPLOAD">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DocumentType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ContractNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="StageCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorSubGLCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="LotNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchAllocationNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FileExtension" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FilePath" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VendorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="IsContractFlag" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RECALL_NOTICE_UPLOADResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="RECALL_NOTICE_UPLOADResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SECTION21_NOTICE_UPLOAD">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DocumentType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ContractNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="StageCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorSubGLCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="LotNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchAllocationNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FileExtension" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FilePath" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VendorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="IsContractFlag" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SECTION21_NOTICE_UPLOADResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SECTION21_NOTICE_UPLOADResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ARBITRATOR_NOTICE_UPLOAD">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DocumentType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ContractNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="StageCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorSubGLCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="LotNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchAllocationNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FileExtension" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FilePath" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VendorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="IsContractFlag" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ARBITRATOR_NOTICE_UPLOADResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ARBITRATOR_NOTICE_UPLOADResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SECOND_HEARING_UPLOAD">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DocumentType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ContractNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="StageCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorSubGLCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="LotNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchAllocationNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FileExtension" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FilePath" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VendorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="IsContractFlag" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SECOND_HEARING_UPLOADResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SECOND_HEARING_UPLOADResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="THIRD_HEARING_UPLOAD">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DocumentType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ContractNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="StageCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorSubGLCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="LotNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchAllocationNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FileExtension" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FilePath" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VendorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="IsContractFlag" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="THIRD_HEARING_UPLOADResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="THIRD_HEARING_UPLOADResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="AWARD_PASSED_UPLOAD">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DocumentType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ContractNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="StageCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorSubGLCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="LotNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchAllocationNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FileExtension" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FilePath" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VendorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="IsContractFlag" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="AWARD_PASSED_UPLOADResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="AWARD_PASSED_UPLOADResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="REARBITRATION_UPLOAD">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DocumentType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ContractNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorSubGLCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FileExtension" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FilePath" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VendorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="IsContractFlag" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="REARBITRATION_UPLOADResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="REARBITRATION_UPLOADResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FULLY_SETTLED_UPLOAD">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DocumentType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ContractNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="StageCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorSubGLCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="LotNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchAllocationNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FileExtension" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FilePath" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VendorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="IsContractFlag" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FULLY_SETTLED_UPLOADResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FULLY_SETTLED_UPLOADResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="STATEMENT_UPLOAD">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DocumentType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorSubGLCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="LotNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchAllocationNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="StatementNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FileExtension" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FilePath" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VendorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="IsContractFlag" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="STATEMENT_UPLOADResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="STATEMENT_UPLOADResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="INVOICE_UPLOAD">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DocumentType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorSubGLCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="LotNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="BatchAllocationNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="StatementNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="InvoiceNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FileExtension" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FilePath" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VendorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="IsContractFlag" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="INVOICE_UPLOADResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="INVOICE_UPLOADResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CASE_STAGE_UPLOAD">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="username" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="documentType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ArbitratorSubGLCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="StageUserCode" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fileExtension" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="filePath" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CASE_STAGE_UPLOADResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CASE_STAGE_UPLOADResult" type="tns:ArrayOfString" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DOCUMENT_DOWNLOAD">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DocumentID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="UserName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DOCUMENT_DOWNLOADResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DOCUMENT_DOWNLOADResult" type="tns:ArrayOfAnyType" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="ArrayOfAnyType">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="anyType" nillable="true" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="ArrayOfString" nillable="true" type="tns:ArrayOfString" />
+      <s:element name="ArrayOfAnyType" nillable="true" type="tns:ArrayOfAnyType" />
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="LOT_UPLOADSoapIn">
+    <wsdl:part name="parameters" element="tns:LOT_UPLOAD" />
+  </wsdl:message>
+  <wsdl:message name="LOT_UPLOADSoapOut">
+    <wsdl:part name="parameters" element="tns:LOT_UPLOADResponse" />
+  </wsdl:message>
+  <wsdl:message name="BATCH_UPLOADSoapIn">
+    <wsdl:part name="parameters" element="tns:BATCH_UPLOAD" />
+  </wsdl:message>
+  <wsdl:message name="BATCH_UPLOADSoapOut">
+    <wsdl:part name="parameters" element="tns:BATCH_UPLOADResponse" />
+  </wsdl:message>
+  <wsdl:message name="BATCH_ALLOCATION_UPLOADSoapIn">
+    <wsdl:part name="parameters" element="tns:BATCH_ALLOCATION_UPLOAD" />
+  </wsdl:message>
+  <wsdl:message name="BATCH_ALLOCATION_UPLOADSoapOut">
+    <wsdl:part name="parameters" element="tns:BATCH_ALLOCATION_UPLOADResponse" />
+  </wsdl:message>
+  <wsdl:message name="RECALL_NOTICE_UPLOADSoapIn">
+    <wsdl:part name="parameters" element="tns:RECALL_NOTICE_UPLOAD" />
+  </wsdl:message>
+  <wsdl:message name="RECALL_NOTICE_UPLOADSoapOut">
+    <wsdl:part name="parameters" element="tns:RECALL_NOTICE_UPLOADResponse" />
+  </wsdl:message>
+  <wsdl:message name="SECTION21_NOTICE_UPLOADSoapIn">
+    <wsdl:part name="parameters" element="tns:SECTION21_NOTICE_UPLOAD" />
+  </wsdl:message>
+  <wsdl:message name="SECTION21_NOTICE_UPLOADSoapOut">
+    <wsdl:part name="parameters" element="tns:SECTION21_NOTICE_UPLOADResponse" />
+  </wsdl:message>
+  <wsdl:message name="ARBITRATOR_NOTICE_UPLOADSoapIn">
+    <wsdl:part name="parameters" element="tns:ARBITRATOR_NOTICE_UPLOAD" />
+  </wsdl:message>
+  <wsdl:message name="ARBITRATOR_NOTICE_UPLOADSoapOut">
+    <wsdl:part name="parameters" element="tns:ARBITRATOR_NOTICE_UPLOADResponse" />
+  </wsdl:message>
+  <wsdl:message name="SECOND_HEARING_UPLOADSoapIn">
+    <wsdl:part name="parameters" element="tns:SECOND_HEARING_UPLOAD" />
+  </wsdl:message>
+  <wsdl:message name="SECOND_HEARING_UPLOADSoapOut">
+    <wsdl:part name="parameters" element="tns:SECOND_HEARING_UPLOADResponse" />
+  </wsdl:message>
+  <wsdl:message name="THIRD_HEARING_UPLOADSoapIn">
+    <wsdl:part name="parameters" element="tns:THIRD_HEARING_UPLOAD" />
+  </wsdl:message>
+  <wsdl:message name="THIRD_HEARING_UPLOADSoapOut">
+    <wsdl:part name="parameters" element="tns:THIRD_HEARING_UPLOADResponse" />
+  </wsdl:message>
+  <wsdl:message name="AWARD_PASSED_UPLOADSoapIn">
+    <wsdl:part name="parameters" element="tns:AWARD_PASSED_UPLOAD" />
+  </wsdl:message>
+  <wsdl:message name="AWARD_PASSED_UPLOADSoapOut">
+    <wsdl:part name="parameters" element="tns:AWARD_PASSED_UPLOADResponse" />
+  </wsdl:message>
+  <wsdl:message name="REARBITRATION_UPLOADSoapIn">
+    <wsdl:part name="parameters" element="tns:REARBITRATION_UPLOAD" />
+  </wsdl:message>
+  <wsdl:message name="REARBITRATION_UPLOADSoapOut">
+    <wsdl:part name="parameters" element="tns:REARBITRATION_UPLOADResponse" />
+  </wsdl:message>
+  <wsdl:message name="FULLY_SETTLED_UPLOADSoapIn">
+    <wsdl:part name="parameters" element="tns:FULLY_SETTLED_UPLOAD" />
+  </wsdl:message>
+  <wsdl:message name="FULLY_SETTLED_UPLOADSoapOut">
+    <wsdl:part name="parameters" element="tns:FULLY_SETTLED_UPLOADResponse" />
+  </wsdl:message>
+  <wsdl:message name="STATEMENT_UPLOADSoapIn">
+    <wsdl:part name="parameters" element="tns:STATEMENT_UPLOAD" />
+  </wsdl:message>
+  <wsdl:message name="STATEMENT_UPLOADSoapOut">
+    <wsdl:part name="parameters" element="tns:STATEMENT_UPLOADResponse" />
+  </wsdl:message>
+  <wsdl:message name="INVOICE_UPLOADSoapIn">
+    <wsdl:part name="parameters" element="tns:INVOICE_UPLOAD" />
+  </wsdl:message>
+  <wsdl:message name="INVOICE_UPLOADSoapOut">
+    <wsdl:part name="parameters" element="tns:INVOICE_UPLOADResponse" />
+  </wsdl:message>
+  <wsdl:message name="CASE_STAGE_UPLOADSoapIn">
+    <wsdl:part name="parameters" element="tns:CASE_STAGE_UPLOAD" />
+  </wsdl:message>
+  <wsdl:message name="CASE_STAGE_UPLOADSoapOut">
+    <wsdl:part name="parameters" element="tns:CASE_STAGE_UPLOADResponse" />
+  </wsdl:message>
+  <wsdl:message name="DOCUMENT_DOWNLOADSoapIn">
+    <wsdl:part name="parameters" element="tns:DOCUMENT_DOWNLOAD" />
+  </wsdl:message>
+  <wsdl:message name="DOCUMENT_DOWNLOADSoapOut">
+    <wsdl:part name="parameters" element="tns:DOCUMENT_DOWNLOADResponse" />
+  </wsdl:message>
+  <wsdl:message name="LOT_UPLOADHttpGetIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="LotUserCode" type="s:string" />
+    <wsdl:part name="LotYear" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="LOT_UPLOADHttpGetOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="BATCH_UPLOADHttpGetIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchUserCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="BATCH_UPLOADHttpGetOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="BATCH_ALLOCATION_UPLOADHttpGetIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="BatchAllocationUserCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="BATCH_ALLOCATION_UPLOADHttpGetOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="RECALL_NOTICE_UPLOADHttpGetIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ContractNo" type="s:string" />
+    <wsdl:part name="StageCode" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="RECALL_NOTICE_UPLOADHttpGetOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="SECTION21_NOTICE_UPLOADHttpGetIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ContractNo" type="s:string" />
+    <wsdl:part name="StageCode" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="SECTION21_NOTICE_UPLOADHttpGetOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="ARBITRATOR_NOTICE_UPLOADHttpGetIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ContractNo" type="s:string" />
+    <wsdl:part name="StageCode" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="ARBITRATOR_NOTICE_UPLOADHttpGetOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="SECOND_HEARING_UPLOADHttpGetIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ContractNo" type="s:string" />
+    <wsdl:part name="StageCode" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="SECOND_HEARING_UPLOADHttpGetOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="THIRD_HEARING_UPLOADHttpGetIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ContractNo" type="s:string" />
+    <wsdl:part name="StageCode" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="THIRD_HEARING_UPLOADHttpGetOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="AWARD_PASSED_UPLOADHttpGetIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ContractNo" type="s:string" />
+    <wsdl:part name="StageCode" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="AWARD_PASSED_UPLOADHttpGetOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="REARBITRATION_UPLOADHttpGetIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ContractNo" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="REARBITRATION_UPLOADHttpGetOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="FULLY_SETTLED_UPLOADHttpGetIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ContractNo" type="s:string" />
+    <wsdl:part name="StageCode" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="FULLY_SETTLED_UPLOADHttpGetOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="STATEMENT_UPLOADHttpGetIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="StatementNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="STATEMENT_UPLOADHttpGetOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="INVOICE_UPLOADHttpGetIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="StatementNo" type="s:string" />
+    <wsdl:part name="InvoiceNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="INVOICE_UPLOADHttpGetOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="CASE_STAGE_UPLOADHttpGetIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="documentType" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="StageUserCode" type="s:string" />
+    <wsdl:part name="fileExtension" type="s:string" />
+    <wsdl:part name="filePath" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="CASE_STAGE_UPLOADHttpGetOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="DOCUMENT_DOWNLOADHttpGetIn">
+    <wsdl:part name="DocumentID" type="s:string" />
+    <wsdl:part name="UserName" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="DOCUMENT_DOWNLOADHttpGetOut">
+    <wsdl:part name="Body" element="tns:ArrayOfAnyType" />
+  </wsdl:message>
+  <wsdl:message name="LOT_UPLOADHttpPostIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="LotUserCode" type="s:string" />
+    <wsdl:part name="LotYear" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="LOT_UPLOADHttpPostOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="BATCH_UPLOADHttpPostIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchUserCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="BATCH_UPLOADHttpPostOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="BATCH_ALLOCATION_UPLOADHttpPostIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="BatchAllocationUserCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="BATCH_ALLOCATION_UPLOADHttpPostOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="RECALL_NOTICE_UPLOADHttpPostIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ContractNo" type="s:string" />
+    <wsdl:part name="StageCode" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="RECALL_NOTICE_UPLOADHttpPostOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="SECTION21_NOTICE_UPLOADHttpPostIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ContractNo" type="s:string" />
+    <wsdl:part name="StageCode" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="SECTION21_NOTICE_UPLOADHttpPostOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="ARBITRATOR_NOTICE_UPLOADHttpPostIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ContractNo" type="s:string" />
+    <wsdl:part name="StageCode" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="ARBITRATOR_NOTICE_UPLOADHttpPostOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="SECOND_HEARING_UPLOADHttpPostIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ContractNo" type="s:string" />
+    <wsdl:part name="StageCode" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="SECOND_HEARING_UPLOADHttpPostOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="THIRD_HEARING_UPLOADHttpPostIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ContractNo" type="s:string" />
+    <wsdl:part name="StageCode" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="THIRD_HEARING_UPLOADHttpPostOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="AWARD_PASSED_UPLOADHttpPostIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ContractNo" type="s:string" />
+    <wsdl:part name="StageCode" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="AWARD_PASSED_UPLOADHttpPostOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="REARBITRATION_UPLOADHttpPostIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ContractNo" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="REARBITRATION_UPLOADHttpPostOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="FULLY_SETTLED_UPLOADHttpPostIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ContractNo" type="s:string" />
+    <wsdl:part name="StageCode" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="FULLY_SETTLED_UPLOADHttpPostOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="STATEMENT_UPLOADHttpPostIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="StatementNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="STATEMENT_UPLOADHttpPostOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="INVOICE_UPLOADHttpPostIn">
+    <wsdl:part name="Username" type="s:string" />
+    <wsdl:part name="DocumentType" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="LotNo" type="s:string" />
+    <wsdl:part name="BatchNo" type="s:string" />
+    <wsdl:part name="BatchAllocationNo" type="s:string" />
+    <wsdl:part name="StatementNo" type="s:string" />
+    <wsdl:part name="InvoiceNo" type="s:string" />
+    <wsdl:part name="FileExtension" type="s:string" />
+    <wsdl:part name="FilePath" type="s:string" />
+    <wsdl:part name="VendorCode" type="s:string" />
+    <wsdl:part name="IsContractFlag" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="INVOICE_UPLOADHttpPostOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="CASE_STAGE_UPLOADHttpPostIn">
+    <wsdl:part name="username" type="s:string" />
+    <wsdl:part name="documentType" type="s:string" />
+    <wsdl:part name="ArbitratorCode" type="s:string" />
+    <wsdl:part name="ArbitratorSubGLCode" type="s:string" />
+    <wsdl:part name="StageUserCode" type="s:string" />
+    <wsdl:part name="fileExtension" type="s:string" />
+    <wsdl:part name="filePath" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="CASE_STAGE_UPLOADHttpPostOut">
+    <wsdl:part name="Body" element="tns:ArrayOfString" />
+  </wsdl:message>
+  <wsdl:message name="DOCUMENT_DOWNLOADHttpPostIn">
+    <wsdl:part name="DocumentID" type="s:string" />
+    <wsdl:part name="UserName" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="DOCUMENT_DOWNLOADHttpPostOut">
+    <wsdl:part name="Body" element="tns:ArrayOfAnyType" />
+  </wsdl:message>
+  <wsdl:portType name="WebServiceSoap">
+    <wsdl:operation name="LOT_UPLOAD">
+      <wsdl:input message="tns:LOT_UPLOADSoapIn" />
+      <wsdl:output message="tns:LOT_UPLOADSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BATCH_UPLOAD">
+      <wsdl:input message="tns:BATCH_UPLOADSoapIn" />
+      <wsdl:output message="tns:BATCH_UPLOADSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BATCH_ALLOCATION_UPLOAD">
+      <wsdl:input message="tns:BATCH_ALLOCATION_UPLOADSoapIn" />
+      <wsdl:output message="tns:BATCH_ALLOCATION_UPLOADSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RECALL_NOTICE_UPLOAD">
+      <wsdl:input message="tns:RECALL_NOTICE_UPLOADSoapIn" />
+      <wsdl:output message="tns:RECALL_NOTICE_UPLOADSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SECTION21_NOTICE_UPLOAD">
+      <wsdl:input message="tns:SECTION21_NOTICE_UPLOADSoapIn" />
+      <wsdl:output message="tns:SECTION21_NOTICE_UPLOADSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ARBITRATOR_NOTICE_UPLOAD">
+      <wsdl:input message="tns:ARBITRATOR_NOTICE_UPLOADSoapIn" />
+      <wsdl:output message="tns:ARBITRATOR_NOTICE_UPLOADSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SECOND_HEARING_UPLOAD">
+      <wsdl:input message="tns:SECOND_HEARING_UPLOADSoapIn" />
+      <wsdl:output message="tns:SECOND_HEARING_UPLOADSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="THIRD_HEARING_UPLOAD">
+      <wsdl:input message="tns:THIRD_HEARING_UPLOADSoapIn" />
+      <wsdl:output message="tns:THIRD_HEARING_UPLOADSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="AWARD_PASSED_UPLOAD">
+      <wsdl:input message="tns:AWARD_PASSED_UPLOADSoapIn" />
+      <wsdl:output message="tns:AWARD_PASSED_UPLOADSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="REARBITRATION_UPLOAD">
+      <wsdl:input message="tns:REARBITRATION_UPLOADSoapIn" />
+      <wsdl:output message="tns:REARBITRATION_UPLOADSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FULLY_SETTLED_UPLOAD">
+      <wsdl:input message="tns:FULLY_SETTLED_UPLOADSoapIn" />
+      <wsdl:output message="tns:FULLY_SETTLED_UPLOADSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="STATEMENT_UPLOAD">
+      <wsdl:input message="tns:STATEMENT_UPLOADSoapIn" />
+      <wsdl:output message="tns:STATEMENT_UPLOADSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="INVOICE_UPLOAD">
+      <wsdl:input message="tns:INVOICE_UPLOADSoapIn" />
+      <wsdl:output message="tns:INVOICE_UPLOADSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CASE_STAGE_UPLOAD">
+      <wsdl:input message="tns:CASE_STAGE_UPLOADSoapIn" />
+      <wsdl:output message="tns:CASE_STAGE_UPLOADSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DOCUMENT_DOWNLOAD">
+      <wsdl:input message="tns:DOCUMENT_DOWNLOADSoapIn" />
+      <wsdl:output message="tns:DOCUMENT_DOWNLOADSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="WebServiceHttpGet">
+    <wsdl:operation name="LOT_UPLOAD">
+      <wsdl:input message="tns:LOT_UPLOADHttpGetIn" />
+      <wsdl:output message="tns:LOT_UPLOADHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BATCH_UPLOAD">
+      <wsdl:input message="tns:BATCH_UPLOADHttpGetIn" />
+      <wsdl:output message="tns:BATCH_UPLOADHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BATCH_ALLOCATION_UPLOAD">
+      <wsdl:input message="tns:BATCH_ALLOCATION_UPLOADHttpGetIn" />
+      <wsdl:output message="tns:BATCH_ALLOCATION_UPLOADHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RECALL_NOTICE_UPLOAD">
+      <wsdl:input message="tns:RECALL_NOTICE_UPLOADHttpGetIn" />
+      <wsdl:output message="tns:RECALL_NOTICE_UPLOADHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SECTION21_NOTICE_UPLOAD">
+      <wsdl:input message="tns:SECTION21_NOTICE_UPLOADHttpGetIn" />
+      <wsdl:output message="tns:SECTION21_NOTICE_UPLOADHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ARBITRATOR_NOTICE_UPLOAD">
+      <wsdl:input message="tns:ARBITRATOR_NOTICE_UPLOADHttpGetIn" />
+      <wsdl:output message="tns:ARBITRATOR_NOTICE_UPLOADHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SECOND_HEARING_UPLOAD">
+      <wsdl:input message="tns:SECOND_HEARING_UPLOADHttpGetIn" />
+      <wsdl:output message="tns:SECOND_HEARING_UPLOADHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="THIRD_HEARING_UPLOAD">
+      <wsdl:input message="tns:THIRD_HEARING_UPLOADHttpGetIn" />
+      <wsdl:output message="tns:THIRD_HEARING_UPLOADHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="AWARD_PASSED_UPLOAD">
+      <wsdl:input message="tns:AWARD_PASSED_UPLOADHttpGetIn" />
+      <wsdl:output message="tns:AWARD_PASSED_UPLOADHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="REARBITRATION_UPLOAD">
+      <wsdl:input message="tns:REARBITRATION_UPLOADHttpGetIn" />
+      <wsdl:output message="tns:REARBITRATION_UPLOADHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FULLY_SETTLED_UPLOAD">
+      <wsdl:input message="tns:FULLY_SETTLED_UPLOADHttpGetIn" />
+      <wsdl:output message="tns:FULLY_SETTLED_UPLOADHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="STATEMENT_UPLOAD">
+      <wsdl:input message="tns:STATEMENT_UPLOADHttpGetIn" />
+      <wsdl:output message="tns:STATEMENT_UPLOADHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="INVOICE_UPLOAD">
+      <wsdl:input message="tns:INVOICE_UPLOADHttpGetIn" />
+      <wsdl:output message="tns:INVOICE_UPLOADHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CASE_STAGE_UPLOAD">
+      <wsdl:input message="tns:CASE_STAGE_UPLOADHttpGetIn" />
+      <wsdl:output message="tns:CASE_STAGE_UPLOADHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DOCUMENT_DOWNLOAD">
+      <wsdl:input message="tns:DOCUMENT_DOWNLOADHttpGetIn" />
+      <wsdl:output message="tns:DOCUMENT_DOWNLOADHttpGetOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="WebServiceHttpPost">
+    <wsdl:operation name="LOT_UPLOAD">
+      <wsdl:input message="tns:LOT_UPLOADHttpPostIn" />
+      <wsdl:output message="tns:LOT_UPLOADHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BATCH_UPLOAD">
+      <wsdl:input message="tns:BATCH_UPLOADHttpPostIn" />
+      <wsdl:output message="tns:BATCH_UPLOADHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BATCH_ALLOCATION_UPLOAD">
+      <wsdl:input message="tns:BATCH_ALLOCATION_UPLOADHttpPostIn" />
+      <wsdl:output message="tns:BATCH_ALLOCATION_UPLOADHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RECALL_NOTICE_UPLOAD">
+      <wsdl:input message="tns:RECALL_NOTICE_UPLOADHttpPostIn" />
+      <wsdl:output message="tns:RECALL_NOTICE_UPLOADHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SECTION21_NOTICE_UPLOAD">
+      <wsdl:input message="tns:SECTION21_NOTICE_UPLOADHttpPostIn" />
+      <wsdl:output message="tns:SECTION21_NOTICE_UPLOADHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ARBITRATOR_NOTICE_UPLOAD">
+      <wsdl:input message="tns:ARBITRATOR_NOTICE_UPLOADHttpPostIn" />
+      <wsdl:output message="tns:ARBITRATOR_NOTICE_UPLOADHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SECOND_HEARING_UPLOAD">
+      <wsdl:input message="tns:SECOND_HEARING_UPLOADHttpPostIn" />
+      <wsdl:output message="tns:SECOND_HEARING_UPLOADHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="THIRD_HEARING_UPLOAD">
+      <wsdl:input message="tns:THIRD_HEARING_UPLOADHttpPostIn" />
+      <wsdl:output message="tns:THIRD_HEARING_UPLOADHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="AWARD_PASSED_UPLOAD">
+      <wsdl:input message="tns:AWARD_PASSED_UPLOADHttpPostIn" />
+      <wsdl:output message="tns:AWARD_PASSED_UPLOADHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="REARBITRATION_UPLOAD">
+      <wsdl:input message="tns:REARBITRATION_UPLOADHttpPostIn" />
+      <wsdl:output message="tns:REARBITRATION_UPLOADHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FULLY_SETTLED_UPLOAD">
+      <wsdl:input message="tns:FULLY_SETTLED_UPLOADHttpPostIn" />
+      <wsdl:output message="tns:FULLY_SETTLED_UPLOADHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="STATEMENT_UPLOAD">
+      <wsdl:input message="tns:STATEMENT_UPLOADHttpPostIn" />
+      <wsdl:output message="tns:STATEMENT_UPLOADHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="INVOICE_UPLOAD">
+      <wsdl:input message="tns:INVOICE_UPLOADHttpPostIn" />
+      <wsdl:output message="tns:INVOICE_UPLOADHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CASE_STAGE_UPLOAD">
+      <wsdl:input message="tns:CASE_STAGE_UPLOADHttpPostIn" />
+      <wsdl:output message="tns:CASE_STAGE_UPLOADHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DOCUMENT_DOWNLOAD">
+      <wsdl:input message="tns:DOCUMENT_DOWNLOADHttpPostIn" />
+      <wsdl:output message="tns:DOCUMENT_DOWNLOADHttpPostOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="WebServiceSoap" type="tns:WebServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="LOT_UPLOAD">
+      <soap:operation soapAction="http://tempuri.org/LOT_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BATCH_UPLOAD">
+      <soap:operation soapAction="http://tempuri.org/BATCH_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BATCH_ALLOCATION_UPLOAD">
+      <soap:operation soapAction="http://tempuri.org/BATCH_ALLOCATION_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RECALL_NOTICE_UPLOAD">
+      <soap:operation soapAction="http://tempuri.org/RECALL_NOTICE_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SECTION21_NOTICE_UPLOAD">
+      <soap:operation soapAction="http://tempuri.org/SECTION21_NOTICE_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ARBITRATOR_NOTICE_UPLOAD">
+      <soap:operation soapAction="http://tempuri.org/ARBITRATOR_NOTICE_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SECOND_HEARING_UPLOAD">
+      <soap:operation soapAction="http://tempuri.org/SECOND_HEARING_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="THIRD_HEARING_UPLOAD">
+      <soap:operation soapAction="http://tempuri.org/THIRD_HEARING_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AWARD_PASSED_UPLOAD">
+      <soap:operation soapAction="http://tempuri.org/AWARD_PASSED_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="REARBITRATION_UPLOAD">
+      <soap:operation soapAction="http://tempuri.org/REARBITRATION_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FULLY_SETTLED_UPLOAD">
+      <soap:operation soapAction="http://tempuri.org/FULLY_SETTLED_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="STATEMENT_UPLOAD">
+      <soap:operation soapAction="http://tempuri.org/STATEMENT_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="INVOICE_UPLOAD">
+      <soap:operation soapAction="http://tempuri.org/INVOICE_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CASE_STAGE_UPLOAD">
+      <soap:operation soapAction="http://tempuri.org/CASE_STAGE_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DOCUMENT_DOWNLOAD">
+      <soap:operation soapAction="http://tempuri.org/DOCUMENT_DOWNLOAD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WebServiceSoap12" type="tns:WebServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="LOT_UPLOAD">
+      <soap12:operation soapAction="http://tempuri.org/LOT_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BATCH_UPLOAD">
+      <soap12:operation soapAction="http://tempuri.org/BATCH_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BATCH_ALLOCATION_UPLOAD">
+      <soap12:operation soapAction="http://tempuri.org/BATCH_ALLOCATION_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RECALL_NOTICE_UPLOAD">
+      <soap12:operation soapAction="http://tempuri.org/RECALL_NOTICE_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SECTION21_NOTICE_UPLOAD">
+      <soap12:operation soapAction="http://tempuri.org/SECTION21_NOTICE_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ARBITRATOR_NOTICE_UPLOAD">
+      <soap12:operation soapAction="http://tempuri.org/ARBITRATOR_NOTICE_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SECOND_HEARING_UPLOAD">
+      <soap12:operation soapAction="http://tempuri.org/SECOND_HEARING_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="THIRD_HEARING_UPLOAD">
+      <soap12:operation soapAction="http://tempuri.org/THIRD_HEARING_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AWARD_PASSED_UPLOAD">
+      <soap12:operation soapAction="http://tempuri.org/AWARD_PASSED_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="REARBITRATION_UPLOAD">
+      <soap12:operation soapAction="http://tempuri.org/REARBITRATION_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FULLY_SETTLED_UPLOAD">
+      <soap12:operation soapAction="http://tempuri.org/FULLY_SETTLED_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="STATEMENT_UPLOAD">
+      <soap12:operation soapAction="http://tempuri.org/STATEMENT_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="INVOICE_UPLOAD">
+      <soap12:operation soapAction="http://tempuri.org/INVOICE_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CASE_STAGE_UPLOAD">
+      <soap12:operation soapAction="http://tempuri.org/CASE_STAGE_UPLOAD" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DOCUMENT_DOWNLOAD">
+      <soap12:operation soapAction="http://tempuri.org/DOCUMENT_DOWNLOAD" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WebServiceHttpGet" type="tns:WebServiceHttpGet">
+    <http:binding verb="GET" />
+    <wsdl:operation name="LOT_UPLOAD">
+      <http:operation location="/LOT_UPLOAD" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BATCH_UPLOAD">
+      <http:operation location="/BATCH_UPLOAD" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BATCH_ALLOCATION_UPLOAD">
+      <http:operation location="/BATCH_ALLOCATION_UPLOAD" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RECALL_NOTICE_UPLOAD">
+      <http:operation location="/RECALL_NOTICE_UPLOAD" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SECTION21_NOTICE_UPLOAD">
+      <http:operation location="/SECTION21_NOTICE_UPLOAD" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ARBITRATOR_NOTICE_UPLOAD">
+      <http:operation location="/ARBITRATOR_NOTICE_UPLOAD" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SECOND_HEARING_UPLOAD">
+      <http:operation location="/SECOND_HEARING_UPLOAD" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="THIRD_HEARING_UPLOAD">
+      <http:operation location="/THIRD_HEARING_UPLOAD" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AWARD_PASSED_UPLOAD">
+      <http:operation location="/AWARD_PASSED_UPLOAD" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="REARBITRATION_UPLOAD">
+      <http:operation location="/REARBITRATION_UPLOAD" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FULLY_SETTLED_UPLOAD">
+      <http:operation location="/FULLY_SETTLED_UPLOAD" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="STATEMENT_UPLOAD">
+      <http:operation location="/STATEMENT_UPLOAD" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="INVOICE_UPLOAD">
+      <http:operation location="/INVOICE_UPLOAD" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CASE_STAGE_UPLOAD">
+      <http:operation location="/CASE_STAGE_UPLOAD" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DOCUMENT_DOWNLOAD">
+      <http:operation location="/DOCUMENT_DOWNLOAD" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WebServiceHttpPost" type="tns:WebServiceHttpPost">
+    <http:binding verb="POST" />
+    <wsdl:operation name="LOT_UPLOAD">
+      <http:operation location="/LOT_UPLOAD" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BATCH_UPLOAD">
+      <http:operation location="/BATCH_UPLOAD" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BATCH_ALLOCATION_UPLOAD">
+      <http:operation location="/BATCH_ALLOCATION_UPLOAD" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RECALL_NOTICE_UPLOAD">
+      <http:operation location="/RECALL_NOTICE_UPLOAD" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SECTION21_NOTICE_UPLOAD">
+      <http:operation location="/SECTION21_NOTICE_UPLOAD" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ARBITRATOR_NOTICE_UPLOAD">
+      <http:operation location="/ARBITRATOR_NOTICE_UPLOAD" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SECOND_HEARING_UPLOAD">
+      <http:operation location="/SECOND_HEARING_UPLOAD" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="THIRD_HEARING_UPLOAD">
+      <http:operation location="/THIRD_HEARING_UPLOAD" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AWARD_PASSED_UPLOAD">
+      <http:operation location="/AWARD_PASSED_UPLOAD" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="REARBITRATION_UPLOAD">
+      <http:operation location="/REARBITRATION_UPLOAD" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FULLY_SETTLED_UPLOAD">
+      <http:operation location="/FULLY_SETTLED_UPLOAD" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="STATEMENT_UPLOAD">
+      <http:operation location="/STATEMENT_UPLOAD" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="INVOICE_UPLOAD">
+      <http:operation location="/INVOICE_UPLOAD" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CASE_STAGE_UPLOAD">
+      <http:operation location="/CASE_STAGE_UPLOAD" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DOCUMENT_DOWNLOAD">
+      <http:operation location="/DOCUMENT_DOWNLOAD" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="WebService">
+    <wsdl:port name="WebServiceSoap" binding="tns:WebServiceSoap">
+      <soap:address location="http://eptest.mfeka.com:1100/LAMP_DMS_SERVICES/WebService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WebServiceSoap12" binding="tns:WebServiceSoap12">
+      <soap12:address location="http://eptest.mfeka.com:1100/LAMP_DMS_SERVICES/WebService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WebServiceHttpGet" binding="tns:WebServiceHttpGet">
+      <http:address location="http://eptest.mfeka.com:1100/LAMP_DMS_SERVICES/WebService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WebServiceHttpPost" binding="tns:WebServiceHttpPost">
+      <http:address location="http://eptest.mfeka.com:1100/LAMP_DMS_SERVICES/WebService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

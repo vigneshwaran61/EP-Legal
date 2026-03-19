@@ -1,0 +1,7 @@
+<table cellspacing="0" rules="all" border="1" style="border-collapse:collapse;">
+	<tr>
+		<td>f_ContractBatchCode</td><td>f_Branch</td><td>f_StateCd</td><td>f_StateName</td><td>f_Month</td><td>f_Year</td>
+	</tr><tr>
+		<td>100000</td><td>HO</td><td>MH</td><td>Maharastra</td><td>February</td><td>2012</td>
+	</tr>
+</table>

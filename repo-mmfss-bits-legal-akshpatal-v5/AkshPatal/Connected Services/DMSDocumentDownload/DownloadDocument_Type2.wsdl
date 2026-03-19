@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:intf="http://uat.mfdms.com/Webservice/DownloadDocument_Type2.jws" xmlns:apachesoap="http://xml.apache.org/xml-soap" xmlns:wsdlsoap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:impl="http://uat.mfdms.com/Webservice/DownloadDocument_Type2.jws" targetNamespace="http://uat.mfdms.com/Webservice/DownloadDocument_Type2.jws" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema xmlns="http://www.w3.org/2001/XMLSchema" targetNamespace="http://uat.mfdms.com/Webservice/DownloadDocument_Type2.jws">
+      <xsd:import namespace="http://schemas.xmlsoap.org/soap/encoding/" />
+      <xsd:complexType name="ArrayOf_xsd_string">
+        <xsd:complexContent mixed="false">
+          <xsd:restriction base="soapenc:Array">
+            <xsd:attribute wsdl:arrayType="xsd:string[]" ref="soapenc:arrayType" />
+          </xsd:restriction>
+        </xsd:complexContent>
+      </xsd:complexType>
+      <xsd:complexType name="ArrayOf_xsd_anyType">
+        <xsd:complexContent mixed="false">
+          <xsd:restriction base="soapenc:Array">
+            <xsd:attribute wsdl:arrayType="xsd:anyType[]" ref="soapenc:arrayType" />
+          </xsd:restriction>
+        </xsd:complexContent>
+      </xsd:complexType>
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="downloadDocument_Type2Request">
+    <wsdl:part name="keyFieldValueList" type="impl:ArrayOf_xsd_string" />
+    <wsdl:part name="actionName" type="xsd:string" />
+    <wsdl:part name="docTypeName" type="xsd:string" />
+    <wsdl:part name="userName" type="xsd:string" />
+    <wsdl:part name="downloadAllOrLatest" type="xsd:int" />
+  </wsdl:message>
+  <wsdl:message name="downloadDocument_Type2Response">
+    <wsdl:part name="downloadDocument_Type2Return" type="impl:ArrayOf_xsd_anyType" />
+  </wsdl:message>
+  <wsdl:portType name="DownloadDocument_Type2">
+    <wsdl:operation name="downloadDocument_Type2" parameterOrder="keyFieldValueList actionName docTypeName userName downloadAllOrLatest">
+      <wsdl:input name="downloadDocument_Type2Request" message="impl:downloadDocument_Type2Request" />
+      <wsdl:output name="downloadDocument_Type2Response" message="impl:downloadDocument_Type2Response" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="DownloadDocument_Type2SoapBinding" type="impl:DownloadDocument_Type2">
+    <wsdlsoap:binding transport="http://schemas.xmlsoap.org/soap/http" style="rpc" />
+    <wsdl:operation name="downloadDocument_Type2">
+      <wsdlsoap:operation soapAction="" />
+      <wsdl:input name="downloadDocument_Type2Request">
+        <wsdlsoap:body use="encoded" namespace="http://DefaultNamespace" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:input>
+      <wsdl:output name="downloadDocument_Type2Response">
+        <wsdlsoap:body use="encoded" namespace="http://uat.mfdms.com/Webservice/DownloadDocument_Type2.jws" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="DownloadDocument_Type2Service">
+    <wsdl:port name="DownloadDocument_Type2" binding="impl:DownloadDocument_Type2SoapBinding">
+      <wsdlsoap:address location="http://uat.mfdms.com/Webservice/DownloadDocument_Type2.jws" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

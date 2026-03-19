@@ -1,0 +1,27 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="AkshPatal.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="AkshPatal_localhost_WebService" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">http://172.30.0.222:9070/Webservice_Seq/WebService.asmx</Value>
+    </Setting>
+    <Setting Name="AkshPatal_MFEKA_Sequence_MFEKA_SEQ_Service" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">http://172.30.0.222:9070/MFEKA/EKA_WEBSERVICES/EKA_WS_SEQUENCE/MFEKA_SEQ_Service.asmx</Value>
+    </Setting>
+    <Setting Name="AkshPatal_DMSFileUploadService_AddDocumentService" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">http://172.30.22.225/Webservice/AddDocument.jws</Value>
+    </Setting>
+    <Setting Name="AkshPatal_DMSDocumentDownload_DownloadDocument_Type2Service" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">http://172.30.22.225/Webservice/DownloadDocument_Type2.jws</Value>
+    </Setting>
+    <Setting Name="AkshPatal_DMS_Upload_WebService" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">http://172.30.0.222:9070/LAMP_DMS_SERVICE/WebService.asmx</Value>
+    </Setting>
+    <Setting Name="AkshPatal_LA_Sequence2_MMFSL_SEQUENCE" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">http://172.30.0.222:9070/MMFSL_SERVICES/MMFSL_SEQUENCE.asmx</Value>
+    </Setting>
+    <Setting Name="AkshPatal_Sequence_WebService" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://eptest.mfeka.com:1100/Webservice_Seq/WebService.asmx</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

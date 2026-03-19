@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{0D157414-BDE9-4FF0-A69A-1731B051ACE8}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BusinessObject</RootNamespace>
+    <AssemblyName>BusinessObject</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AdvocateBranchLinkBO.cs" />
+    <Compile Include="AdvocateMasters.cs" />
+    <Compile Include="Alligations.cs" />
+    <Compile Include="AwardCreation.cs" />
+    <Compile Include="CaseClosureBO.cs" />
+    <Compile Include="CaseDescriptions.cs" />
+    <Compile Include="CaseRecordings.cs" />
+    <Compile Include="CaseStages.cs" />
+    <Compile Include="Classification_Master.cs" />
+    <Compile Include="ConfirmContractBO.cs" />
+    <Compile Include="ConfirmContractBO_New.cs" />
+    <Compile Include="ConstBO.cs" />
+    <Compile Include="ContractAllocationExceptionBO.cs" />
+    <Compile Include="ContractAllocationExceptionV2BO.cs" />
+    <Compile Include="ContractAllocationReportBO.cs" />
+    <Compile Include="ContractDetailsBO.cs" />
+    <Compile Include="ContractDownloadBO.cs" />
+    <Compile Include="CourtNames.cs" />
+    <Compile Include="CourtTypes.cs" />
+    <Compile Include="DMSFileUpload.cs" />
+    <Compile Include="DMSFileUploadBO.cs" />
+    <Compile Include="DynamicFilterBO.cs" />
+    <Compile Include="EmployeeStateLinkBO.cs" />
+    <Compile Include="frmNoticeDownloadBO.cs" />
+    <Compile Include="HearingUpdate.cs" />
+    <Compile Include="LegalPortfolioBO.cs" />
+    <Compile Include="MonthlyProcessBO.cs" />
+    <Compile Include="NatureProceedings.cs" />
+    <Compile Include="NewCaseStageEntryBO.cs" />
+    <Compile Include="NONContractCaseInformationEntryBO.cs" />
+    <Compile Include="Notice_GenerationBO.cs" />
+    <Compile Include="OrderUpdates.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RecallNoticeText.cs" />
+    <Compile Include="ReportBO.cs" />
+    <Compile Include="SearchType.cs" />
+    <Compile Include="SessionBO.cs" />
+    <Compile Include="StateWiseContractAllocation.cs" />
+    <Compile Include="SubAdvocateLinkBO.cs" />
+    <Compile Include="SubAdvocateMasterBO.cs" />
+    <Compile Include="TransferContract.cs" />
+    <Compile Include="TransferContractBO.cs" />
+    <Compile Include="TransferContractStatusBO.cs" />
+    <Compile Include="TransferCourtNameBO.cs" />
+    <Compile Include="TransferCourtNameStatusBO.cs" />
+    <Compile Include="UploadContractDetailBO.cs" />
+    <Compile Include="UserLogin.cs" />
+    <Compile Include="UserLoginBO.cs" />
+    <Compile Include="UserSession.cs" />
+    <Compile Include="ValidInvalidBO.cs" />
+    <Compile Include="ValidNoticeRequestBO.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Debug\BusinessObject.dll" />
+    <Content Include="bin\Debug\BusinessObject.pdb" />
+    <Content Include="bin\Release\BusinessObject.dll" />
+    <Content Include="bin\Release\BusinessObject.pdb" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

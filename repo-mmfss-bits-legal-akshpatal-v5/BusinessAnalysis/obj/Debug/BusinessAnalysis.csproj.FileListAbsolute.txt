@@ -1,0 +1,86 @@
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.csprojAssemblyReference.cache
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.csproj.CoreCompileInputs.cache
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessAnalysis.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessAnalysis.pdb
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessObject.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\DataAccessLayer.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\ExceptionUtility.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\Microsoft.ApplicationBlocks.Data.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\EPPlus.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessObject.pdb
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\DataAccessLayer.pdb
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\ExceptionUtility.pdb
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.csproj.CopyComplete
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.pdb
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessAnalysis.dll
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessAnalysis.pdb
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessObject.dll
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\DataAccessLayer.dll
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\ExceptionUtility.dll
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\Microsoft.ApplicationBlocks.Data.dll
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\EPPlus.dll
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessObject.pdb
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\DataAccessLayer.pdb
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\ExceptionUtility.pdb
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.csprojAssemblyReference.cache
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.csproj.CoreCompileInputs.cache
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.csproj.CopyComplete
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.dll
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessAnalysis.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessAnalysis.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessObject.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\DataAccessLayer.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\ExceptionUtility.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\Microsoft.ApplicationBlocks.Data.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\EPPlus.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessObject.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\DataAccessLayer.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\ExceptionUtility.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.csprojAssemblyReference.cache
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.csproj.CoreCompileInputs.cache
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.csproj.CopyComplete
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.pdb
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessAnalysis.dll
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessAnalysis.pdb
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessObject.dll
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\DataAccessLayer.dll
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\ExceptionUtility.dll
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\Microsoft.ApplicationBlocks.Data.dll
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\EPPlus.dll
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessObject.pdb
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\DataAccessLayer.pdb
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\ExceptionUtility.pdb
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.csprojAssemblyReference.cache
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.csproj.CoreCompileInputs.cache
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.csproj.CopyComplete
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.dll
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessObject.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessAnalysis.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessAnalysis.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessObject.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\DataAccessLayer.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\ExceptionUtility.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\EPPlus.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\DataAccessLayer.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\ExceptionUtility.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.csprojResolveAssemblyReference.cache
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.pdb
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessAnalysis.dll
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessAnalysis.pdb
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessObject.dll
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\DataAccessLayer.dll
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\ExceptionUtility.dll
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\EPPlus.dll
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\BusinessObject.pdb
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\DataAccessLayer.pdb
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\bin\Debug\ExceptionUtility.pdb
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.csproj.AssemblyReference.cache
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.csproj.CoreCompileInputs.cache
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\Business.74FB2977.Up2Date
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.dll
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessAnalysis\obj\Debug\BusinessAnalysis.pdb

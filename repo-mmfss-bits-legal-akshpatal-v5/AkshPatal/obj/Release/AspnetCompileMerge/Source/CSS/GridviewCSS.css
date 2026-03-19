@@ -1,0 +1,152 @@
+﻿
+/* Created by Dharmraj Singh */
+
+/* begin Core.Table.css */
+
+.TableSmall a
+{
+    color: #FEA325 !important;
+}
+
+.TableSmall a:hover, .TableSmall a:focus, .TableSmall a:visited, .TableSmall a:active
+{
+    color: #F72 !important;
+}
+
+.TableSmall
+{
+    color: #4B4B4B !important;
+    font-family: Helvetica,Arial,sans-serif !important;
+}
+
+.TableSmall tbody tr th
+{
+    color: #4B4B4B !important;
+    padding: 0px 10px !important;
+    border: 1px dotted #CCC !important;
+    background: #E7E7E7 !important;
+    font-size: 12px !important;
+    font-weight: normal !important;
+    font-family: Helvetica,Arial,sans-serif !important;
+}
+
+.TableSmall tbody tr td
+{
+    color: black !important;
+    padding: 0px 10px;
+    border-left: 1px dotted #CCC !important;
+    border-right: 1px dotted #CCC !important;
+    border-top: none;
+    border-bottom: none;
+    font-size: 12px !important;
+    font-weight: normal !important;
+    font-family: Helvetica,Arial,sans-serif !important;
+}
+
+.TableSmall tr:last-child
+{
+      border-bottom: 1px dotted #CCC !important;
+}
+
+@media screen,projection,tv,handheld{.DataTable tbody tr,.TableSmall tbody tr{position:inherit;}.DataTable tbody tr:hover,.TableSmall tbody tr:hover{z-index:10;}.DataTable tbody td:first-child,.TableSmall tbody td:first-child{border-top-left-radius:3px;border-bottom-left-radius:3px;}.DataTable tbody td.Last,.TableSmall tbody td.Last{border-right:none;border-top-right-radius:3px;border-bottom-right-radius:3px;}.DataTable tbody tr:hover td,.TableSmall tbody tr:hover td{background:#fef46e;-webkit-box-shadow:0 1px 0 rgba(0,0,0,0.3);box-shadow:0 1px 0 rgba(0,0,0,0.3);}.DataTable tbody tr.Last:hover td,.TableSmall tbody tr.Last:hover td{-webkit-box-shadow:0 0 0;box-shadow:0 0 0;}.DataTable tbody tr:active td.Clickable,.TableSmall tbody tr:active td.Clickable{background:#eb8c0b;background:-moz-linear-gradient(top,#ffe4b5 0%,#faa91c 20%,#eb8c0b 95%,#e37b09 100%);background:-webkit-gradient(linear,left top,left bottom,color-stop(0%,#ffe4b5),color-stop(20%,#faa91c),color-stop(95%,#eb8c0b),color-stop(100%,#e37b09));background:-webkit-linear-gradient(top,#ffe4b5 0%,#faa91c 20%,#eb8c0b 95%,#e37b09 100%);background:-o-linear-gradient(top,#ffe4b5 0%,#faa91c 20%,#eb8c0b 95%,#e37b09 100%);background:-ms-linear-gradient(top,#ffe4b5 0%,#faa91c 20%,#eb8c0b 95%,#e37b09 100%);background:linear-gradient(to bottom,#ffe4b5 0%,#faa91c 20%,#eb8c0b 95%,#e37b09 100%);-webkit-box-shadow:0 1px 0 rgba(0,0,0,0.3);box-shadow:0 1px 0 rgba(0,0,0,0.3);}tbody tr.UnreadArticles td{font-weight:bold !important;}.DataTable td,.TableSmall td{line-height:15px;vertical-align:middle;}.DataTable tr:hover,.TableSmall tr:hover{color:#000;}table tr.MasterAction{cursor:inherit;}.DataTable{width:100%;background-color:#FDFDFD;border:1px solid #C9C9C9;border-top-color:#C0C0C0;clear:both;border-collapse:separate;-webkit-box-shadow:0 1px 0 #FFF;box-shadow:0 1px 0 #FFF;}.DataTable.VariableWidth{width:auto;}.DataTable thead{background:#eeeeee;background:-moz-linear-gradient(top,#eeeeee 0%,#e0e0e0 100%);background:-webkit-gradient(linear,left top,left bottom,color-stop(0%,#eeeeee),color-stop(100%,#e0e0e0));background:-webkit-linear-gradient(top,#eeeeee 0%,#e0e0e0 100%);background:-o-linear-gradient(top,#eeeeee 0%,#e0e0e0 100%);background:-ms-linear-gradient(top,#eeeeee 0%,#e0e0e0 100%);background:linear-gradient(to bottom,#eeeeee 0%,#e0e0e0 100%);}.DataTable thead th{padding:4px 10px 3px;color:#4B4B4B;font-size:11px;text-transform:uppercase;background:none;border-top:1px solid #FFF;border-bottom:1px solid #CCC;border-right:1px solid #CCC;vertical-align:bottom;white-space:nowrap;}.RTL .DataTable thead th{border-left:1px solid #CCC;border-right:none;}.DataTable thead th label{color:#4B4B4B !important;}.DataTable thead th.Last{background:none;border-right:none;}.RTL .DataTable thead th.Last{border-left:none;}.DataTable thead th a{background-image:none;color:#444;font-size:11px;height:12px;line-height:12px;display:block;}.DataTable thead .SortAscending a,.DataTable thead .SortDescending a{color:#2A2A2A;padding-right:15px;}.DataTable thead .SortAscending a{background:#979797;background:-moz-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:-webkit-gradient(linear,left top,left bottom,color-stop(0%,#b2b2b2),color-stop(50%,#adadad),color-stop(50%,#979797),color-stop(100%,#959595));background:-webkit-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:-o-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:-ms-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:linear-gradient(to bottom,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);}.DataTable thead .SortDescending > a:after,.TableSmall thead .SortDescending > a:after{content:"\25BC";display:block;position:absolute;left:2px;top:2px;text-shadow:1px 1px 0px #fff;}.DataTable thead .SortAscending > a:after,.TableSmall thead .SortAscending > a:after{content:"\25B2";display:block;position:absolute;left:2px;top:2px;text-shadow:1px 1px 0px #fff;}.DataTable thead .SortDescending a{background:#979797;background:-moz-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:-webkit-gradient(linear,left top,left bottom,color-stop(0%,#b2b2b2),color-stop(50%,#adadad),color-stop(50%,#979797),color-stop(100%,#959595));background:-webkit-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:-o-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:-ms-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:linear-gradient(to bottom,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);}.DataTable tbody{-webkit-box-shadow:0 1px 2px #E8E8E8 inset;box-shadow:0 1px 2px #E8E8E8 inset;}.DataTable tbody tr.Invalid{color:#CCC;}.DataTable tbody td{padding:0 10px;border-right:1px dotted #CCC;}.RTL .DataTable tbody td{border-left:1px dotted #CCC;border-right:none;}.DataTable tbody td.Last{border-right:none;}.DataTable tbody td:last-child{border-right:none;}.RTL .DataTable tbody td.Last{border-left:none;}.RTL .DataTable tbody td:last-child{border-left:none;}.DataTable tr td{line-height:20px;}.DataTable tr:first td{border-top:1px solid #EEE;}.DataTable tr td.Highlight{background-color:#EEE;}.DataTable tr.Even td{background-color:#F5F5F5;}.DataTable tr:nth-child(even) td{background-color:#F5F5F5;}.DataTable tr.Even td.Highlight{background-color:#E5E5E5;}.DataTable tr:nth-child(even) td.Highlight{background-color:#E5E5E5;}.DataTable tr:hover td a{color:#000;}.DataTable td:first-child input{margin:0;}.DataTable thead th.QueueOverviewTotals,.Row td.QueueOverviewTotals,.Row a.QueueOverviewTotals{font-weight:bold;}.DataTable .Row td.QueueOverviewTotals{text-transform:uppercase;color:#4B4B4B;border-top:1px dotted #CCCCCC;}.Sortable.DataTable th{padding:0;}.Sortable.DataTable th a,.Sortable.DataTable th span{padding:4px 10px 3px;display:block;position:relative;}.Sortable.DataTable th.SortAscending a,.Sortable.DataTable th.SortDescending a{padding-left:15px;}.Sortable.DataTable .SortAscending,.Sortable.DataTable .SortDescending{border-top-color:#DDD;border-right-color:#AAA;border-bottom-color:#999;}.TableSmall{width:100%;font-size:12px;border:none;background:#FFF;}.TableSmall thead{border-bottom:none;}.TableSmall .Checkbox{margin-left:7px;}th.Checkbox,td.Checkbox{width:30px;}th.Flags{width:34px;}td.Flags{width:29px;}th.UnreadArticles,td.UnreadArticles{width:30px;}th.Direction,td.Direction{width:40px;}th.Attachment,td.Attachment{width:40px;padding-left:5px !important;}.TableSmall thead th{padding-top:14px;background:url("../img/thead_isolator.png") no-repeat right bottom;vertical-align:bottom;}.RTL .TableSmall thead th{background-position:left bottom;}.TableSmall thead a,.TableSmall thead span{margin:0 2px 1px 1px;padding:0 10px;color:#4A4A4A;font-size:11px;line-height:15px;height:15px;text-transform:uppercase;display:block;white-space:nowrap;}.RTL .TableSmall thead a,.RTL .TableSmall thead span{margin:0 1px 1px 2px;}.TableSmall thead span{color:#000;}.TableSmall thead .UnreadArticles a{padding:0 0 0 5px;}.RTL .TableSmall thead .UnreadArticles a{padding:0 5px 0 0;}.TableSmall thead span.UnreadArticles a i{font-size:12px;}.TableSmall thead span.UnreadArticles i:first-child{font-size:16px !important;}.TableSmall thead .SortAscending a,.TableSmall thead .SortDescending a,.TableSmall thead .headerSortUp a,.TableSmall thead .headerSortDown a{color:#2B2B2B;font-weight:bold;}.TableSmall thead .SortAscending a,.TableSmall thead .headerSortUp a{background:#979797;background:-moz-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:-webkit-gradient(linear,left top,left bottom,color-stop(0%,#b2b2b2),color-stop(50%,#adadad),color-stop(50%,#979797),color-stop(100%,#959595));background:-webkit-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:-o-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:-ms-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:linear-gradient(to bottom,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);padding-right:20px;}.RTL .TableSmall thead .SortAscending a,.RTL .TableSmall thead .headerSortUp a{background:#979797;background:-moz-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:-webkit-gradient(linear,left top,left bottom,color-stop(0%,#b2b2b2),color-stop(50%,#adadad),color-stop(50%,#979797),color-stop(100%,#959595));background:-webkit-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:-o-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:-ms-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:linear-gradient(to bottom,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);}.TableSmall thead .SortDescending a,.TableSmall thead .headerSortDown a{background:#979797;background:-moz-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:-webkit-gradient(linear,left top,left bottom,color-stop(0%,#b2b2b2),color-stop(50%,#adadad),color-stop(50%,#979797),color-stop(100%,#959595));background:-webkit-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:-o-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:-ms-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:linear-gradient(to bottom,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);padding-right:20px;}.RTL .TableSmall thead .SortDescending a,.RTL .TableSmall thead .headerSortDown a{background:#979797;background:-moz-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:-webkit-gradient(linear,left top,left bottom,color-stop(0%,#b2b2b2),color-stop(50%,#adadad),color-stop(50%,#979797),color-stop(100%,#959595));background:-webkit-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:-o-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:-ms-linear-gradient(top,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);background:linear-gradient(to bottom,#b2b2b2 0%,#adadad 50%,#979797 50%,#959595 100%);}.TableSmall thead a span{height:15px;width:16px;display:block;}.TableSmall thead a span.Direction{background:url(../img/direction_header.png) no-repeat center;}.TableSmall thead a span.Flag{height:9px;width:16px;background-color:#999;margin-top:6px;}.TableSmall td{padding:0 10px;background-color:#FDFDFD;border-right:1px dotted #CCC;}.RTL .TableSmall td{border-right:none;border-left:1px dotted #CCC;}.TableSmall td.NonTextContent{padding-left:0;padding-right:0;}.TableSmall tbody tr.Active td{color:#1A1A1A;border-top:1px solid #000;border-bottom:1px solid #000;}.TableSmall tbody tr td:last-child{border-right:1px dotted #CCC;}.TableSmall tbody tr td.Last{border-right:1px dotted ;}.RTL .TableSmall tbody tr td.Last{border-left:none;}.TableSmall tbody tr.Active td:last-child{border-right:1px solid #000;}.TableSmall tbody tr.Active td.Last{border-right:1px solid #000;}.TableSmall tbody tr td:first-child{border-left:1px dotted #CCC;}.RTL .TableSmall tbody tr td:first-child{border-left:1px dotted #CCC;border-right:1px dotted #CCC;}.TableSmall tbody tr.Active td:first-child{border-left:1px solid #000;}.TableSmall td a{color:#303030;}.TableSmall tr:hover td a,.TableSmall tr.Active td a{color:#000;}.TableSmall td a.DynamicFieldLink{color:#FF7722;}.TableSmall tr:hover td a.DynamicFieldLink,.TableSmall tr.Active td a.DynamicFieldLink{color:#FFFFFF;}.TableSmall tr.Even td{background-color:#F5F5F5;}.TableSmall tr:nth-child(even){background-color:#F5F5F5;}.TableSmall td:first-child{padding-top:1px;}.TableSmall tbody .Flags{line-height:11px;padding-top:2px;padding-left:5px;}.TableSmall tbody td span.Direction{display:block;width:24px;height:15px;text-indent:-9999px;}.TableSmall tbody td span.Direction.Incoming{background:url(../img/direction_incoming.png) no-repeat center;}.TableSmall tbody td span.Direction.Outgoing{background:url(../img/direction_outgoing.png) no-repeat center;}.TableSmall tbody td span.Direction.Internal{background:url(../img/direction_internal.png) no-repeat center;}.TableSmall tbody td a.Attachment{display:block;width:24px;height:16px;margin-top:-1px;cursor:pointer;font-size:16px;font-weight:normal;text-align:center;}.TableSmall tbody td a.Attachment:hover{background-position:center -16px;}.TableSmall td h2{font-size:12px;margin-bottom:0;}.TableContextSettings{position:absolute;right:0;top:28px;}.TableContextSettings a{display:block;width:18px;height:19px;background:url(../img/contextsettings.png) no-repeat 5px 4px;text-indent:-9999px;}.TicketList table{border-collapse:separate;position:relative;
+    top: 0px;
+    left: 0px;
+    height: 3px;
+}
+
+/* end Core.Table.css */
+
+.TableSmall1 a
+{
+    color: #FEA325 !important;
+}
+
+.TableSmall1 a:hover, .TableSmall a:focus, .TableSmall a:visited, .TableSmall a:active
+{
+    color: #F72 !important;
+}
+
+.TableSmall1
+{
+    color: #4B4B4B !important;
+    font-family: Helvetica,Arial,sans-serif !important;
+}
+
+.TableSmall1 tbody tr th
+{
+    color: #4B4B4B !important;
+    padding: 0px 10px !important;
+    border: 1px dotted #CCC !important;
+    background: #E7E7E7 !important;
+    font-size: 12px !important;
+    font-weight: normal !important;
+    font-family: Helvetica,Arial,sans-serif !important;
+}
+
+.TableSmall1 tbody tr td
+{
+    color: black !important;
+    padding: 0px 10px;
+    border-left: 1px dotted #CCC !important;
+    border-right: 1px dotted #CCC !important;
+    border-top: none;
+    border-bottom: none;
+    font-size: 12px !important;
+    font-weight: normal !important;
+    font-family: Helvetica,Arial,sans-serif !important;
+}
+
+.TableSmall1 tr:last-child
+{
+      border-bottom: 1px dotted #CCC !important;
+}
+
+.txt_textbox {
+	margin: 0px; padding: 0px; outline: 0px; font-family: inherit; font-style: inherit; font-weight: inherit; vertical-align: baseline; direction: inherit; background-image: none;border-style: solid;
+    border-width: 1px;
+    box-shadow: 1px 1px 3px #eee inset, -1px -1px 3px #eee inset;
+    border-color: #c0c0c0 #c9c9c9 ! important; 
+    border-radius: 3px;
+    height: 22px;
+   
+}
+
+.txt_textbox:focus {
+border-color:#f92 ! important; 
+   
+}
+
+.ddl_1 {
+	margin: 0px; padding: 0px; outline: 0px; font-family: inherit; font-style: inherit; font-weight: inherit; vertical-align: baseline; direction: inherit; background-image: none;border-style: solid;
+    border-width: 1px;
+    box-shadow: 1px 1px 3px #eee inset, -1px -1px 3px #eee inset;
+    border-color: #c0c0c0 #c9c9c9 ! important; 
+    border-radius: 3px;
+    height: 22px;   
+    width: 350px ! important;  
+}
+
+.ddl_1:focus {
+border-color:blue ! important; 
+   
+}
+
+.btn_css 
+{
+    -moz-border-bottom-colors: none;
+    -moz-border-left-colors: none;
+    -moz-border-right-colors: none;
+    -moz-border-top-colors: none;
+    border-color: #999 #999 #888;
+    border-image: none;
+    border-radius: 3px;
+    border-style: solid;
+    border-width: 1px;
+    box-shadow: 0 1px 0 #e6e6e6;
+    cursor: pointer;
+    display: inline-block;
+    padding: 0;
+    transition: all 1s ease-in 0s;
+    }
+
+

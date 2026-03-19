@@ -1,0 +1,59 @@
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\obj\Release\AkshPatal.csprojAssemblyReference.cache
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\obj\Release\AkshPatal.csproj.CoreCompileInputs.cache
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\obj\Release\AkshPatal.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\obj\Release\AkshPatal.pdb
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\AkshPatal.dll.config
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\AkshPatal.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\AkshPatal.XmlSerializers.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\AkshPatal.pdb
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\BusinessAnalysis.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\BusinessObject.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\DataAccessLayer.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\EPPlus.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\ErrorLogwithPage.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\ExceptionUtility.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\Ionic.Zip.Reduced.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\itextsharp.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\Microsoft.ApplicationBlocks.Data.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\Newtonsoft.Json.Net20.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\XMLReader.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\BusinessAnalysis.pdb
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\BusinessObject.pdb
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\DataAccessLayer.pdb
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\ExceptionUtility.pdb
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\obj\Release\AkshPatal.csproj.CopyComplete
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\obj\Release\AkshPatal.XmlSerializers.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\AkshPatal.dll.config
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\AkshPatal.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\AkshPatal.XmlSerializers.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\AkshPatal.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\BusinessAnalysis.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\BusinessObject.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\DataAccessLayer.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\ExceptionUtility.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\BusinessAnalysis.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\BusinessObject.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\DataAccessLayer.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\ExceptionUtility.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\obj\Release\AkshPatal.csprojAssemblyReference.cache
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\obj\Release\AkshPatal.csproj.CoreCompileInputs.cache
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\obj\Release\AkshPatal.csproj.CopyComplete
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\obj\Release\AkshPatal.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\obj\Release\AkshPatal.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\obj\Release\AkshPatal.XmlSerializers.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\obj\Release\AkshPatal.csprojResolveAssemblyReference.cache
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\obj\Release\AkshPatal.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\obj\Release\AkshPatal.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\AkshPatal.dll.config
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\AkshPatal.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\AkshPatal.XmlSerializers.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\AkshPatal.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\BusinessAnalysis.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\BusinessObject.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\DataAccessLayer.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\ExceptionUtility.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\BusinessAnalysis.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\BusinessObject.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\DataAccessLayer.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\bin\ExceptionUtility.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\AkshPatal\obj\Release\AkshPatal.XmlSerializers.dll

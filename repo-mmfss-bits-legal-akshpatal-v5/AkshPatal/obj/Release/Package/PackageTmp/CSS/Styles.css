@@ -1,0 +1,404 @@
+﻿body
+{
+}
+.Label2
+{
+    font-family: Verdana;
+    font-size: 9pt;
+    font-weight: normal;
+    color: Black;
+}
+.LinkButton
+{
+    font-family: Verdana;
+    font-size: 9pt;
+    font-weight: normal;
+}
+.Labelh
+{
+    font-family: Verdana;
+    font-size: 9pt;
+    font-weight: bold;
+    color: Black;
+}
+
+.Label
+{
+    font-family: Verdana;
+    font-size: 9pt;
+    font-weight: bold;
+    color: Black;
+}
+.textbox
+{
+    border-width: 1px;
+    border-color: Black;
+    font-size: 8pt;
+    font-family: Verdana;
+    font-weight: normal;
+    height: 17px;
+}
+.textfield
+{
+    border-width: 1px;
+    border-color: Black;
+    font-size: 8pt;
+    font-family: Verdana;
+    font-weight: normal;
+    height: 17px;
+    resize: none;
+}
+.Error
+{
+    font-family: Verdana;
+    font-size: 9pt;
+    font-weight: normal;
+    color: Red;
+}
+.Note
+{
+    font-family: Verdana;
+    font-size: 8pt;
+    font-weight: normal;
+    color: Gray;
+}
+.Lookup
+{
+    font-family: Verdana;
+    font-size: 8pt;
+    font-weight: normal;
+    color: Blue;
+}
+
+.Header
+{
+    font-family: Verdana;
+    font-size: 10pt;
+    font-weight: bold;
+}
+.TableHeading
+{
+    font-family: Verdana;
+    font-size: 10pt;
+    font-weight: bold;
+    color: Black;
+}
+table.defaultStyle tr th
+{
+    background-color: #787878;
+    border: 1px solid black;
+    font-size: 1.1em;
+    color: #fff;
+    padding: 5px;
+}
+.ButtonCSS
+{
+    background-color: #FFFFFF;
+    color: Black;
+    font-family: Verdana;
+    font-size: 8pt;
+    font-weight: bold;
+    border-style: solid;
+    border-color: Black;
+    border-width: 1px;
+}
+
+.GridCSS
+{
+    background-color: #787878;
+    color: White;
+    font-family: Verdana;
+    font-size: 8pt;
+    font-weight: bold;
+    border-style: solid;
+    border-color: Black;
+    border-width: 1px;
+}
+.GridStyle
+{
+    font-size: 7pt;
+    font-family: Verdana;
+    text-align: center;
+    margin-left: 7px;
+}
+
+
+
+.FooterStyle
+{
+    background-color: #787878;
+    color: White;
+    font-family: Verdana;
+    font-size: 8pt;
+    font-weight: bold;
+    border-style: solid;
+    border-color: Black;
+    border-width: 1px;
+}
+
+.hide
+{
+    display: none;
+}
+
+.processMessage
+{
+    position: fixed;
+    top: 39%;
+    left: 41%;
+    padding: 10px;
+    width: 20%;
+    z-index: 1001;
+    background-color: #fff;
+    border: outset 3px #6389ab;
+}
+.progressBackgroundFilter
+{
+    position: fixed;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    overflow: hidden;
+    padding: 0;
+    margin: 0;
+    background-color: Gray;
+    filter: alpha(opacity=60);
+    opacity: 0.60;
+    z-index: 1000;
+}
+/* Accordion */
+.accordionHeader
+{
+    border: 1px solid black;
+    color: white;
+    background-color: #787878;
+    font-family: Arial, Sans-Serif;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 5px;
+    margin-top: 5px;
+    cursor: pointer;
+    text-align: left;
+}
+#master_content .accordionHeader a
+{
+    color: #FFFFFF;
+    background: none;
+    text-decoration: none;
+}
+
+#master_content .accordionHeader a:hover
+{
+    background: none;
+    text-decoration: underline;
+}
+
+.accordionHeaderSelected
+{
+    border: 1px solid black;
+    color: white;
+    background-color: #787878;
+    font-family: Arial, Sans-Serif;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 5px;
+    margin-top: 5px;
+    cursor: pointer;
+    text-align: left;
+}
+
+#master_content .accordionHeaderSelected a
+{
+    color: #FFFFFF;
+    background: none;
+    text-decoration: none;
+}
+
+#master_content .accordionHeaderSelected a:hover
+{
+    background: none;
+    text-decoration: underline;
+}
+
+.accordionContent
+{
+    background-color: White;
+    border: 1px dashed #ffffdd;
+    border-top: none;
+    padding: 5px;
+    padding-top: 10px;
+}
+
+.modalBackground
+{
+    /*background-color: Yellow;*/
+    background-color: #ffffdd;
+    filter: alpha(opacity=60);
+    opacity: 0.6;
+}
+
+
+.DropDown
+{
+    font-size: 8pt;
+    font-family: Verdana;
+    font-weight: normal;
+}
+.Common
+{
+    font-size: 8pt;
+    font-family: Verdana;
+    font-weight: normal;
+    margin-left: 40px;
+}
+.Panel
+{
+    font-size: 8pt;
+    font-family: Verdana;
+    font-weight: normal;
+}
+
+legend 
+{
+    font-size: 1.1em;
+    font-weight: 600;
+    padding: 2px 4px 8px 4px;
+}
+
+.Common_Note
+{
+    font-size: 9pt;
+    font-family: Verdana;
+    font-weight: normal;
+}
+
+.LinkButon
+{
+    color: Black;
+    font-size: 8pt;
+    font-family: Verdana;
+    font-weight: normal;
+    text-decoration: none;
+}
+.TextBox1
+{
+    font-size: 8pt;
+    font-family: Verdana;
+    font-weight: normal;
+}
+.Button
+{
+    font-size: 8pt;
+    font-family: Verdana;
+    font-weight: normal;
+}
+.Label
+{
+    font-size: 9pt;
+    font-family: Verdana;
+    font-weight: normal;
+}
+.Count
+{
+    font-family: Verdana;
+    font-size: 8pt;
+    font-weight: bold;
+    color: Gray;
+}
+.lblstyle
+{
+    color: Red;
+    font-weight: bold;
+    font-size: 8pt;
+    font-family: Verdana;
+}
+.Mandatory
+{
+    color: Red;
+    font-size: 8pt;
+    font-family: Verdana;
+    font-weight: normal;
+}
+
+.textlebeleee
+{
+    font-family: verdana;
+    font-size: 9px;
+    font-weight: normal;
+    color: #666666;
+}
+
+.handle
+{
+    width: 800px;
+    height: 3px;
+    background-color: Gray;
+    display: table-row;
+}
+.resizing
+{
+    padding: 0px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: Gray;
+    cursor: se-resize;
+}
+
+.DDL
+{
+    font-size: 8pt;
+    font-family: Verdana;
+    width: 205px;
+    font-weight: normal;
+}
+
+.DropDownList
+{
+    font-size: 8pt;
+    font-family: Verdana;
+    font-weight: normal;
+}
+.CAPTCHA
+{
+    background-color: #E1E1E1;
+    border: solid 1px #808080;
+    padding: 2px;
+}
+
+tr.blogtitle
+{
+    background: #000080;
+}
+
+
+
+.cpHeader
+{
+    color: white;
+    background-color: #719DDB;
+    font: bold 11px auto "Trebuchet MS" , Verdana;
+    font-size: 12px;
+    cursor: pointer;
+    width: 450px;
+    height: 18px;
+    padding: 4px;
+}
+.cpBody
+{
+    background-color: #DCE4F9;
+    font: normal 11px auto Verdana, Arial;
+    border: 1px gray;
+    width: 450px;
+    padding: 4px;
+    padding-top: 7px;
+}
+.TDStyle
+{
+    padding-left: 0px;
+    text-align: left;
+    padding-right: 0;
+    padding-top: 0px;
+    padding-bottom: 0;
+    
+}

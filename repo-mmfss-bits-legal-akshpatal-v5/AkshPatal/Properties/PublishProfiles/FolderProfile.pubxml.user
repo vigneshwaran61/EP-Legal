@@ -1,0 +1,1248 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_PublishTargetUrl>\\172.30.0.223\Central Document\Payal\AkshPatalReleases\03June2025</_PublishTargetUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="bin/advocateacountlink.aspx.442d1c81.compiled">
+      <publishTime>06/03/2025 14:42:23</publishTime>
+    </File>
+    <File Include="bin/advocatebranchlink.aspx.442d1c81.compiled">
+      <publishTime>06/03/2025 14:42:24</publishTime>
+    </File>
+    <File Include="bin/advocatebranchlink.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:41</publishTime>
+    </File>
+    <File Include="bin/advocatebranchmapping.aspx.442d1c81.compiled">
+      <publishTime>06/03/2025 14:42:24</publishTime>
+    </File>
+    <File Include="bin/advocatemaster.aspx.442d1c81.compiled">
+      <publishTime>06/03/2025 14:42:25</publishTime>
+    </File>
+    <File Include="bin/advocatemasterold.aspx.442d1c81.compiled">
+      <publishTime>06/03/2025 14:42:25</publishTime>
+    </File>
+    <File Include="bin/AjaxControlToolkit.dll">
+      <publishTime>06/23/2022 16:23:26</publishTime>
+    </File>
+    <File Include="bin/AkshPatal.dll">
+      <publishTime>06/03/2025 12:27:15</publishTime>
+    </File>
+    <File Include="bin/akshpatal.master.ec608581.compiled">
+      <publishTime>06/03/2025 14:42:19</publishTime>
+    </File>
+    <File Include="bin/AkshPatal.pdb">
+      <publishTime>09/11/2023 11:52:57</publishTime>
+    </File>
+    <File Include="bin/AkshPatal.XmlSerializers.dll">
+      <publishTime>06/03/2025 12:27:15</publishTime>
+    </File>
+    <File Include="bin/allegation.aspx.442d1c81.compiled">
+      <publishTime>06/03/2025 14:42:25</publishTime>
+    </File>
+    <File Include="bin/App_Code.compiled">
+      <publishTime>06/03/2025 14:42:18</publishTime>
+    </File>
+    <File Include="bin/App_Code.dll">
+      <publishTime>06/03/2025 14:42:18</publishTime>
+    </File>
+    <File Include="bin/App_Web_advocateacountlink.aspx.442d1c81.dll">
+      <publishTime>06/03/2025 14:42:23</publishTime>
+    </File>
+    <File Include="bin/App_Web_advocatebranchlink.aspx.442d1c81.dll">
+      <publishTime>06/03/2025 14:42:24</publishTime>
+    </File>
+    <File Include="bin/App_Web_advocatebranchlink.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:41</publishTime>
+    </File>
+    <File Include="bin/App_Web_advocatebranchmapping.aspx.442d1c81.dll">
+      <publishTime>06/03/2025 14:42:24</publishTime>
+    </File>
+    <File Include="bin/App_Web_advocatemaster.aspx.442d1c81.dll">
+      <publishTime>06/03/2025 14:42:25</publishTime>
+    </File>
+    <File Include="bin/App_Web_advocatemasterold.aspx.442d1c81.dll">
+      <publishTime>06/03/2025 14:42:25</publishTime>
+    </File>
+    <File Include="bin/App_Web_akshpatal.master.ec608581.dll">
+      <publishTime>06/03/2025 14:42:19</publishTime>
+    </File>
+    <File Include="bin/App_Web_allegation.aspx.442d1c81.dll">
+      <publishTime>06/03/2025 14:42:25</publishTime>
+    </File>
+    <File Include="bin/App_Web_authenticate.aspx.cc09902d.dll">
+      <publishTime>06/03/2025 14:42:20</publishTime>
+    </File>
+    <File Include="bin/App_Web_bd_dn_notices_generation.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:42</publishTime>
+    </File>
+    <File Include="bin/App_Web_bkup_dl_notices_generation.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:42</publishTime>
+    </File>
+    <File Include="bin/App_Web_branchallocationreport.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:42</publishTime>
+    </File>
+    <File Include="bin/App_Web_caseclosure.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:30</publishTime>
+    </File>
+    <File Include="bin/App_Web_casedescription.aspx.442d1c81.dll">
+      <publishTime>06/03/2025 14:42:26</publishTime>
+    </File>
+    <File Include="bin/App_Web_caserecording.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:30</publishTime>
+    </File>
+    <File Include="bin/App_Web_casestage.aspx.442d1c81.dll">
+      <publishTime>06/03/2025 14:42:26</publishTime>
+    </File>
+    <File Include="bin/App_Web_casetranrpt.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:43</publishTime>
+    </File>
+    <File Include="bin/App_Web_checkuserlinks.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:43</publishTime>
+    </File>
+    <File Include="bin/App_Web_classificationmaster.aspx.442d1c81.dll">
+      <publishTime>06/03/2025 14:42:26</publishTime>
+    </File>
+    <File Include="bin/App_Web_commonbutton.ascx.6be62623.dll">
+      <publishTime>06/03/2025 14:42:19</publishTime>
+    </File>
+    <File Include="bin/App_Web_commonsearchs.aspx.28963a75.dll">
+      <publishTime>06/03/2025 14:42:29</publishTime>
+    </File>
+    <File Include="bin/App_Web_confirmcontract.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:43</publishTime>
+    </File>
+    <File Include="bin/App_Web_confirmcontract_new.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:44</publishTime>
+    </File>
+    <File Include="bin/App_Web_contractallocationbranchwise_rpt.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:44</publishTime>
+    </File>
+    <File Include="bin/App_Web_contractallocationexception.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:44</publishTime>
+    </File>
+    <File Include="bin/App_Web_contractallocationexceptionv2.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:45</publishTime>
+    </File>
+    <File Include="bin/App_Web_contractallocationexc_rpt.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:45</publishTime>
+    </File>
+    <File Include="bin/App_Web_contractallocationnew.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:45</publishTime>
+    </File>
+    <File Include="bin/App_Web_contractallocationreport.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:46</publishTime>
+    </File>
+    <File Include="bin/App_Web_contract_download.aspx.23f0cc9d.dll">
+      <publishTime>06/03/2025 14:42:39</publishTime>
+    </File>
+    <File Include="bin/App_Web_contract_upload.aspx.23f0cc9d.dll">
+      <publishTime>06/03/2025 14:42:40</publishTime>
+    </File>
+    <File Include="bin/App_Web_courtbranchmapping.aspx.442d1c81.dll">
+      <publishTime>06/03/2025 14:42:26</publishTime>
+    </File>
+    <File Include="bin/App_Web_courtname.aspx.442d1c81.dll">
+      <publishTime>06/03/2025 14:42:27</publishTime>
+    </File>
+    <File Include="bin/App_Web_courttype.aspx.442d1c81.dll">
+      <publishTime>06/03/2025 14:42:27</publishTime>
+    </File>
+    <File Include="bin/App_Web_csoa.aspx.a61a87fa.dll">
+      <publishTime>06/03/2025 14:42:40</publishTime>
+    </File>
+    <File Include="bin/App_Web_csoa_recall.aspx.a61a87fa.dll">
+      <publishTime>06/03/2025 14:42:40</publishTime>
+    </File>
+    <File Include="bin/App_Web_default.aspx.cc09902d.dll">
+      <publishTime>06/03/2025 14:42:20</publishTime>
+    </File>
+    <File Include="bin/App_Web_dl_notices_generation.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:46</publishTime>
+    </File>
+    <File Include="bin/App_Web_downloadcontractsno.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:46</publishTime>
+    </File>
+    <File Include="bin/App_Web_downloadcontractsno_new.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:47</publishTime>
+    </File>
+    <File Include="bin/App_Web_dynamicdropdownfilter.ascx.6be62623.dll">
+      <publishTime>06/03/2025 14:42:50</publishTime>
+    </File>
+    <File Include="bin/App_Web_employeebranchlink.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:47</publishTime>
+    </File>
+    <File Include="bin/App_Web_employeestatelink.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:47</publishTime>
+    </File>
+    <File Include="bin/App_Web_frmnoticedownload.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:47</publishTime>
+    </File>
+    <File Include="bin/App_Web_hearingupdatebulkcreation.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:31</publishTime>
+    </File>
+    <File Include="bin/App_Web_hearingupdates.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:31</publishTime>
+    </File>
+    <File Include="bin/App_Web_laawardupdatebulkcreation.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:31</publishTime>
+    </File>
+    <File Include="bin/App_Web_lacaserecording.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:32</publishTime>
+    </File>
+    <File Include="bin/App_Web_lahearingupdatebulkcreation.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:32</publishTime>
+    </File>
+    <File Include="bin/App_Web_lahearingupdatebulkcreation_migdata.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:32</publishTime>
+    </File>
+    <File Include="bin/App_Web_lahearingupdates.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:33</publishTime>
+    </File>
+    <File Include="bin/App_Web_lanewcasestagebulkcreation.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:33</publishTime>
+    </File>
+    <File Include="bin/App_Web_lanewcasestagebulkcreation_mig.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:33</publishTime>
+    </File>
+    <File Include="bin/App_Web_lanewcasestageentry.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:34</publishTime>
+    </File>
+    <File Include="bin/App_Web_laorderupdate.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:34</publishTime>
+    </File>
+    <File Include="bin/App_Web_legalempolyee.master.ec608581.dll">
+      <publishTime>06/03/2025 14:42:23</publishTime>
+    </File>
+    <File Include="bin/App_Web_legalmaster2.master.ec608581.dll">
+      <publishTime>06/03/2025 14:42:29</publishTime>
+    </File>
+    <File Include="bin/App_Web_legalportfolio.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:48</publishTime>
+    </File>
+    <File Include="bin/App_Web_legalportfolioentry.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:48</publishTime>
+    </File>
+    <File Include="bin/App_Web_legalportfolioreport.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:48</publishTime>
+    </File>
+    <File Include="bin/App_Web_linkpreviuosmonthdata.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:49</publishTime>
+    </File>
+    <File Include="bin/App_Web_linktonoticeprocess.aspx.ac165b7d.dll">
+      <publishTime>06/03/2025 14:42:20</publishTime>
+    </File>
+    <File Include="bin/App_Web_lkp_advocate.aspx.2393c11d.dll">
+      <publishTime>06/03/2025 14:42:21</publishTime>
+    </File>
+    <File Include="bin/App_Web_lkp_advocate.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:49</publishTime>
+    </File>
+    <File Include="bin/App_Web_lkp_branch.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:49</publishTime>
+    </File>
+    <File Include="bin/App_Web_lkp_employee.aspx.2393c11d.dll">
+      <publishTime>06/03/2025 14:42:21</publishTime>
+    </File>
+    <File Include="bin/App_Web_lkp_employee.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:50</publishTime>
+    </File>
+    <File Include="bin/App_Web_lkp_employee1.aspx.2393c11d.dll">
+      <publishTime>06/03/2025 14:42:21</publishTime>
+    </File>
+    <File Include="bin/App_Web_lkp_employee2.aspx.2393c11d.dll">
+      <publishTime>06/03/2025 14:42:22</publishTime>
+    </File>
+    <File Include="bin/App_Web_lkp_employee3.aspx.2393c11d.dll">
+      <publishTime>06/03/2025 14:42:22</publishTime>
+    </File>
+    <File Include="bin/App_Web_lkp_employee4.aspx.2393c11d.dll">
+      <publishTime>06/03/2025 14:42:22</publishTime>
+    </File>
+    <File Include="bin/App_Web_lookup.aspx.2393c11d.dll">
+      <publishTime>06/03/2025 14:42:23</publishTime>
+    </File>
+    <File Include="bin/App_Web_mastersearch.aspx.2393c11d.dll">
+      <publishTime>06/03/2025 14:42:23</publishTime>
+    </File>
+    <File Include="bin/App_Web_monthlyprocess.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:50</publishTime>
+    </File>
+    <File Include="bin/App_Web_monthwisebranchalloc.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:50</publishTime>
+    </File>
+    <File Include="bin/App_Web_natureproceeding.aspx.442d1c81.dll">
+      <publishTime>06/03/2025 14:42:27</publishTime>
+    </File>
+    <File Include="bin/App_Web_newcasestagebulkcreation.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:34</publishTime>
+    </File>
+    <File Include="bin/App_Web_newcasestageentry.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:35</publishTime>
+    </File>
+    <File Include="bin/App_Web_noncontractcase.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:35</publishTime>
+    </File>
+    <File Include="bin/App_Web_noncontractcaseinformationentry.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:35</publishTime>
+    </File>
+    <File Include="bin/App_Web_notice.aspx.a61a87fa.dll">
+      <publishTime>06/03/2025 14:42:40</publishTime>
+    </File>
+    <File Include="bin/App_Web_noticerequest_new.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:51</publishTime>
+    </File>
+    <File Include="bin/App_Web_notice_generation.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:51</publishTime>
+    </File>
+    <File Include="bin/App_Web_orderupdate.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:36</publishTime>
+    </File>
+    <File Include="bin/App_Web_orderupdatebulkcreation.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:36</publishTime>
+    </File>
+    <File Include="bin/App_Web_periodwisereceiptreport.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:51</publishTime>
+    </File>
+    <File Include="bin/App_Web_preclouser.aspx.a61a87fa.dll">
+      <publishTime>06/03/2025 14:42:41</publishTime>
+    </File>
+    <File Include="bin/App_Web_recalladminprocess.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:52</publishTime>
+    </File>
+    <File Include="bin/App_Web_report.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:52</publishTime>
+    </File>
+    <File Include="bin/App_Web_search.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:36</publishTime>
+    </File>
+    <File Include="bin/App_Web_searchbasic.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:52</publishTime>
+    </File>
+    <File Include="bin/App_Web_search_la.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:37</publishTime>
+    </File>
+    <File Include="bin/App_Web_stateallocationauth1.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:52</publishTime>
+    </File>
+    <File Include="bin/App_Web_stateallocationauth2.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:53</publishTime>
+    </File>
+    <File Include="bin/App_Web_statewisecontractallocation.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:53</publishTime>
+    </File>
+    <File Include="bin/App_Web_subadvocatelink.aspx.442d1c81.dll">
+      <publishTime>06/03/2025 14:42:28</publishTime>
+    </File>
+    <File Include="bin/App_Web_subadvocatemaster.aspx.442d1c81.dll">
+      <publishTime>06/03/2025 14:42:28</publishTime>
+    </File>
+    <File Include="bin/App_Web_suballegation.aspx.442d1c81.dll">
+      <publishTime>06/03/2025 14:42:28</publishTime>
+    </File>
+    <File Include="bin/App_Web_subcasestage.aspx.442d1c81.dll">
+      <publishTime>06/03/2025 14:42:29</publishTime>
+    </File>
+    <File Include="bin/App_Web_test_seq.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:53</publishTime>
+    </File>
+    <File Include="bin/App_Web_transfercontract.aspx.6ddcb3c1.dll">
+      <publishTime>06/03/2025 14:42:37</publishTime>
+    </File>
+    <File Include="bin/App_Web_transfercontractapproval.aspx.6ddcb3c1.dll">
+      <publishTime>06/03/2025 14:42:38</publishTime>
+    </File>
+    <File Include="bin/App_Web_transfercontractstatus.aspx.6ddcb3c1.dll">
+      <publishTime>06/03/2025 14:42:38</publishTime>
+    </File>
+    <File Include="bin/App_Web_transfercourtname.aspx.6ddcb3c1.dll">
+      <publishTime>06/03/2025 14:42:38</publishTime>
+    </File>
+    <File Include="bin/App_Web_transfercourtnameapproval.aspx.6ddcb3c1.dll">
+      <publishTime>06/03/2025 14:42:39</publishTime>
+    </File>
+    <File Include="bin/App_Web_transfercourtnamestatus.aspx.6ddcb3c1.dll">
+      <publishTime>06/03/2025 14:42:39</publishTime>
+    </File>
+    <File Include="bin/App_Web_unallocatedbranchreport.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:54</publishTime>
+    </File>
+    <File Include="bin/App_Web_updateadvocateinfo.aspx.442d1c81.dll">
+      <publishTime>06/03/2025 14:42:29</publishTime>
+    </File>
+    <File Include="bin/App_Web_uploadcontractdetail.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:54</publishTime>
+    </File>
+    <File Include="bin/App_Web_uploadfile.aspx.e6693588.dll">
+      <publishTime>06/03/2025 14:42:37</publishTime>
+    </File>
+    <File Include="bin/App_Web_userimage.ashx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:54</publishTime>
+    </File>
+    <File Include="bin/App_Web_validcontract.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="bin/App_Web_viewcontractdetails.aspx.76ff77b3.dll">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="bin/authenticate.aspx.cc09902d.compiled">
+      <publishTime>06/03/2025 14:42:20</publishTime>
+    </File>
+    <File Include="bin/bd_dn_notices_generation.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:42</publishTime>
+    </File>
+    <File Include="bin/bkup_dl_notices_generation.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:42</publishTime>
+    </File>
+    <File Include="bin/branchallocationreport.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:42</publishTime>
+    </File>
+    <File Include="bin/BusinessAnalysis.dll">
+      <publishTime>05/16/2025 15:40:54</publishTime>
+    </File>
+    <File Include="bin/BusinessAnalysis.pdb">
+      <publishTime>08/20/2023 23:02:08</publishTime>
+    </File>
+    <File Include="bin/BusinessObject.dll">
+      <publishTime>05/16/2025 15:40:33</publishTime>
+    </File>
+    <File Include="bin/BusinessObject.pdb">
+      <publishTime>08/20/2023 23:02:07</publishTime>
+    </File>
+    <File Include="bin/caseclosure.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:30</publishTime>
+    </File>
+    <File Include="bin/casedescription.aspx.442d1c81.compiled">
+      <publishTime>06/03/2025 14:42:26</publishTime>
+    </File>
+    <File Include="bin/caserecording.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:30</publishTime>
+    </File>
+    <File Include="bin/casestage.aspx.442d1c81.compiled">
+      <publishTime>06/03/2025 14:42:26</publishTime>
+    </File>
+    <File Include="bin/casetranrpt.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:43</publishTime>
+    </File>
+    <File Include="bin/checkuserlinks.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:43</publishTime>
+    </File>
+    <File Include="bin/classificationmaster.aspx.442d1c81.compiled">
+      <publishTime>06/03/2025 14:42:26</publishTime>
+    </File>
+    <File Include="bin/commonbutton.ascx.6be62623.compiled">
+      <publishTime>06/03/2025 14:42:19</publishTime>
+    </File>
+    <File Include="bin/commonsearchs.aspx.28963a75.compiled">
+      <publishTime>06/03/2025 14:42:29</publishTime>
+    </File>
+    <File Include="bin/confirmcontract.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:43</publishTime>
+    </File>
+    <File Include="bin/confirmcontract_new.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:44</publishTime>
+    </File>
+    <File Include="bin/contractallocationbranchwise_rpt.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:44</publishTime>
+    </File>
+    <File Include="bin/contractallocationexception.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:44</publishTime>
+    </File>
+    <File Include="bin/contractallocationexceptionv2.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:45</publishTime>
+    </File>
+    <File Include="bin/contractallocationexc_rpt.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:45</publishTime>
+    </File>
+    <File Include="bin/contractallocationnew.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:45</publishTime>
+    </File>
+    <File Include="bin/contractallocationreport.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:46</publishTime>
+    </File>
+    <File Include="bin/contract_download.aspx.23f0cc9d.compiled">
+      <publishTime>06/03/2025 14:42:39</publishTime>
+    </File>
+    <File Include="bin/contract_upload.aspx.23f0cc9d.compiled">
+      <publishTime>06/03/2025 14:42:40</publishTime>
+    </File>
+    <File Include="bin/courtbranchmapping.aspx.442d1c81.compiled">
+      <publishTime>06/03/2025 14:42:26</publishTime>
+    </File>
+    <File Include="bin/courtname.aspx.442d1c81.compiled">
+      <publishTime>06/03/2025 14:42:27</publishTime>
+    </File>
+    <File Include="bin/courttype.aspx.442d1c81.compiled">
+      <publishTime>06/03/2025 14:42:27</publishTime>
+    </File>
+    <File Include="bin/csoa.aspx.a61a87fa.compiled">
+      <publishTime>06/03/2025 14:42:40</publishTime>
+    </File>
+    <File Include="bin/csoa_recall.aspx.a61a87fa.compiled">
+      <publishTime>06/03/2025 14:42:40</publishTime>
+    </File>
+    <File Include="bin/DataAccessLayer.dll">
+      <publishTime>05/16/2025 15:40:44</publishTime>
+    </File>
+    <File Include="bin/DataAccessLayer.pdb">
+      <publishTime>08/20/2023 23:02:07</publishTime>
+    </File>
+    <File Include="bin/default.aspx.cc09902d.compiled">
+      <publishTime>06/03/2025 14:42:20</publishTime>
+    </File>
+    <File Include="bin/dl_notices_generation.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:46</publishTime>
+    </File>
+    <File Include="bin/downloadcontractsno.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:46</publishTime>
+    </File>
+    <File Include="bin/downloadcontractsno_new.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:47</publishTime>
+    </File>
+    <File Include="bin/dynamicdropdownfilter.ascx.6be62623.compiled">
+      <publishTime>06/03/2025 14:42:50</publishTime>
+    </File>
+    <File Include="bin/employeebranchlink.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:47</publishTime>
+    </File>
+    <File Include="bin/employeestatelink.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:47</publishTime>
+    </File>
+    <File Include="bin/EPPlus.dll">
+      <publishTime>06/23/2022 16:23:25</publishTime>
+    </File>
+    <File Include="bin/ErrorLogwithPage.dll">
+      <publishTime>09/02/2021 12:47:16</publishTime>
+    </File>
+    <File Include="bin/ExceptionUtility.dll">
+      <publishTime>05/16/2025 15:40:33</publishTime>
+    </File>
+    <File Include="bin/ExceptionUtility.pdb">
+      <publishTime>08/16/2023 12:38:47</publishTime>
+    </File>
+    <File Include="bin/frmnoticedownload.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:47</publishTime>
+    </File>
+    <File Include="bin/hearingupdatebulkcreation.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:31</publishTime>
+    </File>
+    <File Include="bin/hearingupdates.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:31</publishTime>
+    </File>
+    <File Include="bin/Ionic.Zip.Reduced.dll">
+      <publishTime>09/02/2021 12:47:16</publishTime>
+    </File>
+    <File Include="bin/itextsharp.dll">
+      <publishTime>09/02/2021 12:48:48</publishTime>
+    </File>
+    <File Include="bin/laawardupdatebulkcreation.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:31</publishTime>
+    </File>
+    <File Include="bin/lacaserecording.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:32</publishTime>
+    </File>
+    <File Include="bin/lahearingupdatebulkcreation.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:32</publishTime>
+    </File>
+    <File Include="bin/lahearingupdatebulkcreation_migdata.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:32</publishTime>
+    </File>
+    <File Include="bin/lahearingupdates.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:33</publishTime>
+    </File>
+    <File Include="bin/lanewcasestagebulkcreation.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:33</publishTime>
+    </File>
+    <File Include="bin/lanewcasestagebulkcreation_mig.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:33</publishTime>
+    </File>
+    <File Include="bin/lanewcasestageentry.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:34</publishTime>
+    </File>
+    <File Include="bin/laorderupdate.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:34</publishTime>
+    </File>
+    <File Include="bin/legalempolyee.master.ec608581.compiled">
+      <publishTime>06/03/2025 14:42:24</publishTime>
+    </File>
+    <File Include="bin/legalmaster2.master.ec608581.compiled">
+      <publishTime>06/03/2025 14:42:30</publishTime>
+    </File>
+    <File Include="bin/legalportfolio.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:48</publishTime>
+    </File>
+    <File Include="bin/legalportfolioentry.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:48</publishTime>
+    </File>
+    <File Include="bin/legalportfolioreport.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:48</publishTime>
+    </File>
+    <File Include="bin/linkpreviuosmonthdata.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:49</publishTime>
+    </File>
+    <File Include="bin/linktonoticeprocess.aspx.ac165b7d.compiled">
+      <publishTime>06/03/2025 14:42:20</publishTime>
+    </File>
+    <File Include="bin/lkp_advocate.aspx.2393c11d.compiled">
+      <publishTime>06/03/2025 14:42:21</publishTime>
+    </File>
+    <File Include="bin/lkp_advocate.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:49</publishTime>
+    </File>
+    <File Include="bin/lkp_branch.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:49</publishTime>
+    </File>
+    <File Include="bin/lkp_employee.aspx.2393c11d.compiled">
+      <publishTime>06/03/2025 14:42:21</publishTime>
+    </File>
+    <File Include="bin/lkp_employee.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:50</publishTime>
+    </File>
+    <File Include="bin/lkp_employee1.aspx.2393c11d.compiled">
+      <publishTime>06/03/2025 14:42:21</publishTime>
+    </File>
+    <File Include="bin/lkp_employee2.aspx.2393c11d.compiled">
+      <publishTime>06/03/2025 14:42:22</publishTime>
+    </File>
+    <File Include="bin/lkp_employee3.aspx.2393c11d.compiled">
+      <publishTime>06/03/2025 14:42:22</publishTime>
+    </File>
+    <File Include="bin/lkp_employee4.aspx.2393c11d.compiled">
+      <publishTime>06/03/2025 14:42:22</publishTime>
+    </File>
+    <File Include="bin/lookup.aspx.2393c11d.compiled">
+      <publishTime>06/03/2025 14:42:23</publishTime>
+    </File>
+    <File Include="bin/mastersearch.aspx.2393c11d.compiled">
+      <publishTime>06/03/2025 14:42:23</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ApplicationBlocks.Data.dll">
+      <publishTime>09/02/2021 12:48:48</publishTime>
+    </File>
+    <File Include="bin/monthlyprocess.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:50</publishTime>
+    </File>
+    <File Include="bin/monthwisebranchalloc.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:50</publishTime>
+    </File>
+    <File Include="bin/natureproceeding.aspx.442d1c81.compiled">
+      <publishTime>06/03/2025 14:42:27</publishTime>
+    </File>
+    <File Include="bin/newcasestagebulkcreation.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:34</publishTime>
+    </File>
+    <File Include="bin/newcasestageentry.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:35</publishTime>
+    </File>
+    <File Include="bin/Newtonsoft.Json.Net20.dll">
+      <publishTime>09/02/2021 12:48:48</publishTime>
+    </File>
+    <File Include="bin/noncontractcase.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:35</publishTime>
+    </File>
+    <File Include="bin/noncontractcaseinformationentry.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:35</publishTime>
+    </File>
+    <File Include="bin/notice.aspx.a61a87fa.compiled">
+      <publishTime>06/03/2025 14:42:40</publishTime>
+    </File>
+    <File Include="bin/noticerequest_new.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:51</publishTime>
+    </File>
+    <File Include="bin/notice_generation.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:51</publishTime>
+    </File>
+    <File Include="bin/orderupdate.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:36</publishTime>
+    </File>
+    <File Include="bin/orderupdatebulkcreation.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:36</publishTime>
+    </File>
+    <File Include="bin/periodwisereceiptreport.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:51</publishTime>
+    </File>
+    <File Include="bin/preclouser.aspx.a61a87fa.compiled">
+      <publishTime>06/03/2025 14:42:41</publishTime>
+    </File>
+    <File Include="bin/recalladminprocess.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:52</publishTime>
+    </File>
+    <File Include="bin/report.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:52</publishTime>
+    </File>
+    <File Include="bin/search.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:36</publishTime>
+    </File>
+    <File Include="bin/searchbasic.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:52</publishTime>
+    </File>
+    <File Include="bin/search_la.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:37</publishTime>
+    </File>
+    <File Include="bin/stateallocationauth1.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:52</publishTime>
+    </File>
+    <File Include="bin/stateallocationauth2.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:53</publishTime>
+    </File>
+    <File Include="bin/statewisecontractallocation.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:53</publishTime>
+    </File>
+    <File Include="bin/subadvocatelink.aspx.442d1c81.compiled">
+      <publishTime>06/03/2025 14:42:28</publishTime>
+    </File>
+    <File Include="bin/subadvocatemaster.aspx.442d1c81.compiled">
+      <publishTime>06/03/2025 14:42:28</publishTime>
+    </File>
+    <File Include="bin/suballegation.aspx.442d1c81.compiled">
+      <publishTime>06/03/2025 14:42:28</publishTime>
+    </File>
+    <File Include="bin/subcasestage.aspx.442d1c81.compiled">
+      <publishTime>06/03/2025 14:42:29</publishTime>
+    </File>
+    <File Include="bin/test_seq.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:53</publishTime>
+    </File>
+    <File Include="bin/transfercontract.aspx.6ddcb3c1.compiled">
+      <publishTime>06/03/2025 14:42:37</publishTime>
+    </File>
+    <File Include="bin/transfercontractapproval.aspx.6ddcb3c1.compiled">
+      <publishTime>06/03/2025 14:42:38</publishTime>
+    </File>
+    <File Include="bin/transfercontractstatus.aspx.6ddcb3c1.compiled">
+      <publishTime>06/03/2025 14:42:38</publishTime>
+    </File>
+    <File Include="bin/transfercourtname.aspx.6ddcb3c1.compiled">
+      <publishTime>06/03/2025 14:42:38</publishTime>
+    </File>
+    <File Include="bin/transfercourtnameapproval.aspx.6ddcb3c1.compiled">
+      <publishTime>06/03/2025 14:42:39</publishTime>
+    </File>
+    <File Include="bin/transfercourtnamestatus.aspx.6ddcb3c1.compiled">
+      <publishTime>06/03/2025 14:42:39</publishTime>
+    </File>
+    <File Include="bin/unallocatedbranchreport.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:54</publishTime>
+    </File>
+    <File Include="bin/updateadvocateinfo.aspx.442d1c81.compiled">
+      <publishTime>06/03/2025 14:42:29</publishTime>
+    </File>
+    <File Include="bin/uploadcontractdetail.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:54</publishTime>
+    </File>
+    <File Include="bin/uploadfile.aspx.e6693588.compiled">
+      <publishTime>06/03/2025 14:42:37</publishTime>
+    </File>
+    <File Include="bin/userimage.ashx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:54</publishTime>
+    </File>
+    <File Include="bin/validcontract.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="bin/viewcontractdetails.aspx.76ff77b3.compiled">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="bin/webservice.asmx.cdcab7d2.compiled">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="bin/XMLReader.dll">
+      <publishTime>09/02/2021 12:48:48</publishTime>
+    </File>
+    <File Include="CSS/Default.css">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="CSS/GridviewCSS.css">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="CSS/Style.css">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="CSS/Styles.css">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="CSS/StyleSheet.css">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="Documents/AwardUpdate_Template.xlsx">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="Documents/CaseStage.xlsx">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="Documents/CaseStage_Mig.xlsx">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="Documents/HearingUpdate_Template.xlsx">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="ErrorLog.txt">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="excel/abc.xlsx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="excel/FinalExcel.xlsx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="ExcelExport/LinkToNoticeProcess.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Home/Authenticate.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Home/Default.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Images/33-1.gif">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/ajax_loader_large.gif">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/cal.gif">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/close.jpg">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/close.png">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/down-arrow.png">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/download.jpg">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/icon_download.png">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/icon_no_photo.png">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/Latestlogo.jpg">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/legal-module-logo.jpg">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/MahindraLogo.png">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/mmfsllogo.jpg">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/Process.gif">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/progress-indicator.gif">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/Signature.png">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/SIGNATURE_CH.BMP">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="j/app.js">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="j/jquery-1.4.1.min.js">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="j/jquery-ui.css">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="j/jquery-ui.min.js">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="j/jquery.min.js">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="j/Jqueryautocomplete.css">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="j/Jqueryautocomplete.min.css">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="j/quicksearch.js">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="j/ScrollableGridPlugin.js">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="Master/CommonSearch/Lkp_Advocate.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/CommonSearch/Lkp_Employee.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/CommonSearch/Lkp_Employee1.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/CommonSearch/Lkp_Employee2.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/CommonSearch/Lkp_Employee3.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/CommonSearch/Lkp_Employee4.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/CommonSearch/LookUp.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/CommonSearch/MasterSearch.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/CommonSearchs.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/Legal/AdvocateAcountLink.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/Legal/AdvocateBranchLink.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/Legal/AdvocateBranchMapping.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/Legal/AdvocateMaster.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/Legal/AdvocateMasterOld.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/Legal/Allegation.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/Legal/CaseDescription.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/Legal/CaseStage.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/Legal/ClassificationMaster.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/Legal/CourtBranchMapping.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/Legal/CourtName.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/Legal/CourtType.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/Legal/NatureProceeding.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/Legal/SubAdvocateLink.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/Legal/SubAdvocateMaster.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/Legal/SubAllegation.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/Legal/SubCaseStage.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Master/Legal/UpdateAdvocateInfo.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="PrecompiledApp.config">
+      <publishTime>06/03/2025 14:42:17</publishTime>
+    </File>
+    <File Include="Template/BulkContractFormat.xls">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Template/BulkContractFormat.xlsx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/CaseClosure.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/CaseRecording.aspx">
+      <publishTime>06/03/2025 14:42:55</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/HearingUpdateBulkCreation.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/HearingUpdates.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/LAAwardUpdateBulkCreation.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/LACaseRecording.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/LAHearingUpdateBulkCreation.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/LAHearingUpdateBulkCreation_MigData.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/LAHearingUpdates.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/LANewCaseStageBulkCreation.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/LANewCaseStageBulkCreation_MIG.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/LANewCaseStageEntry.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/LAOrderUpdate.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/NewCaseStageBulkCreation.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/NewCaseStageEntry.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/NonContractCase.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/NonContractCaseInformationEntry.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/OrderUpdate.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/OrderUpdateBulkCreation.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/Search.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/Search_LA.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/UploadFile.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transfer/TransferContract.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transfer/TransferContractApproval.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transfer/TransferContractStatus.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transfer/TransferCourtName.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transfer/TransferCourtNameApproval.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Transfer/TransferCourtNameStatus.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/AdvocateBranchLink.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/BD_DN_Notices_Generation.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/BKUP_DL_Notices_Generation.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/BranchAllocationReport.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/CaseTranRpt.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/CheckUserLinks.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/ConfirmContract.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/ConfirmContract_New.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/Contract/Contract_Download.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/Contract/Contract_Upload.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/Contract/MyFiles.xls">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/Contract/test.xls">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/Contract/TestExcel">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/Contract/TestExcel %286%29.xls">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/Contract/TestExcel %287%29.xls">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/Contract/TestExcel.xls">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/ContractAllocationBranchWise_Rpt.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/ContractAllocationException.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/ContractAllocationExceptionV2.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/ContractAllocationExc_Rpt.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/ContractAllocationNew.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/ContractAllocationReport.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/DL_Notices_Generation.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/DownloadContractsNo.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/DownloadContractsNo_New.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/EmployeeBranchLink.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/EmployeeStateLink.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/frmNoticeDownload.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/LegalPortfolio.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/LegalPortfolioEntry.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/LegalPortfolioReport.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/LinkPreviuosMonthData.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/Lkp_Advocate.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/Lkp_Branch.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/Lkp_Employee.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/MonthlyProcess.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/MonthWiseBranchAlloc.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/Notice/CSOA.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/Notice/CSOA_Recall.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/Notice/Notice.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/Notice/PreClouser.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/Notice/Preclouser.htm">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/NoticeRequest_New.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/Notice_Generation.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/PeriodWiseReceiptReport.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/Recall Notices/Reminder Notices/Reminder Notices_201006/201301ABC.pdf">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/RecallAdminProcess.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/Report.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/SearchBasic.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/StateAllocationAuth1.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/StateAllocationAuth2.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/StateWiseContractAllocation.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/test_seq.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/UnallocatedBranchReport.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/UploadContractDetail.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/UserImage.ashx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/ValidContract.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="UI/viewContractdetails.aspx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="Web References/Sequence/Reference.map">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>05/13/2025 12:21:18</publishTime>
+    </File>
+    <File Include="WebDev.config">
+      <publishTime>08/16/2023 12:28:37</publishTime>
+    </File>
+    <File Include="WebLive.config">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="WebService.asmx">
+      <publishTime>06/03/2025 14:42:56</publishTime>
+    </File>
+    <File Include="XML/Report.xml">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="XML/ReportFormat.xml">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+  </ItemGroup>
+</Project>

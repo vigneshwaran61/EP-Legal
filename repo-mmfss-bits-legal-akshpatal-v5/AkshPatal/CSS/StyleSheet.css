@@ -1,0 +1,91 @@
+﻿
+.DropWondStyle
+{
+    font-size: 8pt;
+    font-family: Verdana;
+        width:150px;
+}
+.Txt
+{
+    font-size: 8pt;
+    font-family: Verdana;
+        width:145px;
+}
+
+.GridStyle
+{
+    font-size: 8pt;
+    font-family: Verdana;
+}
+.EmptyGridStyle
+{
+    font-size: 10pt;
+    font-family: Verdana;
+   
+}
+ .Label
+{
+  font-family: Verdana;
+  font-size: 8pt;
+  font-weight:normal;
+}           
+ 
+        
+.Text
+{
+    font-size: 8pt;
+    font-family: Verdana;
+
+}
+
+.CompletionList
+{
+    font-size: 10px;
+    width: 150px;
+    height: 50px;
+    border: solid 1px #006699;
+    padding-left: 0px;
+    background-color: White;
+}
+.CompletionListItem
+{
+    font-size: 10px;
+    font-weight: normal;
+}
+.CompletionListHighlightedItem
+{
+    font-size: 10px;
+    font-weight: bold;
+    color: White;
+    background-color: #006699;
+    cursor: pointer;
+}
+
+#divwidth
+{
+    width: 150px !important;
+}
+#divwidth div
+{
+    width: 150px !important;
+}
+ .Button
+{
+    
+    font-size:8pt;
+    font-family:Verdana;   
+    font-weight:normal;
+}
+.updatetxt
+{
+    margin:280 160px 180px 460px;
+    
+}
+.dropdownlist
+{
+    width:127px;
+    height:20px;
+    font-family: Verdana;
+    font-size: 8pt;
+    font-weight:normal;
+}

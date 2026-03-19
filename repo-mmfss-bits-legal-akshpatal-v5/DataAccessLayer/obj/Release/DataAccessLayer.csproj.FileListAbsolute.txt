@@ -1,0 +1,37 @@
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\DataAccessLayer.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\DataAccessLayer.pdb
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\BusinessObject.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\EPPlus.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\ExceptionUtility.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\Microsoft.ApplicationBlocks.Data.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\BusinessObject.pdb
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\ExceptionUtility.pdb
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\obj\Release\DataAccessLayer.csprojAssemblyReference.cache
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\obj\Release\DataAccessLayer.csproj.CoreCompileInputs.cache
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\obj\Release\DataAccessLayer.csproj.CopyComplete
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\obj\Release\DataAccessLayer.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\obj\Release\DataAccessLayer.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\DataAccessLayer.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\DataAccessLayer.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\BusinessObject.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\EPPlus.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\ExceptionUtility.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\Microsoft.ApplicationBlocks.Data.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\BusinessObject.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\ExceptionUtility.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\obj\Release\DataAccessLayer.csprojAssemblyReference.cache
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\obj\Release\DataAccessLayer.csproj.CoreCompileInputs.cache
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\obj\Release\DataAccessLayer.csproj.CopyComplete
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\obj\Release\DataAccessLayer.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\obj\Release\DataAccessLayer.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\DataAccessLayer.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\DataAccessLayer.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\BusinessObject.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\EPPlus.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\ExceptionUtility.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\Microsoft.ApplicationBlocks.Data.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\BusinessObject.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\bin\Release\ExceptionUtility.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\obj\Release\DataAccessLayer.csprojResolveAssemblyReference.cache
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\obj\Release\DataAccessLayer.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\DataAccessLayer\obj\Release\DataAccessLayer.pdb

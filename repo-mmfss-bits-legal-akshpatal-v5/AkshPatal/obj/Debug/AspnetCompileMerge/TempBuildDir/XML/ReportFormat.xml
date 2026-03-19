@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<root>
+	-<Content id="1">
+		<Header> MAHINDRA &#38;	MAHINDRA FINANCIAL SERVICES LTD.</Header>
+		<SubHeader1>2ND FLR, SADHANA HOUSE,BEHIND MAHINDRA TOWERS,570 P B MARG,WORLI,</SubHeader1>
+		<SubHeader2>MUMBAI-400018,MAHARASHTRA</SubHeader2>
+		<Desc1>
+			To,                                                                            DATE - NOTICE_DATE_VALUE
+
+
+
+
+
+			CUS_NAME_VALUE
+
+			GAR1_NAME_VALUE
+
+			GAR2_NAME_VALUE
+
+
+			Subject: Recall of Loan Agreement No: AGREEMENT_NO_VALUE
+
+
+			We refer to the loan agreement No.AGREEMENT_NO_VALUE dated DUE_DATE_VALUE executed by you as a borrower and
+			guarantor, for the financial assitance provided by us to you for the purchase of vehicle,;
+			Make VAHICLE_NAME_VALUE, Regn. No. - VAHICLE_REGNO_VALUE,
+			Engine No. - VAHICLE_ENGNO_VALUE and chasis No.- VAHICLE_CHNO_VALUE.
+
+
+			As per the terms and conditions of the loan agreement, you have to pay installments on monthly
+			basis in discharge of your loan obligation.
+
+
+			You have been very irregular in the payment and committed default time and again. Despite
+			repeated follow up, you choose to ignore the same and continued to default.
+
+
+			Thus, you have committed breach of contract.In view of this, we hereby terminate the contract and
+			call upon you to pay a sum of Rs.PAY_RUPEES_VALUE /- being the total dues payable as per the contract immediately.
+			The details of the same are given below. If you fail to pay the dues, we will be constrained to initiate
+			appropriate legal action against you, which please note.
+
+
+			WORKING OF TOTAL DUES PAYABLE TOWARDS AGREEMENT N0.AGREEMENT_NO_VALUE as on ON_DATE_VALUE
+			DUE HEAD AMOUNT(Rs.)   DEDUCTIONS HEAD   AMOUNT(Rs.)
+			Amount Outstanding AMT_OUT_VALUE
+
+			Future Principal Loan LOAN_VALUE
+
+			Penalty On Closure PENALTY_ON_CLOUSURE_VALUE
+
+			Interveneing Chrgs INTERVENEING_CHRGS_VALUE
+
+			Delayed Payment Chrgs DELAYED_PAYMENT_CHRGS_VALUE
+
+			--------------
+
+			Total TOTAL_VALUE
+
+
+
+			NET AMOUNT PAYABLE Rs. NET_AMT_VALUE
+
+
+
+
+			Thanking You
+
+
+
+			Your Sincerely
+			Authorised Signatory
+		</Desc1>
+
+		<Name>
+			NOTICE_DATE_VALUE|
+			CUS_NAME_VALUE|
+			GAR1_NAME_VALUE|
+			GAR2_NAME_VALUE|
+			AGREEMENT_NO_VALUE|
+			DUE_DATE_VALUE|
+			VAHICLE_NAME_VALUE|
+			VAHICLE_REGNO_VALUE|
+			VAHICLE_ENGNO_VALUE|
+			VAHICLE_CHNO_VALUE|
+
+			PAY_RUPEES_VALUE|
+			LOAN_VALUE|
+			PENALTY_ON_CLOUSURE_VALUE|
+			INTERVENEING_CHRGS_VALUE|
+
+			DELAYED_PAYMENT_CHRGS_VALUE|
+			TOTAL_VALUE|
+			NET_AMT_VALUE
+		</Name>
+		
+	</Content>
+
+</root>
+

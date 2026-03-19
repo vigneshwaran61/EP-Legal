@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{3A824933-1B34-4721-973E-A56F0A2FBBEC}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>DataAccessLayer</RootNamespace>
+    <AssemblyName>DataAccessLayer</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EPPlus">
+      <HintPath>\\172.30.0.223\Central Document\Payal\DLL\Akshpatal\bin\EPPlus.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ApplicationBlocks.Data">
+      <HintPath>\\172.30.0.223\Central Document\Payal\DLL\MoveFileCount\Microsoft.ApplicationBlocks.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="office">
+      <HintPath>\\172.30.0.223\Central Document\Payal\DLL\Akshpatal\bin\office.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AdvocateBranchLinkDal.cs" />
+    <Compile Include="AdvocateBranchMapDAL.cs" />
+    <Compile Include="AdvocateMasterDal.cs" />
+    <Compile Include="AlligationDal.cs" />
+    <Compile Include="BranchRptDAL.cs" />
+    <Compile Include="CaseClosureDAL.cs" />
+    <Compile Include="CaseDescriptionDal.cs" />
+    <Compile Include="CaseRecordingDal.cs" />
+    <Compile Include="CaseStageDal.cs" />
+    <Compile Include="CheckUserLinksDAL.cs" />
+    <Compile Include="ClassificationMasterDAL.cs" />
+    <Compile Include="clsLegal.cs" />
+    <Compile Include="CommonDAL.cs" />
+    <Compile Include="CompanyLevelReportDal.cs" />
+    <Compile Include="ConfirmContractDAL.cs" />
+    <Compile Include="Connection.cs" />
+    <Compile Include="ContractAllocationExceptionDAL.cs" />
+    <Compile Include="ContractAllocationExceptionV2DAL.cs" />
+    <Compile Include="ContractAllocationReportDAL.cs" />
+    <Compile Include="ContractDownloadDal.cs" />
+    <Compile Include="CourtBranchMapDAL.cs" />
+    <Compile Include="CourtNameDal.cs" />
+    <Compile Include="CourtTypeDal.cs" />
+    <Compile Include="CSOA_RecallDAL.cs" />
+    <Compile Include="DAL.cs" />
+    <Compile Include="DBConnect.cs" />
+    <Compile Include="DisplayInfoInHTML_DAL.cs" />
+    <Compile Include="DLNoticeDAL.cs" />
+    <Compile Include="DomainClass.cs" />
+    <Compile Include="EmployeeStateLinkDal.cs" />
+    <Compile Include="ExcelHelper.cs" />
+    <Compile Include="ExcelPackageExtensions.cs" />
+    <Compile Include="Export2Excel.cs" />
+    <Compile Include="HearingUpdateDal.cs" />
+    <Compile Include="Impersonate.cs" />
+    <Compile Include="LAAwardUpdateBulkCreationDAL.cs" />
+    <Compile Include="LACaseRecordingDal.cs" />
+    <Compile Include="LAHearingUpdateBulkCreationDAL.cs" />
+    <Compile Include="LAHearingUpdateBulkCreationMigDataDAL.cs" />
+    <Compile Include="LAHearingUpdateDal.cs" />
+    <Compile Include="LANewCaseStageBulkCreationDAL.cs" />
+    <Compile Include="LANewCaseStageBulkCreation_MigData_DAL.cs" />
+    <Compile Include="LAOrderUpdatesDal.cs" />
+    <Compile Include="LegalPortfolioDAL.cs" />
+    <Compile Include="LoopUpDAL.cs" />
+    <Compile Include="MenuClass.cs" />
+    <Compile Include="MenuDal.cs" />
+    <Compile Include="MenuDal2.cs" />
+    <Compile Include="MonthlyProcessDAL.cs" />
+    <Compile Include="NatureProceedingDal.cs" />
+    <Compile Include="NewCaseStageEntryDAL.cs" />
+    <Compile Include="NonContractCaseDAL.cs" />
+    <Compile Include="NonContractCaseInformationEntryDAL.cs" />
+    <Compile Include="Notice_GenerationDAL.cs" />
+    <Compile Include="OrderUpdatesDal.cs" />
+    <Compile Include="PentahoDAL.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RecallAdminProcessDAL.cs" />
+    <Compile Include="RecallNoticeDal.cs" />
+    <Compile Include="RecallNoticeTextDal.cs" />
+    <Compile Include="ReportDAL.cs" />
+    <Compile Include="SessionDAL.cs" />
+    <Compile Include="SubAdvocateLinkDAL.cs" />
+    <Compile Include="SubAdvocateMasterDAL.cs" />
+    <Compile Include="TransferContractDAL.cs" />
+    <Compile Include="TransferContractStatusDAL.cs" />
+    <Compile Include="TransferCourtNameDAL.cs" />
+    <Compile Include="TransferCourtNameStatusDAL.cs" />
+    <Compile Include="UploadContractDetailDAL.cs" />
+    <Compile Include="UploadFileDAL.cs" />
+    <Compile Include="UserLoginDal.cs" />
+    <Compile Include="UserLoginDAL2.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BusinessObject\BusinessObject.csproj">
+      <Project>{0d157414-bde9-4ff0-a69a-1731b051ace8}</Project>
+      <Name>BusinessObject</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ExceptionUtility\ExceptionUtility.csproj">
+      <Project>{ca992fc7-a483-4216-9f94-9b5810245683}</Project>
+      <Name>ExceptionUtility</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Debug\BusinessObject.dll" />
+    <Content Include="bin\Debug\BusinessObject.pdb" />
+    <Content Include="bin\Debug\DataAccessLayer.dll" />
+    <Content Include="bin\Debug\DataAccessLayer.pdb" />
+    <Content Include="bin\Debug\EPPlus.dll" />
+    <Content Include="bin\Debug\ExceptionUtility.dll" />
+    <Content Include="bin\Debug\ExceptionUtility.pdb" />
+    <Content Include="bin\Debug\Microsoft.ApplicationBlocks.Data.dll" />
+    <Content Include="bin\Release\DataAccessLayer.dll" />
+    <Content Include="bin\Release\DataAccessLayer.pdb" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

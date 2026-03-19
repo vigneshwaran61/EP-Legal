@@ -1,0 +1,161 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Data;
+using System.Data.SqlClient;
+//using Microsoft.ApplicationBlocks.Data;
+using System.Configuration;
+
+public class EmployeeStateLinkDal
+{
+    string Conn;
+	public EmployeeStateLinkDal()
+	{
+        try
+        {
+            Conn = ConfigurationManager.AppSettings["ConnectionString"].ToString();
+        }
+        catch(Exception ex)
+        {       
+            ExceptionLog.LogException(ex, ex.Source);
+        } 
+    }
+   
+    public DataTable GetEmpList(string EmpCode, string EmpName, ref string Err)
+    {
+        SqlConnection connStr = new SqlConnection(Conn);
+        try
+        {
+            SqlParameter[] param = new SqlParameter[2];
+            if (!string.IsNullOrEmpty(EmpCode))
+            {
+                param[0] = new SqlParameter("@Code", EmpCode);
+            }
+            else
+            {
+                param[0] = new SqlParameter("@Code", DBNull.Value);
+            }
+            if (!string.IsNullOrEmpty(EmpName))
+            {
+
+                param[1] = new SqlParameter("@Name", EmpName);
+            }
+            else
+            {
+                param[1] = new SqlParameter("@Name", DBNull.Value);
+            }
+
+            DataSet ds = SqlHelper.ExecuteDataset(connStr, CommandType.StoredProcedure, "usp_Lgl_Get_EmpDataForLkp", param);
+            return ds.Tables[0];
+
+        }
+        catch (Exception ex)
+        {
+            Err = ex.Message.ToString();
+            ExceptionLog.LogException(ex, ex.Source);
+            return null;
+        }
+    }
+    public DataTable GetState(ref string Err)
+    {
+        SqlConnection connStr = new SqlConnection(Conn);
+        try
+        {
+            DataSet ds = SqlHelper.ExecuteDataset(connStr, CommandType.StoredProcedure, "usp_Lgl_GetState");
+            return ds.Tables[0];
+        }
+        catch (Exception ex)
+        {
+            Err = ex.Message.ToString();
+            ExceptionLog.LogException(ex, ex.Source);
+            return null;
+        }
+    }
+    public DataTable GetStateMapped(string EmpCode,ref string Err)
+    {
+        SqlConnection connStr = new SqlConnection(Conn);
+        try
+        {
+            SqlParameter[] param = new SqlParameter[1];
+            param[0] = new SqlParameter("@EntityID", EmpCode);
+            DataSet ds = SqlHelper.ExecuteDataset(connStr, CommandType.StoredProcedure, "USP_lgl_GetMappedStates", param);
+            return ds.Tables[0];
+
+        }
+        catch (Exception ex)
+        {
+            Err = ex.Message.ToString();
+            ExceptionLog.LogException(ex, ex.Source);
+            return null;
+        }
+    }
+    public int SAVE_STATE_HEAD(EmployeeStateLinkBO objEmpStateLnkBo, ref string Err)
+    {
+        int result = 0;
+        try
+        {
+            SqlParameter[] sqlparam = new SqlParameter[16];
+
+            sqlparam[0] = new SqlParameter("@f_hrisCd", objEmpStateLnkBo.HrisCd);
+            sqlparam[1] = new SqlParameter("@f_SapCd", objEmpStateLnkBo.EntityID);
+            sqlparam[2] = new SqlParameter("@f_EmpNm", objEmpStateLnkBo.EntityName);
+            sqlparam[3] = new SqlParameter("@f_stateSNCd", objEmpStateLnkBo.StateSNCd);
+            sqlparam[4] = new SqlParameter("@f_StateGeoCd", objEmpStateLnkBo.StateCode);
+            sqlparam[5] = new SqlParameter("@f_StateNm", objEmpStateLnkBo.StateName);
+            sqlparam[6] = new SqlParameter("@f_active", objEmpStateLnkBo.Active);
+            sqlparam[7] = new SqlParameter("@f_ActiveFrom", objEmpStateLnkBo.ActiveFrom);
+            if (objEmpStateLnkBo.ActiveTill == DateTime.MinValue)
+                sqlparam[8] = new SqlParameter("@f_ActiveTill", DBNull.Value);
+            else
+                sqlparam[8] = new SqlParameter("@f_ActiveTill", objEmpStateLnkBo.ActiveTill);
+            sqlparam[9] = new SqlParameter("@f_CreatedID", objEmpStateLnkBo.CreatedID);
+            sqlparam[10] = new SqlParameter("@f_CreatedType", objEmpStateLnkBo.CreatedType);
+            sqlparam[11] = new SqlParameter("@f_CreatedIP", objEmpStateLnkBo.CreatedIP);
+            sqlparam[12] = new SqlParameter("@f_CreatedBy", objEmpStateLnkBo.CreatedBy);
+            sqlparam[13] = new SqlParameter("@f_CreatedByUName", objEmpStateLnkBo.CreatedByUname);
+            sqlparam[14] = new SqlParameter("@f_SessionID", objEmpStateLnkBo.SessionID);
+            sqlparam[15] = new SqlParameter("@f_FormCode", objEmpStateLnkBo.FormCode);
+
+            result = SqlHelper.ExecuteNonQuery(Conn, CommandType.StoredProcedure, "usp_lgl_Insert_Lgl_StateHead", sqlparam);
+
+            return result;
+        }
+        catch (Exception ex)
+        {
+            Err = ex.Message.ToString();
+            ExceptionLog.LogException(ex, ex.Source);
+            return 0;
+        }
+    }
+
+    public int UPDATE_STATE_HEAD(EmployeeStateLinkBO objEmpStateLnkBo, ref string Err)
+    {
+        int result = 0;
+        try
+        {
+            SqlParameter[] sqlparam = new SqlParameter[10];
+           
+            sqlparam[0] = new SqlParameter("@f_SapCd", objEmpStateLnkBo.EntityID);         
+            sqlparam[1] = new SqlParameter("@f_StateGeoCd", objEmpStateLnkBo.StateCode);       
+            sqlparam[2] = new SqlParameter("@f_active", objEmpStateLnkBo.Active);        
+            sqlparam[3] = new SqlParameter("@f_UpdatedID", objEmpStateLnkBo.UpdatedId);
+            sqlparam[4] = new SqlParameter("@f_UpdatedType", objEmpStateLnkBo.UpdatedType);
+            sqlparam[5] = new SqlParameter("@f_UpdatedIP", objEmpStateLnkBo.UpdatedIP);
+            sqlparam[6] = new SqlParameter("@f_UpdatedBy", objEmpStateLnkBo.UpdatedBy);
+            sqlparam[7] = new SqlParameter("@f_UpdatedByUName", objEmpStateLnkBo.UpdatedByUName);
+            sqlparam[8] = new SqlParameter("@f_SessionID", objEmpStateLnkBo.SessionID);
+            sqlparam[9] = new SqlParameter("@f_FormCode", objEmpStateLnkBo.FormCode);
+
+            result = SqlHelper.ExecuteNonQuery(Conn, CommandType.StoredProcedure, "usp_lgl_Update_Lgl_StateHead", sqlparam);
+
+            return result;
+        }
+        catch (Exception ex)
+        {
+            Err = ex.Message.ToString();
+            ExceptionLog.LogException(ex, ex.Source);
+            return 0;
+        }
+    }
+}

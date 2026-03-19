@@ -1,0 +1,4576 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="GET_MFEKA_ADUSER_EMAIL_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_MFEKA_ADUSER_EMAIL_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_MFEKA_ADUSER_EMAIL_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_PAYTERM_MST_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_PAYTERM_MST_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_PAYTERM_MST_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_REMARKS_MST_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_REMARKS_MST_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_REMARKS_MST_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_SOURCE_MST_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_SOURCE_MST_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_SOURCE_MST_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_SOURCEPAYTERM_LNK_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_SOURCEPAYTERM_LNK_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_SOURCEPAYTERM_LNK_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_SOURCEREMARKS_LNK_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_SOURCEREMARKS_LNK_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_SOURCEREMARKS_LNK_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_RATEREV_HDR_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_RATEREV_HDR_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_RATEREV_HDR_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_RATEREV_DTL_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_RATEREV_DTL_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_RATEREV_DTL_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_APPROVAL_DTL_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_APPROVAL_DTL_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_APPROVAL_DTL_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_WF_PROCNATURE_MST_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_WF_PROCNATURE_MST_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_WF_PROCNATURE_MST_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_WF_GROUP_MST_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_WF_GROUP_MST_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_WF_GROUP_MST_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_WF_PROC_GRP_USR_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_WF_PROC_GRP_USR_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_WF_PROC_GRP_USR_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_WF_PROC_HDR_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_WF_PROC_HDR_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_WF_PROC_HDR_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_WF_PROC_DTL_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_WF_PROC_DTL_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_WF_PROC_DTL_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_WF_REQ_QUEUE_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_WF_REQ_QUEUE_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_WF_REQ_QUEUE_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_WF_REQ_STATUS_DTL_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_WF_REQ_STATUS_DTL_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_WF_REQ_STATUS_DTL_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_LOT_HDR_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_LOT_HDR_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_LOT_HDR_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_LOT_DTL_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_LOT_DTL_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_LOT_DTL_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_BATCH_All_HDR_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_BATCH_All_HDR_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_BATCH_All_HDR_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_BATCH_All_DTL_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_BATCH_All_DTL_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_BATCH_All_DTL_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLegalSysCaseNo">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetLegalSysCaseNoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLegalSysCaseNoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_REQ_CAN_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_REQ_CAN_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_REQ_CAN_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_BATCH_HDR_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_BATCH_HDR_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_BATCH_HDR_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_BATCH_DTL_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_BATCH_DTL_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_BATCH_DTL_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_INV_HDR_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_INV_HDR_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_INV_HDR_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_INV_DTL_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_INV_DTL_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_INV_DTL_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_PMNT_REQ_HDR_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_PMNT_REQ_HDR_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_PMNT_REQ_HDR_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_PMNT_REQ_DTL_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_PMNT_REQ_DTL_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_PMNT_REQ_DTL_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_WF_STAT_FLAG_MST_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_WF_STAT_FLAG_MST_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_WF_STAT_FLAG_MST_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_WF_REQ_STAT_DTL_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_WF_REQ_STAT_DTL_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_WF_REQ_STAT_DTL_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_WF_REQ_QUEUE_DTL_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_WF_REQ_QUEUE_DTL_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_WF_REQ_QUEUE_DTL_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_WF_REQUEST_DTL_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_WF_REQUEST_DTL_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_WF_REQUEST_DTL_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_WF_COMM_HDR_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_WF_COMM_HDR_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_WF_COMM_HDR_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_LOTQUEUE_DTL_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_LOTQUEUE_DTL_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_LOTQUEUE_DTL_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_BATCHQUEUE_DTL_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_BATCHQUEUE_DTL_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_BATCHQUEUE_DTL_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_PROC_GRP_USR_QUEUE_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_PROC_GRP_USR_QUEUE_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_PROC_GRP_USR_QUEUE_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_LOT_TRANS_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_LOT_TRANS_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_LOT_TRANS_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_BATCH_TRANS_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_BATCH_TRANS_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_BATCH_TRANS_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_PROC_GRP_USR_TRANS_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_PROC_GRP_USR_TRANS_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_PROC_GRP_USR_TRANS_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LGL_ARB_COURTCASENO_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LGL_ARB_COURTCASENO_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LGL_ARB_COURTCASENO_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LGL_SUB_ADV_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LGL_SUB_ADV_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LGL_SUB_ADV_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_STMT_GEN_DTL_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_STMT_GEN_DTL_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_STMT_GEN_DTL_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_STMT_GEN_HDR_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_STMT_GEN_HDR_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_STMT_GEN_HDR_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_INV_HDR">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_INV_HDRResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_INV_HDRResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_INV_DTL">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_INV_DTLResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_INV_DTLResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LGL_SUB_ADV_LNK_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LGL_SUB_ADV_LNK_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LGL_SUB_ADV_LNK_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LGL_CASESTAGE_QUEUE_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LGL_CASESTAGE_QUEUE_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LGL_CASESTAGE_QUEUE_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LGL_HEARING_QUEUE_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LGL_HEARING_QUEUE_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LGL_HEARING_QUEUE_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LGL_AWARD_QUEUE_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LGL_AWARD_QUEUE_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LGL_AWARD_QUEUE_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LGL_CASESTAGE_TRAN_ID_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LGL_CASESTAGE_TRAN_ID_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LGL_CASESTAGE_TRAN_ID_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LGL_HEARING_TRAN_ID_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LGL_HEARING_TRAN_ID_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LGL_HEARING_TRAN_ID_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LGL_AWARD_TRAN_ID_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LGL_AWARD_TRAN_ID_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LGL_AWARD_TRAN_ID_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_CANCELREQUEST_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_CANCELREQUEST_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_CANCELREQUEST_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_PAYQUE_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_PAYQUE_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_PAYQUE_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_PAYTRANID_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_PAYTRANID_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_PAYTRANID_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_OFAS_PAY_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_OFAS_PAY_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_OFAS_PAY_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_IB_REQ_HDR_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_IB_REQ_HDR_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_IB_REQ_HDR_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_IB_REQ_DTL_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_IB_REQ_DTL_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_IB_REQ_DTL_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_IBE_APPROVAL_DTL_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_IBE_APPROVAL_DTL_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_IBE_APPROVAL_DTL_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_TRN_MIGTRANS_HDR">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_TRN_MIGTRANS_HDRResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_TRN_MIGTRANS_HDRResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_TRN_MIGTRANS_DTL">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_TRN_MIGTRANS_DTLResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_TRN_MIGTRANS_DTLResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_TRN_MIGCON_QUEUE_DTL">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_TRN_MIGCON_QUEUE_DTLResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_TRN_MIGCON_QUEUE_DTLResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_LA_TRN_MIGCON_TRANS">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_LA_TRN_MIGCON_TRANSResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_LA_TRN_MIGCON_TRANSResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="string" nillable="true" type="s:string" />
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="GET_MFEKA_ADUSER_EMAIL_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_MFEKA_ADUSER_EMAIL_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_MFEKA_ADUSER_EMAIL_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_MFEKA_ADUSER_EMAIL_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PAYTERM_MST_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_PAYTERM_MST_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PAYTERM_MST_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_PAYTERM_MST_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_REMARKS_MST_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_REMARKS_MST_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_REMARKS_MST_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_REMARKS_MST_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_SOURCE_MST_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_SOURCE_MST_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_SOURCE_MST_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_SOURCE_MST_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_SOURCEPAYTERM_LNK_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_SOURCEPAYTERM_LNK_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_SOURCEPAYTERM_LNK_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_SOURCEPAYTERM_LNK_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_SOURCEREMARKS_LNK_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_SOURCEREMARKS_LNK_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_SOURCEREMARKS_LNK_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_SOURCEREMARKS_LNK_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_RATEREV_HDR_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_RATEREV_HDR_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_RATEREV_HDR_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_RATEREV_HDR_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_RATEREV_DTL_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_RATEREV_DTL_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_RATEREV_DTL_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_RATEREV_DTL_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_APPROVAL_DTL_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_APPROVAL_DTL_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_APPROVAL_DTL_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_APPROVAL_DTL_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_PROCNATURE_MST_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_WF_PROCNATURE_MST_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_PROCNATURE_MST_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_WF_PROCNATURE_MST_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_GROUP_MST_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_WF_GROUP_MST_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_GROUP_MST_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_WF_GROUP_MST_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_PROC_GRP_USR_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_WF_PROC_GRP_USR_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_PROC_GRP_USR_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_WF_PROC_GRP_USR_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_PROC_HDR_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_WF_PROC_HDR_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_PROC_HDR_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_WF_PROC_HDR_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_PROC_DTL_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_WF_PROC_DTL_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_PROC_DTL_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_WF_PROC_DTL_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQ_QUEUE_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_WF_REQ_QUEUE_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQ_QUEUE_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_WF_REQ_QUEUE_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQ_STATUS_DTL_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_WF_REQ_STATUS_DTL_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQ_STATUS_DTL_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_WF_REQ_STATUS_DTL_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_LOT_HDR_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_LOT_HDR_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_LOT_HDR_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_LOT_HDR_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_LOT_DTL_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_LOT_DTL_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_LOT_DTL_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_LOT_DTL_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_All_HDR_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_BATCH_All_HDR_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_All_HDR_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_BATCH_All_HDR_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_All_DTL_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_BATCH_All_DTL_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_All_DTL_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_BATCH_All_DTL_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSysCaseNoSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLegalSysCaseNo" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSysCaseNoSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLegalSysCaseNoResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_REQ_CAN_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_REQ_CAN_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_REQ_CAN_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_REQ_CAN_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_HDR_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_BATCH_HDR_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_HDR_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_BATCH_HDR_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_DTL_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_BATCH_DTL_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_DTL_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_BATCH_DTL_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_INV_HDR_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_INV_HDR_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_INV_HDR_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_INV_HDR_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_INV_DTL_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_INV_DTL_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_INV_DTL_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_INV_DTL_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PMNT_REQ_HDR_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_PMNT_REQ_HDR_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PMNT_REQ_HDR_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_PMNT_REQ_HDR_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PMNT_REQ_DTL_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_PMNT_REQ_DTL_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PMNT_REQ_DTL_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_PMNT_REQ_DTL_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_STAT_FLAG_MST_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_WF_STAT_FLAG_MST_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_STAT_FLAG_MST_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_WF_STAT_FLAG_MST_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQ_STAT_DTL_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_WF_REQ_STAT_DTL_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQ_STAT_DTL_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_WF_REQ_STAT_DTL_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQ_QUEUE_DTL_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_WF_REQ_QUEUE_DTL_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQ_QUEUE_DTL_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_WF_REQ_QUEUE_DTL_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQUEST_DTL_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_WF_REQUEST_DTL_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQUEST_DTL_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_WF_REQUEST_DTL_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_COMM_HDR_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_WF_COMM_HDR_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_COMM_HDR_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_WF_COMM_HDR_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_LOTQUEUE_DTL_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_LOTQUEUE_DTL_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_LOTQUEUE_DTL_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_LOTQUEUE_DTL_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCHQUEUE_DTL_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_BATCHQUEUE_DTL_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCHQUEUE_DTL_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_BATCHQUEUE_DTL_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PROC_GRP_USR_QUEUE_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_PROC_GRP_USR_QUEUE_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PROC_GRP_USR_QUEUE_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_PROC_GRP_USR_QUEUE_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_LOT_TRANS_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_LOT_TRANS_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_LOT_TRANS_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_LOT_TRANS_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_TRANS_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_BATCH_TRANS_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_TRANS_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_BATCH_TRANS_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PROC_GRP_USR_TRANS_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_PROC_GRP_USR_TRANS_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PROC_GRP_USR_TRANS_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_PROC_GRP_USR_TRANS_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_ARB_COURTCASENO_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LGL_ARB_COURTCASENO_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_ARB_COURTCASENO_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LGL_ARB_COURTCASENO_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_SUB_ADV_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LGL_SUB_ADV_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_SUB_ADV_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LGL_SUB_ADV_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_STMT_GEN_DTL_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_STMT_GEN_DTL_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_STMT_GEN_DTL_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_STMT_GEN_DTL_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_STMT_GEN_HDR_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_STMT_GEN_HDR_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_STMT_GEN_HDR_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_STMT_GEN_HDR_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_INV_HDRSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_INV_HDR" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_INV_HDRSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_INV_HDRResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_INV_DTLSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_INV_DTL" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_INV_DTLSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_INV_DTLResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_SUB_ADV_LNK_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LGL_SUB_ADV_LNK_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_SUB_ADV_LNK_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LGL_SUB_ADV_LNK_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_CASESTAGE_QUEUE_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LGL_CASESTAGE_QUEUE_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_CASESTAGE_QUEUE_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LGL_CASESTAGE_QUEUE_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_HEARING_QUEUE_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LGL_HEARING_QUEUE_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_HEARING_QUEUE_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LGL_HEARING_QUEUE_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_AWARD_QUEUE_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LGL_AWARD_QUEUE_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_AWARD_QUEUE_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LGL_AWARD_QUEUE_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_CASESTAGE_TRAN_ID_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LGL_CASESTAGE_TRAN_ID_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_CASESTAGE_TRAN_ID_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LGL_CASESTAGE_TRAN_ID_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_HEARING_TRAN_ID_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LGL_HEARING_TRAN_ID_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_HEARING_TRAN_ID_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LGL_HEARING_TRAN_ID_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_AWARD_TRAN_ID_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LGL_AWARD_TRAN_ID_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_AWARD_TRAN_ID_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LGL_AWARD_TRAN_ID_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_CANCELREQUEST_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_CANCELREQUEST_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_CANCELREQUEST_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_CANCELREQUEST_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PAYQUE_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_PAYQUE_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PAYQUE_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_PAYQUE_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PAYTRANID_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_PAYTRANID_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PAYTRANID_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_PAYTRANID_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_OFAS_PAY_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_OFAS_PAY_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_OFAS_PAY_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_OFAS_PAY_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_IB_REQ_HDR_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_IB_REQ_HDR_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_IB_REQ_HDR_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_IB_REQ_HDR_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_IB_REQ_DTL_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_IB_REQ_DTL_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_IB_REQ_DTL_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_IB_REQ_DTL_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_IBE_APPROVAL_DTL_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_IBE_APPROVAL_DTL_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_IBE_APPROVAL_DTL_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_IBE_APPROVAL_DTL_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_TRN_MIGTRANS_HDRSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_TRN_MIGTRANS_HDR" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_TRN_MIGTRANS_HDRSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_TRN_MIGTRANS_HDRResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_TRN_MIGTRANS_DTLSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_TRN_MIGTRANS_DTL" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_TRN_MIGTRANS_DTLSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_TRN_MIGTRANS_DTLResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_TRN_MIGCON_QUEUE_DTLSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_TRN_MIGCON_QUEUE_DTL" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_TRN_MIGCON_QUEUE_DTLSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_TRN_MIGCON_QUEUE_DTLResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_TRN_MIGCON_TRANSSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_LA_TRN_MIGCON_TRANS" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_TRN_MIGCON_TRANSSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_LA_TRN_MIGCON_TRANSResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_MFEKA_ADUSER_EMAIL_SEQHttpGetIn" />
+  <wsdl:message name="GET_MFEKA_ADUSER_EMAIL_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PAYTERM_MST_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_PAYTERM_MST_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_REMARKS_MST_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_REMARKS_MST_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_SOURCE_MST_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_SOURCE_MST_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_SOURCEPAYTERM_LNK_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_SOURCEPAYTERM_LNK_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_SOURCEREMARKS_LNK_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_SOURCEREMARKS_LNK_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_RATEREV_HDR_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_RATEREV_HDR_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_RATEREV_DTL_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_RATEREV_DTL_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_APPROVAL_DTL_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_APPROVAL_DTL_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_PROCNATURE_MST_SEQHttpGetIn" />
+  <wsdl:message name="GET_WF_PROCNATURE_MST_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_GROUP_MST_SEQHttpGetIn" />
+  <wsdl:message name="GET_WF_GROUP_MST_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_PROC_GRP_USR_SEQHttpGetIn" />
+  <wsdl:message name="GET_WF_PROC_GRP_USR_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_PROC_HDR_SEQHttpGetIn" />
+  <wsdl:message name="GET_WF_PROC_HDR_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_PROC_DTL_SEQHttpGetIn" />
+  <wsdl:message name="GET_WF_PROC_DTL_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQ_QUEUE_SEQHttpGetIn" />
+  <wsdl:message name="GET_WF_REQ_QUEUE_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQ_STATUS_DTL_SEQHttpGetIn" />
+  <wsdl:message name="GET_WF_REQ_STATUS_DTL_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_LOT_HDR_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_LOT_HDR_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_LOT_DTL_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_LOT_DTL_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_All_HDR_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_BATCH_All_HDR_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_All_DTL_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_BATCH_All_DTL_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSysCaseNoHttpGetIn" />
+  <wsdl:message name="GetLegalSysCaseNoHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_REQ_CAN_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_REQ_CAN_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_HDR_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_BATCH_HDR_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_DTL_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_BATCH_DTL_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_INV_HDR_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_INV_HDR_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_INV_DTL_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_INV_DTL_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PMNT_REQ_HDR_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_PMNT_REQ_HDR_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PMNT_REQ_DTL_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_PMNT_REQ_DTL_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_STAT_FLAG_MST_SEQHttpGetIn" />
+  <wsdl:message name="GET_WF_STAT_FLAG_MST_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQ_STAT_DTL_SEQHttpGetIn" />
+  <wsdl:message name="GET_WF_REQ_STAT_DTL_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQ_QUEUE_DTL_SEQHttpGetIn" />
+  <wsdl:message name="GET_WF_REQ_QUEUE_DTL_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQUEST_DTL_SEQHttpGetIn" />
+  <wsdl:message name="GET_WF_REQUEST_DTL_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_COMM_HDR_SEQHttpGetIn" />
+  <wsdl:message name="GET_WF_COMM_HDR_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_LOTQUEUE_DTL_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_LOTQUEUE_DTL_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCHQUEUE_DTL_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_BATCHQUEUE_DTL_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PROC_GRP_USR_QUEUE_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_PROC_GRP_USR_QUEUE_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_LOT_TRANS_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_LOT_TRANS_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_TRANS_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_BATCH_TRANS_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PROC_GRP_USR_TRANS_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_PROC_GRP_USR_TRANS_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_ARB_COURTCASENO_SEQHttpGetIn" />
+  <wsdl:message name="GET_LGL_ARB_COURTCASENO_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_SUB_ADV_SEQHttpGetIn" />
+  <wsdl:message name="GET_LGL_SUB_ADV_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_STMT_GEN_DTL_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_STMT_GEN_DTL_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_STMT_GEN_HDR_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_STMT_GEN_HDR_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_INV_HDRHttpGetIn" />
+  <wsdl:message name="GET_LA_INV_HDRHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_INV_DTLHttpGetIn" />
+  <wsdl:message name="GET_LA_INV_DTLHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_SUB_ADV_LNK_SEQHttpGetIn" />
+  <wsdl:message name="GET_LGL_SUB_ADV_LNK_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_CASESTAGE_QUEUE_SEQHttpGetIn" />
+  <wsdl:message name="GET_LGL_CASESTAGE_QUEUE_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_HEARING_QUEUE_SEQHttpGetIn" />
+  <wsdl:message name="GET_LGL_HEARING_QUEUE_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_AWARD_QUEUE_SEQHttpGetIn" />
+  <wsdl:message name="GET_LGL_AWARD_QUEUE_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_CASESTAGE_TRAN_ID_SEQHttpGetIn" />
+  <wsdl:message name="GET_LGL_CASESTAGE_TRAN_ID_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_HEARING_TRAN_ID_SEQHttpGetIn" />
+  <wsdl:message name="GET_LGL_HEARING_TRAN_ID_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_AWARD_TRAN_ID_SEQHttpGetIn" />
+  <wsdl:message name="GET_LGL_AWARD_TRAN_ID_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_CANCELREQUEST_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_CANCELREQUEST_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PAYQUE_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_PAYQUE_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PAYTRANID_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_PAYTRANID_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_OFAS_PAY_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_OFAS_PAY_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_IB_REQ_HDR_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_IB_REQ_HDR_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_IB_REQ_DTL_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_IB_REQ_DTL_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_IBE_APPROVAL_DTL_SEQHttpGetIn" />
+  <wsdl:message name="GET_LA_IBE_APPROVAL_DTL_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_TRN_MIGTRANS_HDRHttpGetIn" />
+  <wsdl:message name="GET_LA_TRN_MIGTRANS_HDRHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_TRN_MIGTRANS_DTLHttpGetIn" />
+  <wsdl:message name="GET_LA_TRN_MIGTRANS_DTLHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_TRN_MIGCON_QUEUE_DTLHttpGetIn" />
+  <wsdl:message name="GET_LA_TRN_MIGCON_QUEUE_DTLHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_TRN_MIGCON_TRANSHttpGetIn" />
+  <wsdl:message name="GET_LA_TRN_MIGCON_TRANSHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_MFEKA_ADUSER_EMAIL_SEQHttpPostIn" />
+  <wsdl:message name="GET_MFEKA_ADUSER_EMAIL_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PAYTERM_MST_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_PAYTERM_MST_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_REMARKS_MST_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_REMARKS_MST_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_SOURCE_MST_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_SOURCE_MST_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_SOURCEPAYTERM_LNK_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_SOURCEPAYTERM_LNK_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_SOURCEREMARKS_LNK_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_SOURCEREMARKS_LNK_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_RATEREV_HDR_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_RATEREV_HDR_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_RATEREV_DTL_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_RATEREV_DTL_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_APPROVAL_DTL_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_APPROVAL_DTL_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_PROCNATURE_MST_SEQHttpPostIn" />
+  <wsdl:message name="GET_WF_PROCNATURE_MST_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_GROUP_MST_SEQHttpPostIn" />
+  <wsdl:message name="GET_WF_GROUP_MST_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_PROC_GRP_USR_SEQHttpPostIn" />
+  <wsdl:message name="GET_WF_PROC_GRP_USR_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_PROC_HDR_SEQHttpPostIn" />
+  <wsdl:message name="GET_WF_PROC_HDR_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_PROC_DTL_SEQHttpPostIn" />
+  <wsdl:message name="GET_WF_PROC_DTL_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQ_QUEUE_SEQHttpPostIn" />
+  <wsdl:message name="GET_WF_REQ_QUEUE_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQ_STATUS_DTL_SEQHttpPostIn" />
+  <wsdl:message name="GET_WF_REQ_STATUS_DTL_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_LOT_HDR_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_LOT_HDR_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_LOT_DTL_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_LOT_DTL_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_All_HDR_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_BATCH_All_HDR_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_All_DTL_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_BATCH_All_DTL_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSysCaseNoHttpPostIn" />
+  <wsdl:message name="GetLegalSysCaseNoHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_REQ_CAN_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_REQ_CAN_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_HDR_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_BATCH_HDR_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_DTL_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_BATCH_DTL_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_INV_HDR_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_INV_HDR_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_INV_DTL_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_INV_DTL_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PMNT_REQ_HDR_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_PMNT_REQ_HDR_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PMNT_REQ_DTL_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_PMNT_REQ_DTL_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_STAT_FLAG_MST_SEQHttpPostIn" />
+  <wsdl:message name="GET_WF_STAT_FLAG_MST_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQ_STAT_DTL_SEQHttpPostIn" />
+  <wsdl:message name="GET_WF_REQ_STAT_DTL_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQ_QUEUE_DTL_SEQHttpPostIn" />
+  <wsdl:message name="GET_WF_REQ_QUEUE_DTL_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_REQUEST_DTL_SEQHttpPostIn" />
+  <wsdl:message name="GET_WF_REQUEST_DTL_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_WF_COMM_HDR_SEQHttpPostIn" />
+  <wsdl:message name="GET_WF_COMM_HDR_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_LOTQUEUE_DTL_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_LOTQUEUE_DTL_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCHQUEUE_DTL_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_BATCHQUEUE_DTL_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PROC_GRP_USR_QUEUE_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_PROC_GRP_USR_QUEUE_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_LOT_TRANS_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_LOT_TRANS_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_BATCH_TRANS_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_BATCH_TRANS_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PROC_GRP_USR_TRANS_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_PROC_GRP_USR_TRANS_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_ARB_COURTCASENO_SEQHttpPostIn" />
+  <wsdl:message name="GET_LGL_ARB_COURTCASENO_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_SUB_ADV_SEQHttpPostIn" />
+  <wsdl:message name="GET_LGL_SUB_ADV_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_STMT_GEN_DTL_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_STMT_GEN_DTL_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_STMT_GEN_HDR_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_STMT_GEN_HDR_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_INV_HDRHttpPostIn" />
+  <wsdl:message name="GET_LA_INV_HDRHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_INV_DTLHttpPostIn" />
+  <wsdl:message name="GET_LA_INV_DTLHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_SUB_ADV_LNK_SEQHttpPostIn" />
+  <wsdl:message name="GET_LGL_SUB_ADV_LNK_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_CASESTAGE_QUEUE_SEQHttpPostIn" />
+  <wsdl:message name="GET_LGL_CASESTAGE_QUEUE_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_HEARING_QUEUE_SEQHttpPostIn" />
+  <wsdl:message name="GET_LGL_HEARING_QUEUE_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_AWARD_QUEUE_SEQHttpPostIn" />
+  <wsdl:message name="GET_LGL_AWARD_QUEUE_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_CASESTAGE_TRAN_ID_SEQHttpPostIn" />
+  <wsdl:message name="GET_LGL_CASESTAGE_TRAN_ID_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_HEARING_TRAN_ID_SEQHttpPostIn" />
+  <wsdl:message name="GET_LGL_HEARING_TRAN_ID_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LGL_AWARD_TRAN_ID_SEQHttpPostIn" />
+  <wsdl:message name="GET_LGL_AWARD_TRAN_ID_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_CANCELREQUEST_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_CANCELREQUEST_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PAYQUE_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_PAYQUE_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_PAYTRANID_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_PAYTRANID_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_OFAS_PAY_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_OFAS_PAY_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_IB_REQ_HDR_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_IB_REQ_HDR_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_IB_REQ_DTL_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_IB_REQ_DTL_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_IBE_APPROVAL_DTL_SEQHttpPostIn" />
+  <wsdl:message name="GET_LA_IBE_APPROVAL_DTL_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_TRN_MIGTRANS_HDRHttpPostIn" />
+  <wsdl:message name="GET_LA_TRN_MIGTRANS_HDRHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_TRN_MIGTRANS_DTLHttpPostIn" />
+  <wsdl:message name="GET_LA_TRN_MIGTRANS_DTLHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_TRN_MIGCON_QUEUE_DTLHttpPostIn" />
+  <wsdl:message name="GET_LA_TRN_MIGCON_QUEUE_DTLHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_LA_TRN_MIGCON_TRANSHttpPostIn" />
+  <wsdl:message name="GET_LA_TRN_MIGCON_TRANSHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:portType name="MMFSL_SEQUENCESoap">
+    <wsdl:operation name="GET_MFEKA_ADUSER_EMAIL_SEQ">
+      <wsdl:input message="tns:GET_MFEKA_ADUSER_EMAIL_SEQSoapIn" />
+      <wsdl:output message="tns:GET_MFEKA_ADUSER_EMAIL_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYTERM_MST_SEQ">
+      <wsdl:input message="tns:GET_LA_PAYTERM_MST_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_PAYTERM_MST_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_REMARKS_MST_SEQ">
+      <wsdl:input message="tns:GET_LA_REMARKS_MST_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_REMARKS_MST_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCE_MST_SEQ">
+      <wsdl:input message="tns:GET_LA_SOURCE_MST_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_SOURCE_MST_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCEPAYTERM_LNK_SEQ">
+      <wsdl:input message="tns:GET_LA_SOURCEPAYTERM_LNK_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_SOURCEPAYTERM_LNK_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCEREMARKS_LNK_SEQ">
+      <wsdl:input message="tns:GET_LA_SOURCEREMARKS_LNK_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_SOURCEREMARKS_LNK_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_RATEREV_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_RATEREV_HDR_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_RATEREV_HDR_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_RATEREV_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_RATEREV_DTL_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_RATEREV_DTL_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_APPROVAL_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_APPROVAL_DTL_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_APPROVAL_DTL_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROCNATURE_MST_SEQ">
+      <wsdl:input message="tns:GET_WF_PROCNATURE_MST_SEQSoapIn" />
+      <wsdl:output message="tns:GET_WF_PROCNATURE_MST_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_GROUP_MST_SEQ">
+      <wsdl:input message="tns:GET_WF_GROUP_MST_SEQSoapIn" />
+      <wsdl:output message="tns:GET_WF_GROUP_MST_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_GRP_USR_SEQ">
+      <wsdl:input message="tns:GET_WF_PROC_GRP_USR_SEQSoapIn" />
+      <wsdl:output message="tns:GET_WF_PROC_GRP_USR_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_HDR_SEQ">
+      <wsdl:input message="tns:GET_WF_PROC_HDR_SEQSoapIn" />
+      <wsdl:output message="tns:GET_WF_PROC_HDR_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_DTL_SEQ">
+      <wsdl:input message="tns:GET_WF_PROC_DTL_SEQSoapIn" />
+      <wsdl:output message="tns:GET_WF_PROC_DTL_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_QUEUE_SEQ">
+      <wsdl:input message="tns:GET_WF_REQ_QUEUE_SEQSoapIn" />
+      <wsdl:output message="tns:GET_WF_REQ_QUEUE_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_STATUS_DTL_SEQ">
+      <wsdl:input message="tns:GET_WF_REQ_STATUS_DTL_SEQSoapIn" />
+      <wsdl:output message="tns:GET_WF_REQ_STATUS_DTL_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_LOT_HDR_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_LOT_HDR_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_LOT_DTL_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_LOT_DTL_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_All_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_BATCH_All_HDR_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_BATCH_All_HDR_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_All_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_BATCH_All_DTL_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_BATCH_All_DTL_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSysCaseNo">
+      <wsdl:input message="tns:GetLegalSysCaseNoSoapIn" />
+      <wsdl:output message="tns:GetLegalSysCaseNoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_REQ_CAN_SEQ">
+      <wsdl:input message="tns:GET_LA_REQ_CAN_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_REQ_CAN_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_BATCH_HDR_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_BATCH_HDR_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_BATCH_DTL_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_BATCH_DTL_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_INV_HDR_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_INV_HDR_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_INV_DTL_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_INV_DTL_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PMNT_REQ_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_PMNT_REQ_HDR_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_PMNT_REQ_HDR_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PMNT_REQ_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_PMNT_REQ_DTL_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_PMNT_REQ_DTL_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_STAT_FLAG_MST_SEQ">
+      <wsdl:input message="tns:GET_WF_STAT_FLAG_MST_SEQSoapIn" />
+      <wsdl:output message="tns:GET_WF_STAT_FLAG_MST_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_STAT_DTL_SEQ">
+      <wsdl:input message="tns:GET_WF_REQ_STAT_DTL_SEQSoapIn" />
+      <wsdl:output message="tns:GET_WF_REQ_STAT_DTL_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_QUEUE_DTL_SEQ">
+      <wsdl:input message="tns:GET_WF_REQ_QUEUE_DTL_SEQSoapIn" />
+      <wsdl:output message="tns:GET_WF_REQ_QUEUE_DTL_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQUEST_DTL_SEQ">
+      <wsdl:input message="tns:GET_WF_REQUEST_DTL_SEQSoapIn" />
+      <wsdl:output message="tns:GET_WF_REQUEST_DTL_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_COMM_HDR_SEQ">
+      <wsdl:input message="tns:GET_WF_COMM_HDR_SEQSoapIn" />
+      <wsdl:output message="tns:GET_WF_COMM_HDR_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOTQUEUE_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_LOTQUEUE_DTL_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_LOTQUEUE_DTL_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCHQUEUE_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_BATCHQUEUE_DTL_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_BATCHQUEUE_DTL_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PROC_GRP_USR_QUEUE_SEQ">
+      <wsdl:input message="tns:GET_LA_PROC_GRP_USR_QUEUE_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_PROC_GRP_USR_QUEUE_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_TRANS_SEQ">
+      <wsdl:input message="tns:GET_LA_LOT_TRANS_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_LOT_TRANS_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_TRANS_SEQ">
+      <wsdl:input message="tns:GET_LA_BATCH_TRANS_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_BATCH_TRANS_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PROC_GRP_USR_TRANS_SEQ">
+      <wsdl:input message="tns:GET_LA_PROC_GRP_USR_TRANS_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_PROC_GRP_USR_TRANS_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_ARB_COURTCASENO_SEQ">
+      <wsdl:input message="tns:GET_LGL_ARB_COURTCASENO_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LGL_ARB_COURTCASENO_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_SUB_ADV_SEQ">
+      <wsdl:input message="tns:GET_LGL_SUB_ADV_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LGL_SUB_ADV_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_STMT_GEN_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_STMT_GEN_DTL_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_STMT_GEN_DTL_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_STMT_GEN_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_STMT_GEN_HDR_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_STMT_GEN_HDR_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_HDR">
+      <wsdl:input message="tns:GET_LA_INV_HDRSoapIn" />
+      <wsdl:output message="tns:GET_LA_INV_HDRSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_DTL">
+      <wsdl:input message="tns:GET_LA_INV_DTLSoapIn" />
+      <wsdl:output message="tns:GET_LA_INV_DTLSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_SUB_ADV_LNK_SEQ">
+      <wsdl:input message="tns:GET_LGL_SUB_ADV_LNK_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LGL_SUB_ADV_LNK_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_CASESTAGE_QUEUE_SEQ">
+      <wsdl:input message="tns:GET_LGL_CASESTAGE_QUEUE_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LGL_CASESTAGE_QUEUE_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_HEARING_QUEUE_SEQ">
+      <wsdl:input message="tns:GET_LGL_HEARING_QUEUE_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LGL_HEARING_QUEUE_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_AWARD_QUEUE_SEQ">
+      <wsdl:input message="tns:GET_LGL_AWARD_QUEUE_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LGL_AWARD_QUEUE_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_CASESTAGE_TRAN_ID_SEQ">
+      <wsdl:input message="tns:GET_LGL_CASESTAGE_TRAN_ID_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LGL_CASESTAGE_TRAN_ID_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_HEARING_TRAN_ID_SEQ">
+      <wsdl:input message="tns:GET_LGL_HEARING_TRAN_ID_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LGL_HEARING_TRAN_ID_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_AWARD_TRAN_ID_SEQ">
+      <wsdl:input message="tns:GET_LGL_AWARD_TRAN_ID_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LGL_AWARD_TRAN_ID_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_CANCELREQUEST_SEQ">
+      <wsdl:input message="tns:GET_LA_CANCELREQUEST_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_CANCELREQUEST_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYQUE_SEQ">
+      <wsdl:input message="tns:GET_LA_PAYQUE_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_PAYQUE_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYTRANID_SEQ">
+      <wsdl:input message="tns:GET_LA_PAYTRANID_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_PAYTRANID_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_OFAS_PAY_SEQ">
+      <wsdl:input message="tns:GET_LA_OFAS_PAY_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_OFAS_PAY_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IB_REQ_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_IB_REQ_HDR_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_IB_REQ_HDR_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IB_REQ_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_IB_REQ_DTL_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_IB_REQ_DTL_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IBE_APPROVAL_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_IBE_APPROVAL_DTL_SEQSoapIn" />
+      <wsdl:output message="tns:GET_LA_IBE_APPROVAL_DTL_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGTRANS_HDR">
+      <wsdl:input message="tns:GET_LA_TRN_MIGTRANS_HDRSoapIn" />
+      <wsdl:output message="tns:GET_LA_TRN_MIGTRANS_HDRSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGTRANS_DTL">
+      <wsdl:input message="tns:GET_LA_TRN_MIGTRANS_DTLSoapIn" />
+      <wsdl:output message="tns:GET_LA_TRN_MIGTRANS_DTLSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGCON_QUEUE_DTL">
+      <wsdl:input message="tns:GET_LA_TRN_MIGCON_QUEUE_DTLSoapIn" />
+      <wsdl:output message="tns:GET_LA_TRN_MIGCON_QUEUE_DTLSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGCON_TRANS">
+      <wsdl:input message="tns:GET_LA_TRN_MIGCON_TRANSSoapIn" />
+      <wsdl:output message="tns:GET_LA_TRN_MIGCON_TRANSSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="MMFSL_SEQUENCEHttpGet">
+    <wsdl:operation name="GET_MFEKA_ADUSER_EMAIL_SEQ">
+      <wsdl:input message="tns:GET_MFEKA_ADUSER_EMAIL_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_MFEKA_ADUSER_EMAIL_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYTERM_MST_SEQ">
+      <wsdl:input message="tns:GET_LA_PAYTERM_MST_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_PAYTERM_MST_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_REMARKS_MST_SEQ">
+      <wsdl:input message="tns:GET_LA_REMARKS_MST_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_REMARKS_MST_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCE_MST_SEQ">
+      <wsdl:input message="tns:GET_LA_SOURCE_MST_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_SOURCE_MST_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCEPAYTERM_LNK_SEQ">
+      <wsdl:input message="tns:GET_LA_SOURCEPAYTERM_LNK_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_SOURCEPAYTERM_LNK_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCEREMARKS_LNK_SEQ">
+      <wsdl:input message="tns:GET_LA_SOURCEREMARKS_LNK_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_SOURCEREMARKS_LNK_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_RATEREV_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_RATEREV_HDR_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_RATEREV_HDR_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_RATEREV_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_RATEREV_DTL_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_RATEREV_DTL_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_APPROVAL_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_APPROVAL_DTL_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_APPROVAL_DTL_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROCNATURE_MST_SEQ">
+      <wsdl:input message="tns:GET_WF_PROCNATURE_MST_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_WF_PROCNATURE_MST_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_GROUP_MST_SEQ">
+      <wsdl:input message="tns:GET_WF_GROUP_MST_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_WF_GROUP_MST_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_GRP_USR_SEQ">
+      <wsdl:input message="tns:GET_WF_PROC_GRP_USR_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_WF_PROC_GRP_USR_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_HDR_SEQ">
+      <wsdl:input message="tns:GET_WF_PROC_HDR_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_WF_PROC_HDR_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_DTL_SEQ">
+      <wsdl:input message="tns:GET_WF_PROC_DTL_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_WF_PROC_DTL_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_QUEUE_SEQ">
+      <wsdl:input message="tns:GET_WF_REQ_QUEUE_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_WF_REQ_QUEUE_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_STATUS_DTL_SEQ">
+      <wsdl:input message="tns:GET_WF_REQ_STATUS_DTL_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_WF_REQ_STATUS_DTL_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_LOT_HDR_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_LOT_HDR_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_LOT_DTL_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_LOT_DTL_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_All_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_BATCH_All_HDR_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_BATCH_All_HDR_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_All_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_BATCH_All_DTL_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_BATCH_All_DTL_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSysCaseNo">
+      <wsdl:input message="tns:GetLegalSysCaseNoHttpGetIn" />
+      <wsdl:output message="tns:GetLegalSysCaseNoHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_REQ_CAN_SEQ">
+      <wsdl:input message="tns:GET_LA_REQ_CAN_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_REQ_CAN_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_BATCH_HDR_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_BATCH_HDR_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_BATCH_DTL_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_BATCH_DTL_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_INV_HDR_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_INV_HDR_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_INV_DTL_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_INV_DTL_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PMNT_REQ_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_PMNT_REQ_HDR_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_PMNT_REQ_HDR_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PMNT_REQ_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_PMNT_REQ_DTL_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_PMNT_REQ_DTL_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_STAT_FLAG_MST_SEQ">
+      <wsdl:input message="tns:GET_WF_STAT_FLAG_MST_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_WF_STAT_FLAG_MST_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_STAT_DTL_SEQ">
+      <wsdl:input message="tns:GET_WF_REQ_STAT_DTL_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_WF_REQ_STAT_DTL_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_QUEUE_DTL_SEQ">
+      <wsdl:input message="tns:GET_WF_REQ_QUEUE_DTL_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_WF_REQ_QUEUE_DTL_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQUEST_DTL_SEQ">
+      <wsdl:input message="tns:GET_WF_REQUEST_DTL_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_WF_REQUEST_DTL_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_COMM_HDR_SEQ">
+      <wsdl:input message="tns:GET_WF_COMM_HDR_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_WF_COMM_HDR_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOTQUEUE_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_LOTQUEUE_DTL_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_LOTQUEUE_DTL_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCHQUEUE_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_BATCHQUEUE_DTL_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_BATCHQUEUE_DTL_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PROC_GRP_USR_QUEUE_SEQ">
+      <wsdl:input message="tns:GET_LA_PROC_GRP_USR_QUEUE_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_PROC_GRP_USR_QUEUE_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_TRANS_SEQ">
+      <wsdl:input message="tns:GET_LA_LOT_TRANS_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_LOT_TRANS_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_TRANS_SEQ">
+      <wsdl:input message="tns:GET_LA_BATCH_TRANS_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_BATCH_TRANS_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PROC_GRP_USR_TRANS_SEQ">
+      <wsdl:input message="tns:GET_LA_PROC_GRP_USR_TRANS_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_PROC_GRP_USR_TRANS_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_ARB_COURTCASENO_SEQ">
+      <wsdl:input message="tns:GET_LGL_ARB_COURTCASENO_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LGL_ARB_COURTCASENO_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_SUB_ADV_SEQ">
+      <wsdl:input message="tns:GET_LGL_SUB_ADV_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LGL_SUB_ADV_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_STMT_GEN_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_STMT_GEN_DTL_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_STMT_GEN_DTL_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_STMT_GEN_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_STMT_GEN_HDR_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_STMT_GEN_HDR_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_HDR">
+      <wsdl:input message="tns:GET_LA_INV_HDRHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_INV_HDRHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_DTL">
+      <wsdl:input message="tns:GET_LA_INV_DTLHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_INV_DTLHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_SUB_ADV_LNK_SEQ">
+      <wsdl:input message="tns:GET_LGL_SUB_ADV_LNK_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LGL_SUB_ADV_LNK_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_CASESTAGE_QUEUE_SEQ">
+      <wsdl:input message="tns:GET_LGL_CASESTAGE_QUEUE_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LGL_CASESTAGE_QUEUE_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_HEARING_QUEUE_SEQ">
+      <wsdl:input message="tns:GET_LGL_HEARING_QUEUE_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LGL_HEARING_QUEUE_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_AWARD_QUEUE_SEQ">
+      <wsdl:input message="tns:GET_LGL_AWARD_QUEUE_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LGL_AWARD_QUEUE_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_CASESTAGE_TRAN_ID_SEQ">
+      <wsdl:input message="tns:GET_LGL_CASESTAGE_TRAN_ID_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LGL_CASESTAGE_TRAN_ID_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_HEARING_TRAN_ID_SEQ">
+      <wsdl:input message="tns:GET_LGL_HEARING_TRAN_ID_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LGL_HEARING_TRAN_ID_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_AWARD_TRAN_ID_SEQ">
+      <wsdl:input message="tns:GET_LGL_AWARD_TRAN_ID_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LGL_AWARD_TRAN_ID_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_CANCELREQUEST_SEQ">
+      <wsdl:input message="tns:GET_LA_CANCELREQUEST_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_CANCELREQUEST_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYQUE_SEQ">
+      <wsdl:input message="tns:GET_LA_PAYQUE_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_PAYQUE_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYTRANID_SEQ">
+      <wsdl:input message="tns:GET_LA_PAYTRANID_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_PAYTRANID_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_OFAS_PAY_SEQ">
+      <wsdl:input message="tns:GET_LA_OFAS_PAY_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_OFAS_PAY_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IB_REQ_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_IB_REQ_HDR_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_IB_REQ_HDR_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IB_REQ_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_IB_REQ_DTL_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_IB_REQ_DTL_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IBE_APPROVAL_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_IBE_APPROVAL_DTL_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_IBE_APPROVAL_DTL_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGTRANS_HDR">
+      <wsdl:input message="tns:GET_LA_TRN_MIGTRANS_HDRHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_TRN_MIGTRANS_HDRHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGTRANS_DTL">
+      <wsdl:input message="tns:GET_LA_TRN_MIGTRANS_DTLHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_TRN_MIGTRANS_DTLHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGCON_QUEUE_DTL">
+      <wsdl:input message="tns:GET_LA_TRN_MIGCON_QUEUE_DTLHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_TRN_MIGCON_QUEUE_DTLHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGCON_TRANS">
+      <wsdl:input message="tns:GET_LA_TRN_MIGCON_TRANSHttpGetIn" />
+      <wsdl:output message="tns:GET_LA_TRN_MIGCON_TRANSHttpGetOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="MMFSL_SEQUENCEHttpPost">
+    <wsdl:operation name="GET_MFEKA_ADUSER_EMAIL_SEQ">
+      <wsdl:input message="tns:GET_MFEKA_ADUSER_EMAIL_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_MFEKA_ADUSER_EMAIL_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYTERM_MST_SEQ">
+      <wsdl:input message="tns:GET_LA_PAYTERM_MST_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_PAYTERM_MST_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_REMARKS_MST_SEQ">
+      <wsdl:input message="tns:GET_LA_REMARKS_MST_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_REMARKS_MST_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCE_MST_SEQ">
+      <wsdl:input message="tns:GET_LA_SOURCE_MST_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_SOURCE_MST_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCEPAYTERM_LNK_SEQ">
+      <wsdl:input message="tns:GET_LA_SOURCEPAYTERM_LNK_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_SOURCEPAYTERM_LNK_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCEREMARKS_LNK_SEQ">
+      <wsdl:input message="tns:GET_LA_SOURCEREMARKS_LNK_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_SOURCEREMARKS_LNK_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_RATEREV_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_RATEREV_HDR_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_RATEREV_HDR_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_RATEREV_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_RATEREV_DTL_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_RATEREV_DTL_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_APPROVAL_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_APPROVAL_DTL_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_APPROVAL_DTL_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROCNATURE_MST_SEQ">
+      <wsdl:input message="tns:GET_WF_PROCNATURE_MST_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_WF_PROCNATURE_MST_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_GROUP_MST_SEQ">
+      <wsdl:input message="tns:GET_WF_GROUP_MST_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_WF_GROUP_MST_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_GRP_USR_SEQ">
+      <wsdl:input message="tns:GET_WF_PROC_GRP_USR_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_WF_PROC_GRP_USR_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_HDR_SEQ">
+      <wsdl:input message="tns:GET_WF_PROC_HDR_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_WF_PROC_HDR_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_DTL_SEQ">
+      <wsdl:input message="tns:GET_WF_PROC_DTL_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_WF_PROC_DTL_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_QUEUE_SEQ">
+      <wsdl:input message="tns:GET_WF_REQ_QUEUE_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_WF_REQ_QUEUE_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_STATUS_DTL_SEQ">
+      <wsdl:input message="tns:GET_WF_REQ_STATUS_DTL_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_WF_REQ_STATUS_DTL_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_LOT_HDR_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_LOT_HDR_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_LOT_DTL_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_LOT_DTL_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_All_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_BATCH_All_HDR_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_BATCH_All_HDR_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_All_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_BATCH_All_DTL_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_BATCH_All_DTL_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSysCaseNo">
+      <wsdl:input message="tns:GetLegalSysCaseNoHttpPostIn" />
+      <wsdl:output message="tns:GetLegalSysCaseNoHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_REQ_CAN_SEQ">
+      <wsdl:input message="tns:GET_LA_REQ_CAN_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_REQ_CAN_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_BATCH_HDR_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_BATCH_HDR_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_BATCH_DTL_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_BATCH_DTL_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_INV_HDR_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_INV_HDR_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_INV_DTL_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_INV_DTL_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PMNT_REQ_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_PMNT_REQ_HDR_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_PMNT_REQ_HDR_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PMNT_REQ_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_PMNT_REQ_DTL_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_PMNT_REQ_DTL_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_STAT_FLAG_MST_SEQ">
+      <wsdl:input message="tns:GET_WF_STAT_FLAG_MST_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_WF_STAT_FLAG_MST_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_STAT_DTL_SEQ">
+      <wsdl:input message="tns:GET_WF_REQ_STAT_DTL_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_WF_REQ_STAT_DTL_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_QUEUE_DTL_SEQ">
+      <wsdl:input message="tns:GET_WF_REQ_QUEUE_DTL_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_WF_REQ_QUEUE_DTL_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQUEST_DTL_SEQ">
+      <wsdl:input message="tns:GET_WF_REQUEST_DTL_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_WF_REQUEST_DTL_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_COMM_HDR_SEQ">
+      <wsdl:input message="tns:GET_WF_COMM_HDR_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_WF_COMM_HDR_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOTQUEUE_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_LOTQUEUE_DTL_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_LOTQUEUE_DTL_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCHQUEUE_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_BATCHQUEUE_DTL_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_BATCHQUEUE_DTL_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PROC_GRP_USR_QUEUE_SEQ">
+      <wsdl:input message="tns:GET_LA_PROC_GRP_USR_QUEUE_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_PROC_GRP_USR_QUEUE_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_TRANS_SEQ">
+      <wsdl:input message="tns:GET_LA_LOT_TRANS_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_LOT_TRANS_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_TRANS_SEQ">
+      <wsdl:input message="tns:GET_LA_BATCH_TRANS_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_BATCH_TRANS_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PROC_GRP_USR_TRANS_SEQ">
+      <wsdl:input message="tns:GET_LA_PROC_GRP_USR_TRANS_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_PROC_GRP_USR_TRANS_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_ARB_COURTCASENO_SEQ">
+      <wsdl:input message="tns:GET_LGL_ARB_COURTCASENO_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LGL_ARB_COURTCASENO_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_SUB_ADV_SEQ">
+      <wsdl:input message="tns:GET_LGL_SUB_ADV_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LGL_SUB_ADV_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_STMT_GEN_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_STMT_GEN_DTL_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_STMT_GEN_DTL_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_STMT_GEN_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_STMT_GEN_HDR_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_STMT_GEN_HDR_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_HDR">
+      <wsdl:input message="tns:GET_LA_INV_HDRHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_INV_HDRHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_DTL">
+      <wsdl:input message="tns:GET_LA_INV_DTLHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_INV_DTLHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_SUB_ADV_LNK_SEQ">
+      <wsdl:input message="tns:GET_LGL_SUB_ADV_LNK_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LGL_SUB_ADV_LNK_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_CASESTAGE_QUEUE_SEQ">
+      <wsdl:input message="tns:GET_LGL_CASESTAGE_QUEUE_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LGL_CASESTAGE_QUEUE_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_HEARING_QUEUE_SEQ">
+      <wsdl:input message="tns:GET_LGL_HEARING_QUEUE_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LGL_HEARING_QUEUE_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_AWARD_QUEUE_SEQ">
+      <wsdl:input message="tns:GET_LGL_AWARD_QUEUE_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LGL_AWARD_QUEUE_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_CASESTAGE_TRAN_ID_SEQ">
+      <wsdl:input message="tns:GET_LGL_CASESTAGE_TRAN_ID_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LGL_CASESTAGE_TRAN_ID_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_HEARING_TRAN_ID_SEQ">
+      <wsdl:input message="tns:GET_LGL_HEARING_TRAN_ID_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LGL_HEARING_TRAN_ID_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_AWARD_TRAN_ID_SEQ">
+      <wsdl:input message="tns:GET_LGL_AWARD_TRAN_ID_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LGL_AWARD_TRAN_ID_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_CANCELREQUEST_SEQ">
+      <wsdl:input message="tns:GET_LA_CANCELREQUEST_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_CANCELREQUEST_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYQUE_SEQ">
+      <wsdl:input message="tns:GET_LA_PAYQUE_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_PAYQUE_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYTRANID_SEQ">
+      <wsdl:input message="tns:GET_LA_PAYTRANID_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_PAYTRANID_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_OFAS_PAY_SEQ">
+      <wsdl:input message="tns:GET_LA_OFAS_PAY_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_OFAS_PAY_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IB_REQ_HDR_SEQ">
+      <wsdl:input message="tns:GET_LA_IB_REQ_HDR_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_IB_REQ_HDR_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IB_REQ_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_IB_REQ_DTL_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_IB_REQ_DTL_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IBE_APPROVAL_DTL_SEQ">
+      <wsdl:input message="tns:GET_LA_IBE_APPROVAL_DTL_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_IBE_APPROVAL_DTL_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGTRANS_HDR">
+      <wsdl:input message="tns:GET_LA_TRN_MIGTRANS_HDRHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_TRN_MIGTRANS_HDRHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGTRANS_DTL">
+      <wsdl:input message="tns:GET_LA_TRN_MIGTRANS_DTLHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_TRN_MIGTRANS_DTLHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGCON_QUEUE_DTL">
+      <wsdl:input message="tns:GET_LA_TRN_MIGCON_QUEUE_DTLHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_TRN_MIGCON_QUEUE_DTLHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGCON_TRANS">
+      <wsdl:input message="tns:GET_LA_TRN_MIGCON_TRANSHttpPostIn" />
+      <wsdl:output message="tns:GET_LA_TRN_MIGCON_TRANSHttpPostOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="MMFSL_SEQUENCESoap" type="tns:MMFSL_SEQUENCESoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GET_MFEKA_ADUSER_EMAIL_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_MFEKA_ADUSER_EMAIL_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYTERM_MST_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_PAYTERM_MST_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_REMARKS_MST_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_REMARKS_MST_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCE_MST_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_SOURCE_MST_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCEPAYTERM_LNK_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_SOURCEPAYTERM_LNK_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCEREMARKS_LNK_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_SOURCEREMARKS_LNK_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_RATEREV_HDR_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_RATEREV_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_RATEREV_DTL_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_RATEREV_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_APPROVAL_DTL_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_APPROVAL_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROCNATURE_MST_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_WF_PROCNATURE_MST_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_GROUP_MST_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_WF_GROUP_MST_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_GRP_USR_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_WF_PROC_GRP_USR_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_HDR_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_WF_PROC_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_DTL_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_WF_PROC_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_QUEUE_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_WF_REQ_QUEUE_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_STATUS_DTL_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_WF_REQ_STATUS_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_HDR_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_LOT_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_DTL_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_LOT_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_All_HDR_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_BATCH_All_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_All_DTL_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_BATCH_All_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSysCaseNo">
+      <soap:operation soapAction="http://tempuri.org/GetLegalSysCaseNo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_REQ_CAN_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_REQ_CAN_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_HDR_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_BATCH_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_DTL_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_BATCH_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_HDR_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_INV_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_DTL_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_INV_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PMNT_REQ_HDR_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_PMNT_REQ_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PMNT_REQ_DTL_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_PMNT_REQ_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_STAT_FLAG_MST_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_WF_STAT_FLAG_MST_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_STAT_DTL_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_WF_REQ_STAT_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_QUEUE_DTL_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_WF_REQ_QUEUE_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQUEST_DTL_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_WF_REQUEST_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_COMM_HDR_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_WF_COMM_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOTQUEUE_DTL_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_LOTQUEUE_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCHQUEUE_DTL_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_BATCHQUEUE_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PROC_GRP_USR_QUEUE_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_PROC_GRP_USR_QUEUE_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_TRANS_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_LOT_TRANS_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_TRANS_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_BATCH_TRANS_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PROC_GRP_USR_TRANS_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_PROC_GRP_USR_TRANS_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_ARB_COURTCASENO_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LGL_ARB_COURTCASENO_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_SUB_ADV_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LGL_SUB_ADV_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_STMT_GEN_DTL_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_STMT_GEN_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_STMT_GEN_HDR_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_STMT_GEN_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_HDR">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_INV_HDR" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_DTL">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_INV_DTL" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_SUB_ADV_LNK_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LGL_SUB_ADV_LNK_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_CASESTAGE_QUEUE_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LGL_CASESTAGE_QUEUE_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_HEARING_QUEUE_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LGL_HEARING_QUEUE_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_AWARD_QUEUE_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LGL_AWARD_QUEUE_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_CASESTAGE_TRAN_ID_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LGL_CASESTAGE_TRAN_ID_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_HEARING_TRAN_ID_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LGL_HEARING_TRAN_ID_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_AWARD_TRAN_ID_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LGL_AWARD_TRAN_ID_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_CANCELREQUEST_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_CANCELREQUEST_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYQUE_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_PAYQUE_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYTRANID_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_PAYTRANID_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_OFAS_PAY_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_OFAS_PAY_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IB_REQ_HDR_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_IB_REQ_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IB_REQ_DTL_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_IB_REQ_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IBE_APPROVAL_DTL_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_IBE_APPROVAL_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGTRANS_HDR">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_TRN_MIGTRANS_HDR" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGTRANS_DTL">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_TRN_MIGTRANS_DTL" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGCON_QUEUE_DTL">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_TRN_MIGCON_QUEUE_DTL" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGCON_TRANS">
+      <soap:operation soapAction="http://tempuri.org/GET_LA_TRN_MIGCON_TRANS" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="MMFSL_SEQUENCESoap12" type="tns:MMFSL_SEQUENCESoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GET_MFEKA_ADUSER_EMAIL_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_MFEKA_ADUSER_EMAIL_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYTERM_MST_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_PAYTERM_MST_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_REMARKS_MST_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_REMARKS_MST_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCE_MST_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_SOURCE_MST_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCEPAYTERM_LNK_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_SOURCEPAYTERM_LNK_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCEREMARKS_LNK_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_SOURCEREMARKS_LNK_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_RATEREV_HDR_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_RATEREV_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_RATEREV_DTL_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_RATEREV_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_APPROVAL_DTL_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_APPROVAL_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROCNATURE_MST_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_WF_PROCNATURE_MST_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_GROUP_MST_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_WF_GROUP_MST_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_GRP_USR_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_WF_PROC_GRP_USR_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_HDR_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_WF_PROC_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_DTL_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_WF_PROC_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_QUEUE_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_WF_REQ_QUEUE_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_STATUS_DTL_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_WF_REQ_STATUS_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_HDR_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_LOT_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_DTL_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_LOT_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_All_HDR_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_BATCH_All_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_All_DTL_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_BATCH_All_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSysCaseNo">
+      <soap12:operation soapAction="http://tempuri.org/GetLegalSysCaseNo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_REQ_CAN_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_REQ_CAN_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_HDR_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_BATCH_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_DTL_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_BATCH_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_HDR_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_INV_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_DTL_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_INV_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PMNT_REQ_HDR_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_PMNT_REQ_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PMNT_REQ_DTL_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_PMNT_REQ_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_STAT_FLAG_MST_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_WF_STAT_FLAG_MST_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_STAT_DTL_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_WF_REQ_STAT_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_QUEUE_DTL_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_WF_REQ_QUEUE_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQUEST_DTL_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_WF_REQUEST_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_COMM_HDR_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_WF_COMM_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOTQUEUE_DTL_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_LOTQUEUE_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCHQUEUE_DTL_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_BATCHQUEUE_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PROC_GRP_USR_QUEUE_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_PROC_GRP_USR_QUEUE_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_TRANS_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_LOT_TRANS_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_TRANS_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_BATCH_TRANS_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PROC_GRP_USR_TRANS_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_PROC_GRP_USR_TRANS_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_ARB_COURTCASENO_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LGL_ARB_COURTCASENO_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_SUB_ADV_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LGL_SUB_ADV_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_STMT_GEN_DTL_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_STMT_GEN_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_STMT_GEN_HDR_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_STMT_GEN_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_HDR">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_INV_HDR" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_DTL">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_INV_DTL" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_SUB_ADV_LNK_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LGL_SUB_ADV_LNK_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_CASESTAGE_QUEUE_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LGL_CASESTAGE_QUEUE_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_HEARING_QUEUE_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LGL_HEARING_QUEUE_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_AWARD_QUEUE_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LGL_AWARD_QUEUE_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_CASESTAGE_TRAN_ID_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LGL_CASESTAGE_TRAN_ID_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_HEARING_TRAN_ID_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LGL_HEARING_TRAN_ID_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_AWARD_TRAN_ID_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LGL_AWARD_TRAN_ID_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_CANCELREQUEST_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_CANCELREQUEST_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYQUE_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_PAYQUE_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYTRANID_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_PAYTRANID_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_OFAS_PAY_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_OFAS_PAY_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IB_REQ_HDR_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_IB_REQ_HDR_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IB_REQ_DTL_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_IB_REQ_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IBE_APPROVAL_DTL_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_IBE_APPROVAL_DTL_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGTRANS_HDR">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_TRN_MIGTRANS_HDR" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGTRANS_DTL">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_TRN_MIGTRANS_DTL" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGCON_QUEUE_DTL">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_TRN_MIGCON_QUEUE_DTL" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGCON_TRANS">
+      <soap12:operation soapAction="http://tempuri.org/GET_LA_TRN_MIGCON_TRANS" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="MMFSL_SEQUENCEHttpGet" type="tns:MMFSL_SEQUENCEHttpGet">
+    <http:binding verb="GET" />
+    <wsdl:operation name="GET_MFEKA_ADUSER_EMAIL_SEQ">
+      <http:operation location="/GET_MFEKA_ADUSER_EMAIL_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYTERM_MST_SEQ">
+      <http:operation location="/GET_LA_PAYTERM_MST_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_REMARKS_MST_SEQ">
+      <http:operation location="/GET_LA_REMARKS_MST_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCE_MST_SEQ">
+      <http:operation location="/GET_LA_SOURCE_MST_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCEPAYTERM_LNK_SEQ">
+      <http:operation location="/GET_LA_SOURCEPAYTERM_LNK_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCEREMARKS_LNK_SEQ">
+      <http:operation location="/GET_LA_SOURCEREMARKS_LNK_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_RATEREV_HDR_SEQ">
+      <http:operation location="/GET_LA_RATEREV_HDR_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_RATEREV_DTL_SEQ">
+      <http:operation location="/GET_LA_RATEREV_DTL_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_APPROVAL_DTL_SEQ">
+      <http:operation location="/GET_LA_APPROVAL_DTL_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROCNATURE_MST_SEQ">
+      <http:operation location="/GET_WF_PROCNATURE_MST_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_GROUP_MST_SEQ">
+      <http:operation location="/GET_WF_GROUP_MST_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_GRP_USR_SEQ">
+      <http:operation location="/GET_WF_PROC_GRP_USR_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_HDR_SEQ">
+      <http:operation location="/GET_WF_PROC_HDR_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_DTL_SEQ">
+      <http:operation location="/GET_WF_PROC_DTL_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_QUEUE_SEQ">
+      <http:operation location="/GET_WF_REQ_QUEUE_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_STATUS_DTL_SEQ">
+      <http:operation location="/GET_WF_REQ_STATUS_DTL_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_HDR_SEQ">
+      <http:operation location="/GET_LA_LOT_HDR_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_DTL_SEQ">
+      <http:operation location="/GET_LA_LOT_DTL_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_All_HDR_SEQ">
+      <http:operation location="/GET_LA_BATCH_All_HDR_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_All_DTL_SEQ">
+      <http:operation location="/GET_LA_BATCH_All_DTL_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSysCaseNo">
+      <http:operation location="/GetLegalSysCaseNo" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_REQ_CAN_SEQ">
+      <http:operation location="/GET_LA_REQ_CAN_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_HDR_SEQ">
+      <http:operation location="/GET_LA_BATCH_HDR_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_DTL_SEQ">
+      <http:operation location="/GET_LA_BATCH_DTL_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_HDR_SEQ">
+      <http:operation location="/GET_LA_INV_HDR_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_DTL_SEQ">
+      <http:operation location="/GET_LA_INV_DTL_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PMNT_REQ_HDR_SEQ">
+      <http:operation location="/GET_LA_PMNT_REQ_HDR_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PMNT_REQ_DTL_SEQ">
+      <http:operation location="/GET_LA_PMNT_REQ_DTL_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_STAT_FLAG_MST_SEQ">
+      <http:operation location="/GET_WF_STAT_FLAG_MST_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_STAT_DTL_SEQ">
+      <http:operation location="/GET_WF_REQ_STAT_DTL_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_QUEUE_DTL_SEQ">
+      <http:operation location="/GET_WF_REQ_QUEUE_DTL_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQUEST_DTL_SEQ">
+      <http:operation location="/GET_WF_REQUEST_DTL_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_COMM_HDR_SEQ">
+      <http:operation location="/GET_WF_COMM_HDR_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOTQUEUE_DTL_SEQ">
+      <http:operation location="/GET_LA_LOTQUEUE_DTL_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCHQUEUE_DTL_SEQ">
+      <http:operation location="/GET_LA_BATCHQUEUE_DTL_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PROC_GRP_USR_QUEUE_SEQ">
+      <http:operation location="/GET_LA_PROC_GRP_USR_QUEUE_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_TRANS_SEQ">
+      <http:operation location="/GET_LA_LOT_TRANS_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_TRANS_SEQ">
+      <http:operation location="/GET_LA_BATCH_TRANS_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PROC_GRP_USR_TRANS_SEQ">
+      <http:operation location="/GET_LA_PROC_GRP_USR_TRANS_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_ARB_COURTCASENO_SEQ">
+      <http:operation location="/GET_LGL_ARB_COURTCASENO_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_SUB_ADV_SEQ">
+      <http:operation location="/GET_LGL_SUB_ADV_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_STMT_GEN_DTL_SEQ">
+      <http:operation location="/GET_LA_STMT_GEN_DTL_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_STMT_GEN_HDR_SEQ">
+      <http:operation location="/GET_LA_STMT_GEN_HDR_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_HDR">
+      <http:operation location="/GET_LA_INV_HDR" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_DTL">
+      <http:operation location="/GET_LA_INV_DTL" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_SUB_ADV_LNK_SEQ">
+      <http:operation location="/GET_LGL_SUB_ADV_LNK_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_CASESTAGE_QUEUE_SEQ">
+      <http:operation location="/GET_LGL_CASESTAGE_QUEUE_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_HEARING_QUEUE_SEQ">
+      <http:operation location="/GET_LGL_HEARING_QUEUE_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_AWARD_QUEUE_SEQ">
+      <http:operation location="/GET_LGL_AWARD_QUEUE_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_CASESTAGE_TRAN_ID_SEQ">
+      <http:operation location="/GET_LGL_CASESTAGE_TRAN_ID_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_HEARING_TRAN_ID_SEQ">
+      <http:operation location="/GET_LGL_HEARING_TRAN_ID_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_AWARD_TRAN_ID_SEQ">
+      <http:operation location="/GET_LGL_AWARD_TRAN_ID_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_CANCELREQUEST_SEQ">
+      <http:operation location="/GET_LA_CANCELREQUEST_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYQUE_SEQ">
+      <http:operation location="/GET_LA_PAYQUE_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYTRANID_SEQ">
+      <http:operation location="/GET_LA_PAYTRANID_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_OFAS_PAY_SEQ">
+      <http:operation location="/GET_LA_OFAS_PAY_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IB_REQ_HDR_SEQ">
+      <http:operation location="/GET_LA_IB_REQ_HDR_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IB_REQ_DTL_SEQ">
+      <http:operation location="/GET_LA_IB_REQ_DTL_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IBE_APPROVAL_DTL_SEQ">
+      <http:operation location="/GET_LA_IBE_APPROVAL_DTL_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGTRANS_HDR">
+      <http:operation location="/GET_LA_TRN_MIGTRANS_HDR" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGTRANS_DTL">
+      <http:operation location="/GET_LA_TRN_MIGTRANS_DTL" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGCON_QUEUE_DTL">
+      <http:operation location="/GET_LA_TRN_MIGCON_QUEUE_DTL" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGCON_TRANS">
+      <http:operation location="/GET_LA_TRN_MIGCON_TRANS" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="MMFSL_SEQUENCEHttpPost" type="tns:MMFSL_SEQUENCEHttpPost">
+    <http:binding verb="POST" />
+    <wsdl:operation name="GET_MFEKA_ADUSER_EMAIL_SEQ">
+      <http:operation location="/GET_MFEKA_ADUSER_EMAIL_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYTERM_MST_SEQ">
+      <http:operation location="/GET_LA_PAYTERM_MST_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_REMARKS_MST_SEQ">
+      <http:operation location="/GET_LA_REMARKS_MST_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCE_MST_SEQ">
+      <http:operation location="/GET_LA_SOURCE_MST_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCEPAYTERM_LNK_SEQ">
+      <http:operation location="/GET_LA_SOURCEPAYTERM_LNK_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_SOURCEREMARKS_LNK_SEQ">
+      <http:operation location="/GET_LA_SOURCEREMARKS_LNK_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_RATEREV_HDR_SEQ">
+      <http:operation location="/GET_LA_RATEREV_HDR_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_RATEREV_DTL_SEQ">
+      <http:operation location="/GET_LA_RATEREV_DTL_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_APPROVAL_DTL_SEQ">
+      <http:operation location="/GET_LA_APPROVAL_DTL_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROCNATURE_MST_SEQ">
+      <http:operation location="/GET_WF_PROCNATURE_MST_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_GROUP_MST_SEQ">
+      <http:operation location="/GET_WF_GROUP_MST_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_GRP_USR_SEQ">
+      <http:operation location="/GET_WF_PROC_GRP_USR_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_HDR_SEQ">
+      <http:operation location="/GET_WF_PROC_HDR_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_PROC_DTL_SEQ">
+      <http:operation location="/GET_WF_PROC_DTL_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_QUEUE_SEQ">
+      <http:operation location="/GET_WF_REQ_QUEUE_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_STATUS_DTL_SEQ">
+      <http:operation location="/GET_WF_REQ_STATUS_DTL_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_HDR_SEQ">
+      <http:operation location="/GET_LA_LOT_HDR_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_DTL_SEQ">
+      <http:operation location="/GET_LA_LOT_DTL_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_All_HDR_SEQ">
+      <http:operation location="/GET_LA_BATCH_All_HDR_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_All_DTL_SEQ">
+      <http:operation location="/GET_LA_BATCH_All_DTL_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSysCaseNo">
+      <http:operation location="/GetLegalSysCaseNo" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_REQ_CAN_SEQ">
+      <http:operation location="/GET_LA_REQ_CAN_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_HDR_SEQ">
+      <http:operation location="/GET_LA_BATCH_HDR_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_DTL_SEQ">
+      <http:operation location="/GET_LA_BATCH_DTL_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_HDR_SEQ">
+      <http:operation location="/GET_LA_INV_HDR_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_DTL_SEQ">
+      <http:operation location="/GET_LA_INV_DTL_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PMNT_REQ_HDR_SEQ">
+      <http:operation location="/GET_LA_PMNT_REQ_HDR_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PMNT_REQ_DTL_SEQ">
+      <http:operation location="/GET_LA_PMNT_REQ_DTL_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_STAT_FLAG_MST_SEQ">
+      <http:operation location="/GET_WF_STAT_FLAG_MST_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_STAT_DTL_SEQ">
+      <http:operation location="/GET_WF_REQ_STAT_DTL_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQ_QUEUE_DTL_SEQ">
+      <http:operation location="/GET_WF_REQ_QUEUE_DTL_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_REQUEST_DTL_SEQ">
+      <http:operation location="/GET_WF_REQUEST_DTL_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_WF_COMM_HDR_SEQ">
+      <http:operation location="/GET_WF_COMM_HDR_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOTQUEUE_DTL_SEQ">
+      <http:operation location="/GET_LA_LOTQUEUE_DTL_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCHQUEUE_DTL_SEQ">
+      <http:operation location="/GET_LA_BATCHQUEUE_DTL_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PROC_GRP_USR_QUEUE_SEQ">
+      <http:operation location="/GET_LA_PROC_GRP_USR_QUEUE_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_LOT_TRANS_SEQ">
+      <http:operation location="/GET_LA_LOT_TRANS_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_BATCH_TRANS_SEQ">
+      <http:operation location="/GET_LA_BATCH_TRANS_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PROC_GRP_USR_TRANS_SEQ">
+      <http:operation location="/GET_LA_PROC_GRP_USR_TRANS_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_ARB_COURTCASENO_SEQ">
+      <http:operation location="/GET_LGL_ARB_COURTCASENO_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_SUB_ADV_SEQ">
+      <http:operation location="/GET_LGL_SUB_ADV_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_STMT_GEN_DTL_SEQ">
+      <http:operation location="/GET_LA_STMT_GEN_DTL_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_STMT_GEN_HDR_SEQ">
+      <http:operation location="/GET_LA_STMT_GEN_HDR_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_HDR">
+      <http:operation location="/GET_LA_INV_HDR" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_INV_DTL">
+      <http:operation location="/GET_LA_INV_DTL" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_SUB_ADV_LNK_SEQ">
+      <http:operation location="/GET_LGL_SUB_ADV_LNK_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_CASESTAGE_QUEUE_SEQ">
+      <http:operation location="/GET_LGL_CASESTAGE_QUEUE_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_HEARING_QUEUE_SEQ">
+      <http:operation location="/GET_LGL_HEARING_QUEUE_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_AWARD_QUEUE_SEQ">
+      <http:operation location="/GET_LGL_AWARD_QUEUE_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_CASESTAGE_TRAN_ID_SEQ">
+      <http:operation location="/GET_LGL_CASESTAGE_TRAN_ID_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_HEARING_TRAN_ID_SEQ">
+      <http:operation location="/GET_LGL_HEARING_TRAN_ID_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LGL_AWARD_TRAN_ID_SEQ">
+      <http:operation location="/GET_LGL_AWARD_TRAN_ID_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_CANCELREQUEST_SEQ">
+      <http:operation location="/GET_LA_CANCELREQUEST_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYQUE_SEQ">
+      <http:operation location="/GET_LA_PAYQUE_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_PAYTRANID_SEQ">
+      <http:operation location="/GET_LA_PAYTRANID_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_OFAS_PAY_SEQ">
+      <http:operation location="/GET_LA_OFAS_PAY_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IB_REQ_HDR_SEQ">
+      <http:operation location="/GET_LA_IB_REQ_HDR_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IB_REQ_DTL_SEQ">
+      <http:operation location="/GET_LA_IB_REQ_DTL_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_IBE_APPROVAL_DTL_SEQ">
+      <http:operation location="/GET_LA_IBE_APPROVAL_DTL_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGTRANS_HDR">
+      <http:operation location="/GET_LA_TRN_MIGTRANS_HDR" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGTRANS_DTL">
+      <http:operation location="/GET_LA_TRN_MIGTRANS_DTL" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGCON_QUEUE_DTL">
+      <http:operation location="/GET_LA_TRN_MIGCON_QUEUE_DTL" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_LA_TRN_MIGCON_TRANS">
+      <http:operation location="/GET_LA_TRN_MIGCON_TRANS" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="MMFSL_SEQUENCE">
+    <wsdl:port name="MMFSL_SEQUENCESoap" binding="tns:MMFSL_SEQUENCESoap">
+      <soap:address location="http://eptest.mfeka.com:1100/MMFSL_SERVICE/MMFSL_SEQUENCE.asmx" />
+    </wsdl:port>
+    <wsdl:port name="MMFSL_SEQUENCESoap12" binding="tns:MMFSL_SEQUENCESoap12">
+      <soap12:address location="http://eptest.mfeka.com:1100/MMFSL_SERVICE/MMFSL_SEQUENCE.asmx" />
+    </wsdl:port>
+    <wsdl:port name="MMFSL_SEQUENCEHttpGet" binding="tns:MMFSL_SEQUENCEHttpGet">
+      <http:address location="http://eptest.mfeka.com:1100/MMFSL_SERVICE/MMFSL_SEQUENCE.asmx" />
+    </wsdl:port>
+    <wsdl:port name="MMFSL_SEQUENCEHttpPost" binding="tns:MMFSL_SEQUENCEHttpPost">
+      <http:address location="http://eptest.mfeka.com:1100/MMFSL_SERVICE/MMFSL_SEQUENCE.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

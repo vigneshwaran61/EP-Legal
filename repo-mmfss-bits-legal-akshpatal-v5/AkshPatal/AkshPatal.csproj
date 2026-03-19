@@ -1,0 +1,1297 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{546E7984-16C5-4CCD-808F-7C33F8D4D0E3}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>AkshPatal</RootNamespace>
+    <AssemblyName>AkshPatal</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <!--<Reference Include="AjaxControlToolkit, Version=3.5.40412.0, Culture=neutral, PublicKeyToken=28f01b0e84b6d53e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\AjaxControlToolkit.dll</HintPath>
+    </Reference>-->
+    <Reference Include="AjaxControlToolkit, Version=3.5.40412.0, Culture=neutral, PublicKeyToken=28f01b0e84b6d53e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\100002911\NIlesh_K\MFEKA\BusinessObject\bin\Debug\AjaxControlToolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="DbHelper, Version=1.0.2.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\DbHelper.1.0.2\lib\net40\DbHelper.dll</HintPath>
+    </Reference>
+    <!--<Reference Include="EPPlus, Version=3.1.3.0, Culture=neutral, PublicKeyToken=ea159fdaa78159a1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\EPPlus.dll</HintPath>
+    </Reference>-->
+    <Reference Include="EPPlus, Version=3.1.3.0, Culture=neutral, PublicKeyToken=ea159fdaa78159a1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\MFEKA\MFEKA\bin\EPPlus.dll</HintPath>
+    </Reference>
+    <Reference Include="ErrorLogwithPage, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\TFS4.0_4.5\MMFSS_BITS_LEGAL\AkshPatal_V3\DataAccessLayer\bin\Debug\ErrorLogwithPage.dll</HintPath>
+    </Reference>
+    <Reference Include="Ionic.Zip.Reduced, Version=1.9.1.8, Culture=neutral, PublicKeyToken=edbe51ad942a3f5c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\TFS4.0_4.5\MMFSS_BITS_LEGAL\AkshPatal_V3\DataAccessLayer\bin\Debug\Ionic.Zip.Reduced.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.1.0.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\TFS4.0_4.5\MMFSS_BITS_LEGAL\LEGALPHASE2_DELETE\Bin\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ApplicationBlocks.Data, Version=1.0.872.35534, Culture=neutral">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\TFS4.0_4.5\MMFSS_BITS_LEGAL\LEGALPHASE2_DELETE\Bin\Microsoft.ApplicationBlocks.Data.DLL</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\..\..\..\100004423\Akshpatal\Akshpatal_V5\AkshPatal\bin\Microsoft.Office.Interop.Excel.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json.Net20, Version=3.5.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\TFS4.0_4.5\MMFSS_BITS_LEGAL\LEGALPHASE2_DELETE\Bin\Newtonsoft.Json.Net20.dll</HintPath>
+    </Reference>
+    <Reference Include="office, Version=14.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\..\..\..\100004423\Akshpatal\Akshpatal_V5\AkshPatal\bin\office.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="XMLReader, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\TFS4.0_4.5\MMFSS_BITS_LEGAL\LEGALPHASE2_DELETE\Bin\XMLReader.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\AkshPatal.dll.config" />
+    <None Include="Connected Services\DMSDocumentDownload\DownloadDocument_Type2.wsdl" />
+    <None Include="Connected Services\DMSFileUploadService\AddDocument.wsdl" />
+    <None Include="Connected Services\DMS_Upload\WebService.disco" />
+    <None Include="Connected Services\DMS_Upload\configuration91.svcinfo" />
+    <None Include="Connected Services\DMS_Upload\configuration.svcinfo" />
+    <None Include="Connected Services\DMS_Upload\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Connected Services\DMSDocumentDownload\configuration91.svcinfo" />
+    <None Include="Connected Services\DMSDocumentDownload\configuration.svcinfo" />
+    <None Include="Connected Services\DMSDocumentDownload\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Connected Services\DMSFileUploadService\configuration91.svcinfo" />
+    <None Include="Connected Services\DMSFileUploadService\configuration.svcinfo" />
+    <None Include="Connected Services\DMSFileUploadService\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Connected Services\LA_Sequence2\MMFSL_SEQUENCE.disco" />
+    <None Include="Connected Services\LA_Sequence2\configuration91.svcinfo" />
+    <None Include="Connected Services\LA_Sequence2\configuration.svcinfo" />
+    <None Include="Connected Services\LA_Sequence2\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Connected Services\MFEKA_SEQ_Service\MFEKA_SEQ_Service.disco" />
+    <None Include="Connected Services\MFEKA_SEQ_Service\configuration91.svcinfo" />
+    <None Include="Connected Services\MFEKA_SEQ_Service\configuration.svcinfo" />
+    <None Include="Connected Services\MFEKA_SEQ_Service\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Connected Services\ProfileImage\WebService.disco" />
+    <None Include="Connected Services\ProfileImage\configuration91.svcinfo" />
+    <None Include="Connected Services\ProfileImage\configuration.svcinfo" />
+    <None Include="Connected Services\ProfileImage\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <Content Include="bin\AjaxControlToolkit.dll" />
+    <Content Include="bin\AkshPatal.dll" />
+    <Content Include="bin\AkshPatal.pdb" />
+    <Content Include="bin\AkshPatal.XmlSerializers.dll" />
+    <Content Include="bin\BusinessAnalysis.dll" />
+    <Content Include="bin\BusinessObject.dll" />
+    <Content Include="bin\BusinessObject.pdb" />
+    <Content Include="bin\DataAccessLayer.dll" />
+    <Content Include="bin\DataAccessLayer.pdb" />
+    <Content Include="bin\EPPlus.dll" />
+    <Content Include="bin\ErrorLogwithPage.dll" />
+    <Content Include="bin\ExceptionUtility.pdb" />
+    <Content Include="bin\Interop.Microsoft.Office.Core.dll" />
+    <Content Include="bin\Ionic.Zip.Reduced.dll" />
+    <Content Include="bin\itextsharp.dll" />
+    <Content Include="bin\Microsoft.ApplicationBlocks.Data.DLL" />
+    <Content Include="bin\Microsoft.Office.Interop.Excel.dll" />
+    <Content Include="bin\Newtonsoft.Json.Net20.dll" />
+    <Content Include="bin\office.dll" />
+    <Content Include="bin\XMLReader.dll" />
+    <Content Include="ErrorLog.txt" />
+    <Content Include="Images\down-arrow.png" />
+    <Content Include="j\Jqueryautocomplete.css" />
+    <Content Include="j\Jqueryautocomplete.min.css" />
+    <Content Include="Master\CommonSearch\Lkp_Advocate.aspx" />
+    <Content Include="Master\CommonSearch\Lkp_Employee1.aspx" />
+    <Content Include="Master\CommonSearch\Lkp_Employee2.aspx" />
+    <Content Include="Master\CommonSearch\Lkp_Employee3.aspx" />
+    <Content Include="Master\CommonSearch\Lkp_Employee4.aspx" />
+    <Content Include="Master\Legal\AdvocateAcountLink.aspx" />
+    <Content Include="Master\Legal\AdvocateBranchLink.aspx" />
+    <Content Include="Master\Legal\AdvocateBranchMapping.aspx" />
+    <Content Include="Master\Legal\AdvocateMasterOld.aspx" />
+    <Content Include="Master\Legal\CourtBranchMapping.aspx" />
+    <Content Include="Transaction\CaseTracking\NonContractCaseInformationEntry.aspx" />
+    <Content Include="Transfer\TransferContract.aspx" />
+    <Content Include="Transfer\TransferContractApproval.aspx" />
+    <Content Include="Transfer\TransferContractStatus.aspx" />
+    <Content Include="Transfer\TransferCourtName.aspx" />
+    <Content Include="Transfer\TransferCourtNameApproval.aspx" />
+    <Content Include="Transfer\TransferCourtNameStatus.aspx" />
+    <Content Include="UI\test_seq.aspx" />
+    <Content Include="Web References\Sequence\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </Content>
+    <None Include="packages.config" />
+    <None Include="Properties\PublishProfiles\publish.pubxml" />
+    <None Include="Web References\Sequence\WebService.disco" />
+    <Content Include="WebService.asmx" />
+    <Content Include="XML\Report.xml" />
+    <Content Include="XML\ReportFormat.xml" />
+    <Content Include="Documents\AwardUpdate_Template.xlsx" />
+    <Content Include="Documents\CaseStage.xlsx" />
+    <Content Include="Documents\CaseStage_Mig.xlsx" />
+    <Content Include="Documents\HearingUpdate_Template.xlsx" />
+    <Content Include="excel\abc.xlsx" />
+    <Content Include="excel\FinalExcel.xlsx" />
+    <Content Include="Home\Authenticate.aspx" />
+    <Content Include="Home\Default.aspx" />
+    <Content Include="MasterPage\AkshPatal.Master" />
+    <Content Include="MasterPage\LegalEmpolyee.Master" />
+    <Content Include="MasterPage\LegalMaster2.Master" />
+    <Content Include="Master\CommonSearchs.aspx" />
+    <Content Include="Master\CommonSearch\Lkp_Employee.aspx" />
+    <Content Include="Master\CommonSearch\LookUp.aspx" />
+    <Content Include="Master\CommonSearch\MasterSearch.aspx" />
+    <Content Include="Master\Legal\AdvocateMaster.aspx" />
+    <Content Include="Master\Legal\Allegation.aspx" />
+    <Content Include="Master\Legal\CaseDescription.aspx" />
+    <Content Include="Master\Legal\CaseStage.aspx" />
+    <Content Include="Master\Legal\ClassificationMaster.aspx" />
+    <Content Include="Master\Legal\CourtName.aspx" />
+    <Content Include="Master\Legal\CourtType.aspx" />
+    <Content Include="Master\Legal\NatureProceeding.aspx" />
+    <Content Include="Master\Legal\SubAdvocateLink.aspx" />
+    <Content Include="Master\Legal\SubAdvocateMaster.aspx" />
+    <Content Include="Master\Legal\SubAllegation.aspx" />
+    <Content Include="Master\Legal\SubCaseStage.aspx" />
+    <Content Include="Master\Legal\UpdateAdvocateInfo.aspx" />
+    <Content Include="Template\BulkContractFormat.xls" />
+    <Content Include="Template\BulkContractFormat.xlsx" />
+    <Content Include="Transaction\CaseTracking\CaseClosure.aspx" />
+    <Content Include="Transaction\CaseTracking\CaseRecording.aspx" />
+    <Content Include="Transaction\CaseTracking\HearingUpdateBulkCreation.aspx" />
+    <Content Include="Transaction\CaseTracking\HearingUpdates.aspx" />
+    <Content Include="Transaction\CaseTracking\LAAwardUpdateBulkCreation.aspx" />
+    <Content Include="Transaction\CaseTracking\LACaseRecording.aspx" />
+    <Content Include="Transaction\CaseTracking\LAHearingUpdateBulkCreation.aspx" />
+    <Content Include="Transaction\CaseTracking\LAHearingUpdateBulkCreation_MigData.aspx" />
+    <Content Include="Transaction\CaseTracking\LAHearingUpdates.aspx" />
+    <Content Include="Transaction\CaseTracking\LANewCaseStageBulkCreation.aspx" />
+    <Content Include="Transaction\CaseTracking\LANewCaseStageBulkCreation_MIG.aspx" />
+    <Content Include="Transaction\CaseTracking\LANewCaseStageEntry.aspx" />
+    <Content Include="Transaction\CaseTracking\LAOrderUpdate.aspx" />
+    <Content Include="Transaction\CaseTracking\NewCaseStageBulkCreation.aspx" />
+    <Content Include="Transaction\CaseTracking\NewCaseStageEntry.aspx" />
+    <Content Include="Transaction\CaseTracking\NonContractCase.aspx" />
+    <Content Include="Transaction\CaseTracking\OrderUpdate.aspx" />
+    <Content Include="Transaction\CaseTracking\OrderUpdateBulkCreation.aspx" />
+    <Content Include="Transaction\CaseTracking\Search.aspx" />
+    <Content Include="Transaction\CaseTracking\Search_LA.aspx" />
+    <Content Include="Transaction\CaseTracking\UploadFile.aspx" />
+    <Content Include="UI\AdvocateBranchLink.aspx" />
+    <Content Include="UI\BD_DN_Notices_Generation.aspx" />
+    <Content Include="UI\BKUP_DL_Notices_Generation.aspx" />
+    <Content Include="UI\BranchAllocationReport.aspx" />
+    <Content Include="UI\CaseTranRpt.aspx" />
+    <Content Include="UI\CheckUserLinks.aspx" />
+    <Content Include="UI\ConfirmContract.aspx" />
+    <Content Include="UI\ConfirmContract_New.aspx" />
+    <Content Include="UI\ContractAllocationBranchWise_Rpt.aspx" />
+    <Content Include="UI\ContractAllocationException.aspx" />
+    <Content Include="UI\ContractAllocationExceptionV2.aspx" />
+    <Content Include="UI\ContractAllocationExc_Rpt.aspx" />
+    <Content Include="UI\ContractAllocationNew.aspx" />
+    <Content Include="UI\ContractAllocationReport.aspx" />
+    <Content Include="UI\Contract\Contract_Download.aspx" />
+    <Content Include="UI\Contract\Contract_Upload.aspx" />
+    <Content Include="UI\DL_Notices_Generation.aspx" />
+    <Content Include="UI\DownloadContractsNo.aspx" />
+    <Content Include="UI\DownloadContractsNo_New.aspx" />
+    <Content Include="UI\EmployeeBranchLink.aspx" />
+    <Content Include="UI\EmployeeStateLink.aspx" />
+    <Content Include="UI\frmNoticeDownload.aspx" />
+    <Content Include="UI\LegalPortfolio.aspx" />
+    <Content Include="UI\LegalPortfolioEntry.aspx" />
+    <Content Include="UI\LegalPortfolioReport.aspx" />
+    <Content Include="UI\LinkPreviuosMonthData.aspx" />
+    <Content Include="UI\Lkp_Advocate.aspx" />
+    <Content Include="UI\Lkp_Branch.aspx" />
+    <Content Include="UI\Lkp_Employee.aspx" />
+    <Content Include="UI\MonthlyProcess.aspx" />
+    <Content Include="UI\MonthWiseBranchAlloc.aspx" />
+    <Content Include="UI\NoticeRequest_New.aspx" />
+    <Content Include="UI\Notice\CSOA.aspx" />
+    <Content Include="UI\Notice\CSOA_Recall.aspx" />
+    <Content Include="UI\Notice\Notice.aspx" />
+    <Content Include="UI\Notice\PreClouser.aspx" />
+    <Content Include="UI\Notice\Preclouser.htm" />
+    <Content Include="UI\Notice_Generation.aspx" />
+    <Content Include="UI\PeriodWiseReceiptReport.aspx" />
+    <Content Include="UI\RecallAdminProcess.aspx" />
+    <Content Include="UI\Report.aspx" />
+    <Content Include="UI\SearchBasic.aspx" />
+    <Content Include="UI\StateAllocationAuth1.aspx" />
+    <Content Include="UI\StateAllocationAuth2.aspx" />
+    <Content Include="UI\StateWiseContractAllocation.aspx" />
+    <Content Include="UI\UnallocatedBranchReport.aspx" />
+    <Content Include="UI\UploadContractDetail.aspx" />
+    <Content Include="UI\ValidContract.aspx" />
+    <Content Include="UI\viewContractdetails.aspx" />
+    <Content Include="UI\Contract\MyFiles.xls" />
+    <Content Include="UI\Contract\test.xls" />
+    <Content Include="UI\Contract\TestExcel" />
+    <Content Include="UI\Contract\TestExcel %286%29.xls" />
+    <Content Include="UI\Contract\TestExcel %287%29.xls" />
+    <Content Include="UI\Contract\TestExcel.xls" />
+    <Content Include="UI\Recall Notices\Reminder Notices\Reminder Notices_201006\201301ABC.pdf" />
+    <Content Include="UI\UserImage.ashx" />
+    <None Include="Connected Services\DMS_Upload\WebService.wsdl" />
+    <None Include="Connected Services\LA_Sequence2\MMFSL_SEQUENCE.wsdl" />
+    <None Include="Connected Services\MFEKA_SEQ_Service\MFEKA_SEQ_Service.wsdl" />
+    <None Include="Connected Services\ProfileImage\WebService.wsdl" />
+    <None Include="Web References\Sequence\WebService.wsdl" />
+    <Content Include="WebLive.config" />
+    <None Include="WebLive.Debug.config">
+      <DependentUpon>WebLive.config</DependentUpon>
+    </None>
+    <None Include="WebLive.Release.config">
+      <DependentUpon>WebLive.config</DependentUpon>
+    </None>
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="CSS\Default.css" />
+    <Content Include="CSS\GridviewCSS.css" />
+    <Content Include="CSS\Style.css" />
+    <Content Include="CSS\Styles.css" />
+    <Content Include="CSS\StyleSheet.css" />
+    <Content Include="ExcelExport\LinkToNoticeProcess.aspx" />
+    <Content Include="Images\33-1.gif" />
+    <Content Include="Images\ajax_loader_large.gif" />
+    <Content Include="Images\cal.gif" />
+    <Content Include="Images\close.jpg" />
+    <Content Include="Images\close.png" />
+    <Content Include="Images\download.jpg" />
+    <Content Include="Images\icon_download.png" />
+    <Content Include="Images\icon_no_photo.png" />
+    <Content Include="Images\Latestlogo.jpg" />
+    <Content Include="Images\legal-module-logo.jpg" />
+    <Content Include="Images\MahindraLogo.png" />
+    <Content Include="Images\mmfsllogo.jpg" />
+    <Content Include="Images\Process.gif" />
+    <Content Include="Images\progress-indicator.gif" />
+    <Content Include="Images\Signature.png" />
+    <Content Include="Images\SIGNATURE_CH.BMP" />
+    <Content Include="j\app.js" />
+    <Content Include="j\jquery-1.4.1.min.js" />
+    <Content Include="j\jquery-ui.css" />
+    <Content Include="j\jquery-ui.min.js" />
+    <Content Include="j\jquery.min.js" />
+    <Content Include="j\quicksearch.js" />
+    <Content Include="j\ScrollableGridPlugin.js" />
+    <Content Include="UserControl\CommonButton.ascx" />
+    <Content Include="UserControl\DynamicDropdownFilter.ascx" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <None Include="Properties\PublishProfiles\FolderProfile.pubxml" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Connected Services\DMSDocumentDownload\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Connected Services\DMSFileUploadService\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Connected Services\DMS_Upload\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Connected Services\LA_Sequence2\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Connected Services\MFEKA_SEQ_Service\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Connected Services\ProfileImage\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Master\CommonSearch\Lkp_Advocate.aspx.cs">
+      <DependentUpon>Lkp_Advocate.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\CommonSearch\Lkp_Advocate.aspx.designer.cs">
+      <DependentUpon>Lkp_Advocate.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\CommonSearch\Lkp_Employee1.aspx.cs">
+      <DependentUpon>Lkp_Employee1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\CommonSearch\Lkp_Employee1.aspx.designer.cs">
+      <DependentUpon>Lkp_Employee1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\CommonSearch\Lkp_Employee2.aspx.cs">
+      <DependentUpon>Lkp_Employee2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\CommonSearch\Lkp_Employee2.aspx.designer.cs">
+      <DependentUpon>Lkp_Employee2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\CommonSearch\Lkp_Employee3.aspx.cs">
+      <DependentUpon>Lkp_Employee3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\CommonSearch\Lkp_Employee3.aspx.designer.cs">
+      <DependentUpon>Lkp_Employee3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\CommonSearch\Lkp_Employee4.aspx.cs">
+      <DependentUpon>Lkp_Employee4.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\CommonSearch\Lkp_Employee4.aspx.designer.cs">
+      <DependentUpon>Lkp_Employee4.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\AdvocateAcountLink.aspx.cs">
+      <DependentUpon>AdvocateAcountLink.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\Legal\AdvocateAcountLink.aspx.designer.cs">
+      <DependentUpon>AdvocateAcountLink.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\AdvocateBranchLink.aspx.cs">
+      <DependentUpon>AdvocateBranchLink.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\Legal\AdvocateBranchLink.aspx.designer.cs">
+      <DependentUpon>AdvocateBranchLink.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\AdvocateBranchMapping.aspx.cs">
+      <DependentUpon>AdvocateBranchMapping.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\Legal\AdvocateBranchMapping.aspx.designer.cs">
+      <DependentUpon>AdvocateBranchMapping.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\AdvocateMasterOld.aspx.cs">
+      <DependentUpon>AdvocateMasterOld.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\Legal\AdvocateMasterOld.aspx.designer.cs">
+      <DependentUpon>AdvocateMasterOld.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\CourtBranchMapping.aspx.cs">
+      <DependentUpon>CourtBranchMapping.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\Legal\CourtBranchMapping.aspx.designer.cs">
+      <DependentUpon>CourtBranchMapping.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\NonContractCaseInformationEntry.aspx.cs">
+      <SubType>ASPXCodeBehind</SubType>
+      <DependentUpon>NonContractCaseInformationEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\NonContractCaseInformationEntry.aspx.designer.cs">
+      <DependentUpon>NonContractCaseInformationEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transfer\TransferContract.aspx.cs">
+      <DependentUpon>TransferContract.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transfer\TransferContract.aspx.designer.cs">
+      <DependentUpon>TransferContract.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transfer\TransferContractApproval.aspx.cs">
+      <DependentUpon>TransferContractApproval.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transfer\TransferContractApproval.aspx.designer.cs">
+      <DependentUpon>TransferContractApproval.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transfer\TransferContractStatus.aspx.cs">
+      <DependentUpon>TransferContractStatus.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transfer\TransferContractStatus.aspx.designer.cs">
+      <DependentUpon>TransferContractStatus.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transfer\TransferCourtName.aspx.cs">
+      <DependentUpon>TransferCourtName.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transfer\TransferCourtName.aspx.designer.cs">
+      <DependentUpon>TransferCourtName.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transfer\TransferCourtNameApproval.aspx.cs">
+      <DependentUpon>TransferCourtNameApproval.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transfer\TransferCourtNameApproval.aspx.designer.cs">
+      <DependentUpon>TransferCourtNameApproval.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transfer\TransferCourtNameStatus.aspx.cs">
+      <DependentUpon>TransferCourtNameStatus.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transfer\TransferCourtNameStatus.aspx.designer.cs">
+      <DependentUpon>TransferCourtNameStatus.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\test_seq.aspx.cs">
+      <DependentUpon>test_seq.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\test_seq.aspx.designer.cs">
+      <DependentUpon>test_seq.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\Sequence\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="WebService.asmx.cs">
+      <DependentUpon>WebService.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Content Include="App_Code\Utility.cs" />
+    <Compile Include="Home\Authenticate.aspx.cs">
+      <DependentUpon>Authenticate.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Home\Authenticate.aspx.designer.cs">
+      <DependentUpon>Authenticate.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Home\Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Home\Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\CommonSearchs.aspx.cs">
+      <DependentUpon>CommonSearchs.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\CommonSearchs.aspx.designer.cs">
+      <DependentUpon>CommonSearchs.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\CommonSearch\Lkp_Employee.aspx.cs">
+      <DependentUpon>Lkp_Employee.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\CommonSearch\Lkp_Employee.aspx.designer.cs">
+      <DependentUpon>Lkp_Employee.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\CommonSearch\LookUp.aspx.cs">
+      <DependentUpon>LookUp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\CommonSearch\LookUp.aspx.designer.cs">
+      <DependentUpon>LookUp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\CommonSearch\MasterSearch.aspx.cs">
+      <DependentUpon>MasterSearch.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\CommonSearch\MasterSearch.aspx.designer.cs">
+      <DependentUpon>MasterSearch.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\AdvocateMaster.aspx.cs">
+      <DependentUpon>AdvocateMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\Legal\AdvocateMaster.aspx.designer.cs">
+      <DependentUpon>AdvocateMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\Allegation.aspx.cs">
+      <DependentUpon>Allegation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\Legal\Allegation.aspx.designer.cs">
+      <DependentUpon>Allegation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\CaseDescription.aspx.cs">
+      <DependentUpon>CaseDescription.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\Legal\CaseDescription.aspx.designer.cs">
+      <DependentUpon>CaseDescription.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\CaseStage.aspx.cs">
+      <DependentUpon>CaseStage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\Legal\CaseStage.aspx.designer.cs">
+      <DependentUpon>CaseStage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\ClassificationMaster.aspx.cs">
+      <DependentUpon>ClassificationMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\Legal\ClassificationMaster.aspx.designer.cs">
+      <DependentUpon>ClassificationMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\CourtName.aspx.cs">
+      <DependentUpon>CourtName.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\Legal\CourtName.aspx.designer.cs">
+      <DependentUpon>CourtName.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\CourtType.aspx.cs">
+      <DependentUpon>CourtType.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\Legal\CourtType.aspx.designer.cs">
+      <DependentUpon>CourtType.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\NatureProceeding.aspx.cs">
+      <DependentUpon>NatureProceeding.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\Legal\NatureProceeding.aspx.designer.cs">
+      <DependentUpon>NatureProceeding.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\SubAdvocateLink.aspx.cs">
+      <DependentUpon>SubAdvocateLink.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\SubAdvocateLink.aspx.designer.cs">
+      <DependentUpon>SubAdvocateLink.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\SubAdvocateMaster.aspx.cs">
+      <DependentUpon>SubAdvocateMaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\Legal\SubAdvocateMaster.aspx.designer.cs">
+      <DependentUpon>SubAdvocateMaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\SubAllegation.aspx.cs">
+      <DependentUpon>SubAllegation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\Legal\SubAllegation.aspx.designer.cs">
+      <DependentUpon>SubAllegation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\SubCaseStage.aspx.cs">
+      <DependentUpon>SubCaseStage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\Legal\SubCaseStage.aspx.designer.cs">
+      <DependentUpon>SubCaseStage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Master\Legal\UpdateAdvocateInfo.aspx.cs">
+      <DependentUpon>UpdateAdvocateInfo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Master\Legal\UpdateAdvocateInfo.aspx.designer.cs">
+      <DependentUpon>UpdateAdvocateInfo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\CaseClosure.aspx.cs">
+      <DependentUpon>CaseClosure.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\CaseClosure.aspx.designer.cs">
+      <DependentUpon>CaseClosure.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\CaseRecording.aspx.cs">
+      <DependentUpon>CaseRecording.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\CaseRecording.aspx.designer.cs">
+      <DependentUpon>CaseRecording.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\HearingUpdateBulkCreation.aspx.cs">
+      <DependentUpon>HearingUpdateBulkCreation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\HearingUpdateBulkCreation.aspx.designer.cs">
+      <DependentUpon>HearingUpdateBulkCreation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\HearingUpdates.aspx.cs">
+      <DependentUpon>HearingUpdates.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\HearingUpdates.aspx.designer.cs">
+      <DependentUpon>HearingUpdates.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\Impersonate.cs" />
+    <Compile Include="Transaction\CaseTracking\LAAwardUpdateBulkCreation.aspx.cs">
+      <DependentUpon>LAAwardUpdateBulkCreation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\LAAwardUpdateBulkCreation.aspx.designer.cs">
+      <DependentUpon>LAAwardUpdateBulkCreation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\LACaseRecording.aspx.cs">
+      <DependentUpon>LACaseRecording.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\LACaseRecording.aspx.designer.cs">
+      <DependentUpon>LACaseRecording.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\LAHearingUpdateBulkCreation.aspx.cs">
+      <DependentUpon>LAHearingUpdateBulkCreation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\LAHearingUpdateBulkCreation.aspx.designer.cs">
+      <DependentUpon>LAHearingUpdateBulkCreation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\LAHearingUpdateBulkCreation_MigData.aspx.cs">
+      <DependentUpon>LAHearingUpdateBulkCreation_MigData.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\LAHearingUpdateBulkCreation_MigData.aspx.designer.cs">
+      <DependentUpon>LAHearingUpdateBulkCreation_MigData.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\LAHearingUpdates.aspx.cs">
+      <DependentUpon>LAHearingUpdates.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\LAHearingUpdates.aspx.designer.cs">
+      <DependentUpon>LAHearingUpdates.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\LANewCaseStageBulkCreation.aspx.cs">
+      <DependentUpon>LANewCaseStageBulkCreation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\LANewCaseStageBulkCreation.aspx.designer.cs">
+      <DependentUpon>LANewCaseStageBulkCreation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\LANewCaseStageBulkCreation_MIG.aspx.cs">
+      <DependentUpon>LANewCaseStageBulkCreation_MIG.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\LANewCaseStageBulkCreation_MIG.aspx.designer.cs">
+      <DependentUpon>LANewCaseStageBulkCreation_MIG.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\LANewCaseStageEntry.aspx.cs">
+      <DependentUpon>LANewCaseStageEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\LANewCaseStageEntry.aspx.designer.cs">
+      <DependentUpon>LANewCaseStageEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\LAOrderUpdate.aspx.cs">
+      <DependentUpon>LAOrderUpdate.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\LAOrderUpdate.aspx.designer.cs">
+      <DependentUpon>LAOrderUpdate.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\NewCaseStageBulkCreation.aspx.cs">
+      <DependentUpon>NewCaseStageBulkCreation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\NewCaseStageBulkCreation.aspx.designer.cs">
+      <DependentUpon>NewCaseStageBulkCreation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\NewCaseStageEntry.aspx.cs">
+      <DependentUpon>NewCaseStageEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\NewCaseStageEntry.aspx.designer.cs">
+      <DependentUpon>NewCaseStageEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\NonContractCase.aspx.cs">
+      <DependentUpon>NonContractCase.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\NonContractCase.aspx.designer.cs">
+      <DependentUpon>NonContractCase.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\OrderUpdate.aspx.cs">
+      <DependentUpon>OrderUpdate.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\OrderUpdate.aspx.designer.cs">
+      <DependentUpon>OrderUpdate.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\OrderUpdateBulkCreation.aspx.cs">
+      <DependentUpon>OrderUpdateBulkCreation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\OrderUpdateBulkCreation.aspx.designer.cs">
+      <DependentUpon>OrderUpdateBulkCreation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\Search.aspx.cs">
+      <DependentUpon>Search.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\Search.aspx.designer.cs">
+      <DependentUpon>Search.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\Search_LA.aspx.cs">
+      <DependentUpon>Search_LA.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\Search_LA.aspx.designer.cs">
+      <DependentUpon>Search_LA.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\UploadFile.aspx.cs">
+      <DependentUpon>UploadFile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Transaction\CaseTracking\UploadFile.aspx.designer.cs">
+      <DependentUpon>UploadFile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\AdvocateBranchLink.aspx.cs">
+      <DependentUpon>AdvocateBranchLink.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\AdvocateBranchLink.aspx.designer.cs">
+      <DependentUpon>AdvocateBranchLink.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\BD_DN_Notices_Generation.aspx.cs">
+      <DependentUpon>BD_DN_Notices_Generation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\BD_DN_Notices_Generation.aspx.designer.cs">
+      <DependentUpon>BD_DN_Notices_Generation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\BKUP_DL_Notices_Generation.aspx.cs">
+      <DependentUpon>BKUP_DL_Notices_Generation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\BKUP_DL_Notices_Generation.aspx.designer.cs">
+      <DependentUpon>BKUP_DL_Notices_Generation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\BranchAllocationReport.aspx.cs">
+      <DependentUpon>BranchAllocationReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\BranchAllocationReport.aspx.designer.cs">
+      <DependentUpon>BranchAllocationReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\CaseTranRpt.aspx.cs">
+      <DependentUpon>CaseTranRpt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\CaseTranRpt.aspx.designer.cs">
+      <DependentUpon>CaseTranRpt.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\CheckUserLinks.aspx.cs">
+      <DependentUpon>CheckUserLinks.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\CheckUserLinks.aspx.designer.cs">
+      <DependentUpon>CheckUserLinks.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\ConfirmContract.aspx.cs">
+      <DependentUpon>ConfirmContract.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\ConfirmContract.aspx.designer.cs">
+      <DependentUpon>ConfirmContract.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\ConfirmContract_New.aspx.cs">
+      <DependentUpon>ConfirmContract_New.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\ConfirmContract_New.aspx.designer.cs">
+      <DependentUpon>ConfirmContract_New.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\ContractAllocationBranchWise_Rpt.aspx.cs">
+      <DependentUpon>ContractAllocationBranchWise_Rpt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\ContractAllocationBranchWise_Rpt.aspx.designer.cs">
+      <DependentUpon>ContractAllocationBranchWise_Rpt.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\ContractAllocationException.aspx.cs">
+      <DependentUpon>ContractAllocationException.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\ContractAllocationException.aspx.designer.cs">
+      <DependentUpon>ContractAllocationException.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\ContractAllocationExceptionV2.aspx.cs">
+      <DependentUpon>ContractAllocationExceptionV2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\ContractAllocationExceptionV2.aspx.designer.cs">
+      <DependentUpon>ContractAllocationExceptionV2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\ContractAllocationExc_Rpt.aspx.cs">
+      <DependentUpon>ContractAllocationExc_Rpt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\ContractAllocationExc_Rpt.aspx.designer.cs">
+      <DependentUpon>ContractAllocationExc_Rpt.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\ContractAllocationNew.aspx.cs">
+      <DependentUpon>ContractAllocationNew.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\ContractAllocationNew.aspx.designer.cs">
+      <DependentUpon>ContractAllocationNew.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\ContractAllocationReport.aspx.cs">
+      <DependentUpon>ContractAllocationReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\ContractAllocationReport.aspx.designer.cs">
+      <DependentUpon>ContractAllocationReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Contract\Contract_Download.aspx.cs">
+      <DependentUpon>Contract_Download.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\Contract\Contract_Download.aspx.designer.cs">
+      <DependentUpon>Contract_Download.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Contract\Contract_Upload.aspx.cs">
+      <DependentUpon>Contract_Upload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\Contract\Contract_Upload.aspx.designer.cs">
+      <DependentUpon>Contract_Upload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\DL_Notices_Generation.aspx.cs">
+      <DependentUpon>DL_Notices_Generation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\DL_Notices_Generation.aspx.designer.cs">
+      <DependentUpon>DL_Notices_Generation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\DownloadContractsNo.aspx.cs">
+      <DependentUpon>DownloadContractsNo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\DownloadContractsNo.aspx.designer.cs">
+      <DependentUpon>DownloadContractsNo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\DownloadContractsNo_New.aspx.cs">
+      <DependentUpon>DownloadContractsNo_New.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\DownloadContractsNo_New.aspx.designer.cs">
+      <DependentUpon>DownloadContractsNo_New.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\EmployeeBranchLink.aspx.cs">
+      <DependentUpon>EmployeeBranchLink.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\EmployeeBranchLink.aspx.designer.cs">
+      <DependentUpon>EmployeeBranchLink.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\EmployeeStateLink.aspx.cs">
+      <DependentUpon>EmployeeStateLink.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\EmployeeStateLink.aspx.designer.cs">
+      <DependentUpon>EmployeeStateLink.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\frmNoticeDownload.aspx.cs">
+      <DependentUpon>frmNoticeDownload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\frmNoticeDownload.aspx.designer.cs">
+      <DependentUpon>frmNoticeDownload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\LegalPortfolio.aspx.cs">
+      <DependentUpon>LegalPortfolio.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\LegalPortfolio.aspx.designer.cs">
+      <DependentUpon>LegalPortfolio.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\LegalPortfolioEntry.aspx.cs">
+      <DependentUpon>LegalPortfolioEntry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\LegalPortfolioEntry.aspx.designer.cs">
+      <DependentUpon>LegalPortfolioEntry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\LegalPortfolioReport.aspx.cs">
+      <DependentUpon>LegalPortfolioReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\LegalPortfolioReport.aspx.designer.cs">
+      <DependentUpon>LegalPortfolioReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\LinkPreviuosMonthData.aspx.cs">
+      <DependentUpon>LinkPreviuosMonthData.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\LinkPreviuosMonthData.aspx.designer.cs">
+      <DependentUpon>LinkPreviuosMonthData.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Lkp_Advocate.aspx.cs">
+      <DependentUpon>Lkp_Advocate.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\Lkp_Advocate.aspx.designer.cs">
+      <DependentUpon>Lkp_Advocate.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Lkp_Branch.aspx.cs">
+      <DependentUpon>Lkp_Branch.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\Lkp_Branch.aspx.designer.cs">
+      <DependentUpon>Lkp_Branch.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Lkp_Employee.aspx.cs">
+      <DependentUpon>Lkp_Employee.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\Lkp_Employee.aspx.designer.cs">
+      <DependentUpon>Lkp_Employee.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\MonthlyProcess.aspx.cs">
+      <DependentUpon>MonthlyProcess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\MonthlyProcess.aspx.designer.cs">
+      <DependentUpon>MonthlyProcess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\MonthWiseBranchAlloc.aspx.cs">
+      <DependentUpon>MonthWiseBranchAlloc.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\MonthWiseBranchAlloc.aspx.designer.cs">
+      <DependentUpon>MonthWiseBranchAlloc.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\NoticeRequest_New.aspx.cs">
+      <DependentUpon>NoticeRequest_New.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\NoticeRequest_New.aspx.designer.cs">
+      <DependentUpon>NoticeRequest_New.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Notice\CSOA.aspx.cs">
+      <DependentUpon>CSOA.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\Notice\CSOA.aspx.designer.cs">
+      <DependentUpon>CSOA.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Notice\CSOA_Recall.aspx.cs">
+      <DependentUpon>CSOA_Recall.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\Notice\CSOA_Recall.aspx.designer.cs">
+      <DependentUpon>CSOA_Recall.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Notice\Notice.aspx.cs">
+      <DependentUpon>Notice.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\Notice\Notice.aspx.designer.cs">
+      <DependentUpon>Notice.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Notice\PreClouser.aspx.cs">
+      <DependentUpon>PreClouser.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\Notice\PreClouser.aspx.designer.cs">
+      <DependentUpon>PreClouser.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Notice_Generation.aspx.cs">
+      <DependentUpon>Notice_Generation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\Notice_Generation.aspx.designer.cs">
+      <DependentUpon>Notice_Generation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\PeriodWiseReceiptReport.aspx.cs">
+      <DependentUpon>PeriodWiseReceiptReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\PeriodWiseReceiptReport.aspx.designer.cs">
+      <DependentUpon>PeriodWiseReceiptReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\RecallAdminProcess.aspx.cs">
+      <DependentUpon>RecallAdminProcess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\RecallAdminProcess.aspx.designer.cs">
+      <DependentUpon>RecallAdminProcess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Report.aspx.cs">
+      <DependentUpon>Report.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\Report.aspx.designer.cs">
+      <DependentUpon>Report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\SearchBasic.aspx.cs">
+      <DependentUpon>SearchBasic.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\SearchBasic.aspx.designer.cs">
+      <DependentUpon>SearchBasic.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\StateAllocationAuth1.aspx.cs">
+      <DependentUpon>StateAllocationAuth1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\StateAllocationAuth1.aspx.designer.cs">
+      <DependentUpon>StateAllocationAuth1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\StateAllocationAuth2.aspx.cs">
+      <DependentUpon>StateAllocationAuth2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\StateAllocationAuth2.aspx.designer.cs">
+      <DependentUpon>StateAllocationAuth2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\StateWiseContractAllocation.aspx.cs">
+      <DependentUpon>StateWiseContractAllocation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\StateWiseContractAllocation.aspx.designer.cs">
+      <DependentUpon>StateWiseContractAllocation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\UnallocatedBranchReport.aspx.cs">
+      <DependentUpon>UnallocatedBranchReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\UnallocatedBranchReport.aspx.designer.cs">
+      <DependentUpon>UnallocatedBranchReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\UploadContractDetail.aspx.cs">
+      <DependentUpon>UploadContractDetail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\UploadContractDetail.aspx.designer.cs">
+      <DependentUpon>UploadContractDetail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\ValidContract.aspx.cs">
+      <DependentUpon>ValidContract.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\ValidContract.aspx.designer.cs">
+      <DependentUpon>ValidContract.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UI\viewContractdetails.aspx.cs">
+      <DependentUpon>viewContractdetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UI\viewContractdetails.aspx.designer.cs">
+      <DependentUpon>viewContractdetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExcelExport\ExportToExcel.cs" />
+    <Compile Include="ExcelExport\LinkToNoticeProcess.aspx.cs">
+      <DependentUpon>LinkToNoticeProcess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ExcelExport\LinkToNoticeProcess.aspx.designer.cs">
+      <DependentUpon>LinkToNoticeProcess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MasterPage\AkshPatal.Master.cs">
+      <DependentUpon>AkshPatal.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterPage\AkshPatal.Master.designer.cs">
+      <DependentUpon>AkshPatal.Master</DependentUpon>
+    </Compile>
+    <Compile Include="MasterPage\LegalEmpolyee.Master.cs">
+      <DependentUpon>LegalEmpolyee.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterPage\LegalEmpolyee.Master.designer.cs">
+      <DependentUpon>LegalEmpolyee.Master</DependentUpon>
+    </Compile>
+    <Compile Include="MasterPage\LegalMaster2.Master.cs">
+      <DependentUpon>LegalMaster2.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MasterPage\LegalMaster2.Master.designer.cs">
+      <DependentUpon>LegalMaster2.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl\CommonButton.ascx.cs">
+      <DependentUpon>CommonButton.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControl\CommonButton.ascx.designer.cs">
+      <DependentUpon>CommonButton.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl\DynamicDropdownFilter.ascx.cs">
+      <DependentUpon>DynamicDropdownFilter.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UserControl\DynamicDropdownFilter.ascx.designer.cs">
+      <DependentUpon>DynamicDropdownFilter.ascx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BusinessAnalysis\BusinessAnalysis.csproj">
+      <Project>{beb37063-715c-45b6-a1fb-3623fe053c1c}</Project>
+      <Name>BusinessAnalysis</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BusinessObject\BusinessObject.csproj">
+      <Project>{0d157414-bde9-4ff0-a69a-1731b051ace8}</Project>
+      <Name>BusinessObject</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DataAccessLayer\DataAccessLayer.csproj">
+      <Project>{3a824933-1b34-4721-973e-a56f0a2fbbec}</Project>
+      <Name>DataAccessLayer</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ExceptionUtility\ExceptionUtility.csproj">
+      <Project>{ca992fc7-a483-4216-9f94-9b5810245683}</Project>
+      <Name>ExceptionUtility</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadataStorage Include="Connected Services\DMSDocumentDownload\" />
+    <WCFMetadataStorage Include="Connected Services\DMSFileUploadService\" />
+    <WCFMetadataStorage Include="Connected Services\DMS_Upload\" />
+    <WCFMetadataStorage Include="Connected Services\LA_Sequence2\" />
+    <WCFMetadataStorage Include="Connected Services\MFEKA_SEQ_Service\" />
+    <WCFMetadataStorage Include="Connected Services\ProfileImage\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="http://eptest.mfeka.com:1100/Webservice_Seq/WebService.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\Sequence\</RelPath>
+      <UpdateFromURL>http://eptest.mfeka.com:1100/Webservice_Seq/WebService.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>AkshPatal_Sequence_WebService</CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <ItemGroup />
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>52921</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:52921/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

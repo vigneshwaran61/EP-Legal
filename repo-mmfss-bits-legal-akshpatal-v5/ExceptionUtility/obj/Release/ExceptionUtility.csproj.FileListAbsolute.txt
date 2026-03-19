@@ -1,0 +1,22 @@
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\bin\Release\ExceptionUtility.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\bin\Release\ExceptionUtility.pdb
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\bin\Release\Microsoft.ApplicationBlocks.Data.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\obj\Release\ExceptionUtility.csprojAssemblyReference.cache
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\obj\Release\ExceptionUtility.csproj.CoreCompileInputs.cache
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\obj\Release\ExceptionUtility.csproj.CopyComplete
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\obj\Release\ExceptionUtility.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\obj\Release\ExceptionUtility.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\bin\Release\ExceptionUtility.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\bin\Release\ExceptionUtility.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\bin\Release\Microsoft.ApplicationBlocks.Data.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\obj\Release\ExceptionUtility.csprojAssemblyReference.cache
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\obj\Release\ExceptionUtility.csproj.CoreCompileInputs.cache
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\obj\Release\ExceptionUtility.csproj.CopyComplete
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\obj\Release\ExceptionUtility.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\obj\Release\ExceptionUtility.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\bin\Release\ExceptionUtility.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\bin\Release\ExceptionUtility.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\bin\Release\Microsoft.ApplicationBlocks.Data.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\obj\Release\ExceptionUtility.csprojResolveAssemblyReference.cache
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\obj\Release\ExceptionUtility.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\ExceptionUtility\obj\Release\ExceptionUtility.pdb

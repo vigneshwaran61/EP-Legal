@@ -1,0 +1,1264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="GetLegalSysCaseNo">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetLegalSysCaseNoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLegalSysCaseNoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLegalSequenceForAdvocateMaster">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetLegalSequenceForAdvocateMasterResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLegalSequenceForAdvocateMasterResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLegalSequenceForAllegation">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetLegalSequenceForAllegationResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLegalSequenceForAllegationResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLegalSequenceForCaseDesc">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetLegalSequenceForCaseDescResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLegalSequenceForCaseDescResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLegalSequenceForCourtType">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetLegalSequenceForCourtTypeResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLegalSequenceForCourtTypeResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLegalSequenceForCourt">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetLegalSequenceForCourtResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLegalSequenceForCourtResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLegalSequenceForHearingNo">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetLegalSequenceForHearingNoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLegalSequenceForHearingNoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLegalSequenceForJudgement">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetLegalSequenceForJudgementResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLegalSequenceForJudgementResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLegalSequenceForNatureProcedure">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetLegalSequenceForNatureProcedureResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLegalSequenceForNatureProcedureResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLegalSequenceForOrderNo">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetLegalSequenceForOrderNoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLegalSequenceForOrderNoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLegalSequenceForCaseStage">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetLegalSequenceForCaseStageResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLegalSequenceForCaseStageResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLegalSequenceForCallNo">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetLegalSequenceForCallNoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLegalSequenceForCallNoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLegalSequenceForAssignNo">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetLegalSequenceForAssignNoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLegalSequenceForAssignNoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLegalSequenceForResNo">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetLegalSequenceForResNoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLegalSequenceForResNoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_CALL_HRMC_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_CALL_HRMC_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_CALL_HRMC_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_CALL_DRMC_SEQ">
+        <s:complexType />
+      </s:element>
+      <s:element name="GET_CALL_DRMC_SEQResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_CALL_DRMC_SEQResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetTimesheetProjectMasterSequence">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetTimesheetProjectMasterSequenceResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetTimesheetProjectMasterSequenceResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="string" nillable="true" type="s:string" />
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="GetLegalSysCaseNoSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLegalSysCaseNo" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSysCaseNoSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLegalSysCaseNoResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForAdvocateMasterSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForAdvocateMaster" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForAdvocateMasterSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForAdvocateMasterResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForAllegationSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForAllegation" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForAllegationSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForAllegationResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCaseDescSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForCaseDesc" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCaseDescSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForCaseDescResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCourtTypeSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForCourtType" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCourtTypeSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForCourtTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCourtSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForCourt" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCourtSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForCourtResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForHearingNoSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForHearingNo" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForHearingNoSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForHearingNoResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForJudgementSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForJudgement" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForJudgementSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForJudgementResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForNatureProcedureSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForNatureProcedure" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForNatureProcedureSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForNatureProcedureResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForOrderNoSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForOrderNo" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForOrderNoSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForOrderNoResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCaseStageSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForCaseStage" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCaseStageSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForCaseStageResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCallNoSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForCallNo" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCallNoSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForCallNoResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForAssignNoSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForAssignNo" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForAssignNoSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForAssignNoResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForResNoSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForResNo" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForResNoSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLegalSequenceForResNoResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_CALL_HRMC_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_CALL_HRMC_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_CALL_HRMC_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_CALL_HRMC_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_CALL_DRMC_SEQSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_CALL_DRMC_SEQ" />
+  </wsdl:message>
+  <wsdl:message name="GET_CALL_DRMC_SEQSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_CALL_DRMC_SEQResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetTimesheetProjectMasterSequenceSoapIn">
+    <wsdl:part name="parameters" element="tns:GetTimesheetProjectMasterSequence" />
+  </wsdl:message>
+  <wsdl:message name="GetTimesheetProjectMasterSequenceSoapOut">
+    <wsdl:part name="parameters" element="tns:GetTimesheetProjectMasterSequenceResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSysCaseNoHttpGetIn" />
+  <wsdl:message name="GetLegalSysCaseNoHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForAdvocateMasterHttpGetIn" />
+  <wsdl:message name="GetLegalSequenceForAdvocateMasterHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForAllegationHttpGetIn" />
+  <wsdl:message name="GetLegalSequenceForAllegationHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCaseDescHttpGetIn" />
+  <wsdl:message name="GetLegalSequenceForCaseDescHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCourtTypeHttpGetIn" />
+  <wsdl:message name="GetLegalSequenceForCourtTypeHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCourtHttpGetIn" />
+  <wsdl:message name="GetLegalSequenceForCourtHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForHearingNoHttpGetIn" />
+  <wsdl:message name="GetLegalSequenceForHearingNoHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForJudgementHttpGetIn" />
+  <wsdl:message name="GetLegalSequenceForJudgementHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForNatureProcedureHttpGetIn" />
+  <wsdl:message name="GetLegalSequenceForNatureProcedureHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForOrderNoHttpGetIn" />
+  <wsdl:message name="GetLegalSequenceForOrderNoHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCaseStageHttpGetIn" />
+  <wsdl:message name="GetLegalSequenceForCaseStageHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCallNoHttpGetIn" />
+  <wsdl:message name="GetLegalSequenceForCallNoHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForAssignNoHttpGetIn" />
+  <wsdl:message name="GetLegalSequenceForAssignNoHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForResNoHttpGetIn" />
+  <wsdl:message name="GetLegalSequenceForResNoHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_CALL_HRMC_SEQHttpGetIn" />
+  <wsdl:message name="GET_CALL_HRMC_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_CALL_DRMC_SEQHttpGetIn" />
+  <wsdl:message name="GET_CALL_DRMC_SEQHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetTimesheetProjectMasterSequenceHttpGetIn" />
+  <wsdl:message name="GetTimesheetProjectMasterSequenceHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSysCaseNoHttpPostIn" />
+  <wsdl:message name="GetLegalSysCaseNoHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForAdvocateMasterHttpPostIn" />
+  <wsdl:message name="GetLegalSequenceForAdvocateMasterHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForAllegationHttpPostIn" />
+  <wsdl:message name="GetLegalSequenceForAllegationHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCaseDescHttpPostIn" />
+  <wsdl:message name="GetLegalSequenceForCaseDescHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCourtTypeHttpPostIn" />
+  <wsdl:message name="GetLegalSequenceForCourtTypeHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCourtHttpPostIn" />
+  <wsdl:message name="GetLegalSequenceForCourtHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForHearingNoHttpPostIn" />
+  <wsdl:message name="GetLegalSequenceForHearingNoHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForJudgementHttpPostIn" />
+  <wsdl:message name="GetLegalSequenceForJudgementHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForNatureProcedureHttpPostIn" />
+  <wsdl:message name="GetLegalSequenceForNatureProcedureHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForOrderNoHttpPostIn" />
+  <wsdl:message name="GetLegalSequenceForOrderNoHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCaseStageHttpPostIn" />
+  <wsdl:message name="GetLegalSequenceForCaseStageHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForCallNoHttpPostIn" />
+  <wsdl:message name="GetLegalSequenceForCallNoHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForAssignNoHttpPostIn" />
+  <wsdl:message name="GetLegalSequenceForAssignNoHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetLegalSequenceForResNoHttpPostIn" />
+  <wsdl:message name="GetLegalSequenceForResNoHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_CALL_HRMC_SEQHttpPostIn" />
+  <wsdl:message name="GET_CALL_HRMC_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_CALL_DRMC_SEQHttpPostIn" />
+  <wsdl:message name="GET_CALL_DRMC_SEQHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="GetTimesheetProjectMasterSequenceHttpPostIn" />
+  <wsdl:message name="GetTimesheetProjectMasterSequenceHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:portType name="WebServiceSoap">
+    <wsdl:operation name="GetLegalSysCaseNo">
+      <wsdl:input message="tns:GetLegalSysCaseNoSoapIn" />
+      <wsdl:output message="tns:GetLegalSysCaseNoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAdvocateMaster">
+      <wsdl:input message="tns:GetLegalSequenceForAdvocateMasterSoapIn" />
+      <wsdl:output message="tns:GetLegalSequenceForAdvocateMasterSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAllegation">
+      <wsdl:input message="tns:GetLegalSequenceForAllegationSoapIn" />
+      <wsdl:output message="tns:GetLegalSequenceForAllegationSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCaseDesc">
+      <wsdl:input message="tns:GetLegalSequenceForCaseDescSoapIn" />
+      <wsdl:output message="tns:GetLegalSequenceForCaseDescSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCourtType">
+      <wsdl:input message="tns:GetLegalSequenceForCourtTypeSoapIn" />
+      <wsdl:output message="tns:GetLegalSequenceForCourtTypeSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCourt">
+      <wsdl:input message="tns:GetLegalSequenceForCourtSoapIn" />
+      <wsdl:output message="tns:GetLegalSequenceForCourtSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForHearingNo">
+      <wsdl:input message="tns:GetLegalSequenceForHearingNoSoapIn" />
+      <wsdl:output message="tns:GetLegalSequenceForHearingNoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForJudgement">
+      <wsdl:input message="tns:GetLegalSequenceForJudgementSoapIn" />
+      <wsdl:output message="tns:GetLegalSequenceForJudgementSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForNatureProcedure">
+      <wsdl:input message="tns:GetLegalSequenceForNatureProcedureSoapIn" />
+      <wsdl:output message="tns:GetLegalSequenceForNatureProcedureSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForOrderNo">
+      <wsdl:input message="tns:GetLegalSequenceForOrderNoSoapIn" />
+      <wsdl:output message="tns:GetLegalSequenceForOrderNoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCaseStage">
+      <wsdl:input message="tns:GetLegalSequenceForCaseStageSoapIn" />
+      <wsdl:output message="tns:GetLegalSequenceForCaseStageSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCallNo">
+      <wsdl:input message="tns:GetLegalSequenceForCallNoSoapIn" />
+      <wsdl:output message="tns:GetLegalSequenceForCallNoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAssignNo">
+      <wsdl:input message="tns:GetLegalSequenceForAssignNoSoapIn" />
+      <wsdl:output message="tns:GetLegalSequenceForAssignNoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForResNo">
+      <wsdl:input message="tns:GetLegalSequenceForResNoSoapIn" />
+      <wsdl:output message="tns:GetLegalSequenceForResNoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_CALL_HRMC_SEQ">
+      <wsdl:input message="tns:GET_CALL_HRMC_SEQSoapIn" />
+      <wsdl:output message="tns:GET_CALL_HRMC_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_CALL_DRMC_SEQ">
+      <wsdl:input message="tns:GET_CALL_DRMC_SEQSoapIn" />
+      <wsdl:output message="tns:GET_CALL_DRMC_SEQSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTimesheetProjectMasterSequence">
+      <wsdl:input message="tns:GetTimesheetProjectMasterSequenceSoapIn" />
+      <wsdl:output message="tns:GetTimesheetProjectMasterSequenceSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="WebServiceHttpGet">
+    <wsdl:operation name="GetLegalSysCaseNo">
+      <wsdl:input message="tns:GetLegalSysCaseNoHttpGetIn" />
+      <wsdl:output message="tns:GetLegalSysCaseNoHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAdvocateMaster">
+      <wsdl:input message="tns:GetLegalSequenceForAdvocateMasterHttpGetIn" />
+      <wsdl:output message="tns:GetLegalSequenceForAdvocateMasterHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAllegation">
+      <wsdl:input message="tns:GetLegalSequenceForAllegationHttpGetIn" />
+      <wsdl:output message="tns:GetLegalSequenceForAllegationHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCaseDesc">
+      <wsdl:input message="tns:GetLegalSequenceForCaseDescHttpGetIn" />
+      <wsdl:output message="tns:GetLegalSequenceForCaseDescHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCourtType">
+      <wsdl:input message="tns:GetLegalSequenceForCourtTypeHttpGetIn" />
+      <wsdl:output message="tns:GetLegalSequenceForCourtTypeHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCourt">
+      <wsdl:input message="tns:GetLegalSequenceForCourtHttpGetIn" />
+      <wsdl:output message="tns:GetLegalSequenceForCourtHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForHearingNo">
+      <wsdl:input message="tns:GetLegalSequenceForHearingNoHttpGetIn" />
+      <wsdl:output message="tns:GetLegalSequenceForHearingNoHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForJudgement">
+      <wsdl:input message="tns:GetLegalSequenceForJudgementHttpGetIn" />
+      <wsdl:output message="tns:GetLegalSequenceForJudgementHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForNatureProcedure">
+      <wsdl:input message="tns:GetLegalSequenceForNatureProcedureHttpGetIn" />
+      <wsdl:output message="tns:GetLegalSequenceForNatureProcedureHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForOrderNo">
+      <wsdl:input message="tns:GetLegalSequenceForOrderNoHttpGetIn" />
+      <wsdl:output message="tns:GetLegalSequenceForOrderNoHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCaseStage">
+      <wsdl:input message="tns:GetLegalSequenceForCaseStageHttpGetIn" />
+      <wsdl:output message="tns:GetLegalSequenceForCaseStageHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCallNo">
+      <wsdl:input message="tns:GetLegalSequenceForCallNoHttpGetIn" />
+      <wsdl:output message="tns:GetLegalSequenceForCallNoHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAssignNo">
+      <wsdl:input message="tns:GetLegalSequenceForAssignNoHttpGetIn" />
+      <wsdl:output message="tns:GetLegalSequenceForAssignNoHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForResNo">
+      <wsdl:input message="tns:GetLegalSequenceForResNoHttpGetIn" />
+      <wsdl:output message="tns:GetLegalSequenceForResNoHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_CALL_HRMC_SEQ">
+      <wsdl:input message="tns:GET_CALL_HRMC_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_CALL_HRMC_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_CALL_DRMC_SEQ">
+      <wsdl:input message="tns:GET_CALL_DRMC_SEQHttpGetIn" />
+      <wsdl:output message="tns:GET_CALL_DRMC_SEQHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTimesheetProjectMasterSequence">
+      <wsdl:input message="tns:GetTimesheetProjectMasterSequenceHttpGetIn" />
+      <wsdl:output message="tns:GetTimesheetProjectMasterSequenceHttpGetOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="WebServiceHttpPost">
+    <wsdl:operation name="GetLegalSysCaseNo">
+      <wsdl:input message="tns:GetLegalSysCaseNoHttpPostIn" />
+      <wsdl:output message="tns:GetLegalSysCaseNoHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAdvocateMaster">
+      <wsdl:input message="tns:GetLegalSequenceForAdvocateMasterHttpPostIn" />
+      <wsdl:output message="tns:GetLegalSequenceForAdvocateMasterHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAllegation">
+      <wsdl:input message="tns:GetLegalSequenceForAllegationHttpPostIn" />
+      <wsdl:output message="tns:GetLegalSequenceForAllegationHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCaseDesc">
+      <wsdl:input message="tns:GetLegalSequenceForCaseDescHttpPostIn" />
+      <wsdl:output message="tns:GetLegalSequenceForCaseDescHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCourtType">
+      <wsdl:input message="tns:GetLegalSequenceForCourtTypeHttpPostIn" />
+      <wsdl:output message="tns:GetLegalSequenceForCourtTypeHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCourt">
+      <wsdl:input message="tns:GetLegalSequenceForCourtHttpPostIn" />
+      <wsdl:output message="tns:GetLegalSequenceForCourtHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForHearingNo">
+      <wsdl:input message="tns:GetLegalSequenceForHearingNoHttpPostIn" />
+      <wsdl:output message="tns:GetLegalSequenceForHearingNoHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForJudgement">
+      <wsdl:input message="tns:GetLegalSequenceForJudgementHttpPostIn" />
+      <wsdl:output message="tns:GetLegalSequenceForJudgementHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForNatureProcedure">
+      <wsdl:input message="tns:GetLegalSequenceForNatureProcedureHttpPostIn" />
+      <wsdl:output message="tns:GetLegalSequenceForNatureProcedureHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForOrderNo">
+      <wsdl:input message="tns:GetLegalSequenceForOrderNoHttpPostIn" />
+      <wsdl:output message="tns:GetLegalSequenceForOrderNoHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCaseStage">
+      <wsdl:input message="tns:GetLegalSequenceForCaseStageHttpPostIn" />
+      <wsdl:output message="tns:GetLegalSequenceForCaseStageHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCallNo">
+      <wsdl:input message="tns:GetLegalSequenceForCallNoHttpPostIn" />
+      <wsdl:output message="tns:GetLegalSequenceForCallNoHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAssignNo">
+      <wsdl:input message="tns:GetLegalSequenceForAssignNoHttpPostIn" />
+      <wsdl:output message="tns:GetLegalSequenceForAssignNoHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForResNo">
+      <wsdl:input message="tns:GetLegalSequenceForResNoHttpPostIn" />
+      <wsdl:output message="tns:GetLegalSequenceForResNoHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_CALL_HRMC_SEQ">
+      <wsdl:input message="tns:GET_CALL_HRMC_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_CALL_HRMC_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GET_CALL_DRMC_SEQ">
+      <wsdl:input message="tns:GET_CALL_DRMC_SEQHttpPostIn" />
+      <wsdl:output message="tns:GET_CALL_DRMC_SEQHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTimesheetProjectMasterSequence">
+      <wsdl:input message="tns:GetTimesheetProjectMasterSequenceHttpPostIn" />
+      <wsdl:output message="tns:GetTimesheetProjectMasterSequenceHttpPostOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="WebServiceSoap" type="tns:WebServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetLegalSysCaseNo">
+      <soap:operation soapAction="http://tempuri.org/GetLegalSysCaseNo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAdvocateMaster">
+      <soap:operation soapAction="http://tempuri.org/GetLegalSequenceForAdvocateMaster" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAllegation">
+      <soap:operation soapAction="http://tempuri.org/GetLegalSequenceForAllegation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCaseDesc">
+      <soap:operation soapAction="http://tempuri.org/GetLegalSequenceForCaseDesc" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCourtType">
+      <soap:operation soapAction="http://tempuri.org/GetLegalSequenceForCourtType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCourt">
+      <soap:operation soapAction="http://tempuri.org/GetLegalSequenceForCourt" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForHearingNo">
+      <soap:operation soapAction="http://tempuri.org/GetLegalSequenceForHearingNo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForJudgement">
+      <soap:operation soapAction="http://tempuri.org/GetLegalSequenceForJudgement" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForNatureProcedure">
+      <soap:operation soapAction="http://tempuri.org/GetLegalSequenceForNatureProcedure" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForOrderNo">
+      <soap:operation soapAction="http://tempuri.org/GetLegalSequenceForOrderNo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCaseStage">
+      <soap:operation soapAction="http://tempuri.org/GetLegalSequenceForCaseStage" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCallNo">
+      <soap:operation soapAction="http://tempuri.org/GetLegalSequenceForCallNo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAssignNo">
+      <soap:operation soapAction="http://tempuri.org/GetLegalSequenceForAssignNo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForResNo">
+      <soap:operation soapAction="http://tempuri.org/GetLegalSequenceForResNo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_CALL_HRMC_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_CALL_HRMC_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_CALL_DRMC_SEQ">
+      <soap:operation soapAction="http://tempuri.org/GET_CALL_DRMC_SEQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTimesheetProjectMasterSequence">
+      <soap:operation soapAction="http://tempuri.org/GetTimesheetProjectMasterSequence" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WebServiceSoap12" type="tns:WebServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetLegalSysCaseNo">
+      <soap12:operation soapAction="http://tempuri.org/GetLegalSysCaseNo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAdvocateMaster">
+      <soap12:operation soapAction="http://tempuri.org/GetLegalSequenceForAdvocateMaster" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAllegation">
+      <soap12:operation soapAction="http://tempuri.org/GetLegalSequenceForAllegation" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCaseDesc">
+      <soap12:operation soapAction="http://tempuri.org/GetLegalSequenceForCaseDesc" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCourtType">
+      <soap12:operation soapAction="http://tempuri.org/GetLegalSequenceForCourtType" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCourt">
+      <soap12:operation soapAction="http://tempuri.org/GetLegalSequenceForCourt" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForHearingNo">
+      <soap12:operation soapAction="http://tempuri.org/GetLegalSequenceForHearingNo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForJudgement">
+      <soap12:operation soapAction="http://tempuri.org/GetLegalSequenceForJudgement" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForNatureProcedure">
+      <soap12:operation soapAction="http://tempuri.org/GetLegalSequenceForNatureProcedure" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForOrderNo">
+      <soap12:operation soapAction="http://tempuri.org/GetLegalSequenceForOrderNo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCaseStage">
+      <soap12:operation soapAction="http://tempuri.org/GetLegalSequenceForCaseStage" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCallNo">
+      <soap12:operation soapAction="http://tempuri.org/GetLegalSequenceForCallNo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAssignNo">
+      <soap12:operation soapAction="http://tempuri.org/GetLegalSequenceForAssignNo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForResNo">
+      <soap12:operation soapAction="http://tempuri.org/GetLegalSequenceForResNo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_CALL_HRMC_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_CALL_HRMC_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_CALL_DRMC_SEQ">
+      <soap12:operation soapAction="http://tempuri.org/GET_CALL_DRMC_SEQ" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTimesheetProjectMasterSequence">
+      <soap12:operation soapAction="http://tempuri.org/GetTimesheetProjectMasterSequence" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WebServiceHttpGet" type="tns:WebServiceHttpGet">
+    <http:binding verb="GET" />
+    <wsdl:operation name="GetLegalSysCaseNo">
+      <http:operation location="/GetLegalSysCaseNo" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAdvocateMaster">
+      <http:operation location="/GetLegalSequenceForAdvocateMaster" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAllegation">
+      <http:operation location="/GetLegalSequenceForAllegation" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCaseDesc">
+      <http:operation location="/GetLegalSequenceForCaseDesc" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCourtType">
+      <http:operation location="/GetLegalSequenceForCourtType" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCourt">
+      <http:operation location="/GetLegalSequenceForCourt" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForHearingNo">
+      <http:operation location="/GetLegalSequenceForHearingNo" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForJudgement">
+      <http:operation location="/GetLegalSequenceForJudgement" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForNatureProcedure">
+      <http:operation location="/GetLegalSequenceForNatureProcedure" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForOrderNo">
+      <http:operation location="/GetLegalSequenceForOrderNo" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCaseStage">
+      <http:operation location="/GetLegalSequenceForCaseStage" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCallNo">
+      <http:operation location="/GetLegalSequenceForCallNo" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAssignNo">
+      <http:operation location="/GetLegalSequenceForAssignNo" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForResNo">
+      <http:operation location="/GetLegalSequenceForResNo" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_CALL_HRMC_SEQ">
+      <http:operation location="/GET_CALL_HRMC_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_CALL_DRMC_SEQ">
+      <http:operation location="/GET_CALL_DRMC_SEQ" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTimesheetProjectMasterSequence">
+      <http:operation location="/GetTimesheetProjectMasterSequence" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WebServiceHttpPost" type="tns:WebServiceHttpPost">
+    <http:binding verb="POST" />
+    <wsdl:operation name="GetLegalSysCaseNo">
+      <http:operation location="/GetLegalSysCaseNo" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAdvocateMaster">
+      <http:operation location="/GetLegalSequenceForAdvocateMaster" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAllegation">
+      <http:operation location="/GetLegalSequenceForAllegation" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCaseDesc">
+      <http:operation location="/GetLegalSequenceForCaseDesc" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCourtType">
+      <http:operation location="/GetLegalSequenceForCourtType" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCourt">
+      <http:operation location="/GetLegalSequenceForCourt" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForHearingNo">
+      <http:operation location="/GetLegalSequenceForHearingNo" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForJudgement">
+      <http:operation location="/GetLegalSequenceForJudgement" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForNatureProcedure">
+      <http:operation location="/GetLegalSequenceForNatureProcedure" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForOrderNo">
+      <http:operation location="/GetLegalSequenceForOrderNo" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCaseStage">
+      <http:operation location="/GetLegalSequenceForCaseStage" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForCallNo">
+      <http:operation location="/GetLegalSequenceForCallNo" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForAssignNo">
+      <http:operation location="/GetLegalSequenceForAssignNo" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLegalSequenceForResNo">
+      <http:operation location="/GetLegalSequenceForResNo" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_CALL_HRMC_SEQ">
+      <http:operation location="/GET_CALL_HRMC_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GET_CALL_DRMC_SEQ">
+      <http:operation location="/GET_CALL_DRMC_SEQ" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTimesheetProjectMasterSequence">
+      <http:operation location="/GetTimesheetProjectMasterSequence" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="WebService">
+    <wsdl:port name="WebServiceSoap" binding="tns:WebServiceSoap">
+      <soap:address location="http://eptest.mfeka.com:1100/Webservice_Seq/WebService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WebServiceSoap12" binding="tns:WebServiceSoap12">
+      <soap12:address location="http://eptest.mfeka.com:1100/Webservice_Seq/WebService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WebServiceHttpGet" binding="tns:WebServiceHttpGet">
+      <http:address location="http://eptest.mfeka.com:1100/Webservice_Seq/WebService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WebServiceHttpPost" binding="tns:WebServiceHttpPost">
+      <http:address location="http://eptest.mfeka.com:1100/Webservice_Seq/WebService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

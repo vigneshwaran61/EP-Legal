@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:s1="http://microsoft.com/wsdl/types/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:import namespace="http://microsoft.com/wsdl/types/" />
+      <s:element name="GET_UMG_PROFILE_IMAGE_DTL">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="EntityID" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="ImageType" type="s1:char" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GET_UMG_PROFILE_IMAGE_DTLResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GET_UMG_PROFILE_IMAGE_DTLResult" type="s:base64Binary" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="base64Binary" nillable="true" type="s:base64Binary" />
+    </s:schema>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://microsoft.com/wsdl/types/">
+      <s:simpleType name="char">
+        <s:restriction base="s:unsignedShort" />
+      </s:simpleType>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="GET_UMG_PROFILE_IMAGE_DTLSoapIn">
+    <wsdl:part name="parameters" element="tns:GET_UMG_PROFILE_IMAGE_DTL" />
+  </wsdl:message>
+  <wsdl:message name="GET_UMG_PROFILE_IMAGE_DTLSoapOut">
+    <wsdl:part name="parameters" element="tns:GET_UMG_PROFILE_IMAGE_DTLResponse" />
+  </wsdl:message>
+  <wsdl:message name="GET_UMG_PROFILE_IMAGE_DTLHttpGetIn">
+    <wsdl:part name="EntityID" type="s:string" />
+    <wsdl:part name="ImageType" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_UMG_PROFILE_IMAGE_DTLHttpGetOut">
+    <wsdl:part name="Body" element="tns:base64Binary" />
+  </wsdl:message>
+  <wsdl:message name="GET_UMG_PROFILE_IMAGE_DTLHttpPostIn">
+    <wsdl:part name="EntityID" type="s:string" />
+    <wsdl:part name="ImageType" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="GET_UMG_PROFILE_IMAGE_DTLHttpPostOut">
+    <wsdl:part name="Body" element="tns:base64Binary" />
+  </wsdl:message>
+  <wsdl:portType name="WebServiceSoap">
+    <wsdl:operation name="GET_UMG_PROFILE_IMAGE_DTL">
+      <wsdl:input message="tns:GET_UMG_PROFILE_IMAGE_DTLSoapIn" />
+      <wsdl:output message="tns:GET_UMG_PROFILE_IMAGE_DTLSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="WebServiceHttpGet">
+    <wsdl:operation name="GET_UMG_PROFILE_IMAGE_DTL">
+      <wsdl:input message="tns:GET_UMG_PROFILE_IMAGE_DTLHttpGetIn" />
+      <wsdl:output message="tns:GET_UMG_PROFILE_IMAGE_DTLHttpGetOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="WebServiceHttpPost">
+    <wsdl:operation name="GET_UMG_PROFILE_IMAGE_DTL">
+      <wsdl:input message="tns:GET_UMG_PROFILE_IMAGE_DTLHttpPostIn" />
+      <wsdl:output message="tns:GET_UMG_PROFILE_IMAGE_DTLHttpPostOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="WebServiceSoap" type="tns:WebServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GET_UMG_PROFILE_IMAGE_DTL">
+      <soap:operation soapAction="http://tempuri.org/GET_UMG_PROFILE_IMAGE_DTL" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WebServiceSoap12" type="tns:WebServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GET_UMG_PROFILE_IMAGE_DTL">
+      <soap12:operation soapAction="http://tempuri.org/GET_UMG_PROFILE_IMAGE_DTL" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WebServiceHttpGet" type="tns:WebServiceHttpGet">
+    <http:binding verb="GET" />
+    <wsdl:operation name="GET_UMG_PROFILE_IMAGE_DTL">
+      <http:operation location="/GET_UMG_PROFILE_IMAGE_DTL" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WebServiceHttpPost" type="tns:WebServiceHttpPost">
+    <http:binding verb="POST" />
+    <wsdl:operation name="GET_UMG_PROFILE_IMAGE_DTL">
+      <http:operation location="/GET_UMG_PROFILE_IMAGE_DTL" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="WebService">
+    <wsdl:port name="WebServiceSoap" binding="tns:WebServiceSoap">
+      <soap:address location="http://eptest.mfeka.com:1100/PROFILE_IMAGE/WebService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WebServiceSoap12" binding="tns:WebServiceSoap12">
+      <soap12:address location="http://eptest.mfeka.com:1100/PROFILE_IMAGE/WebService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WebServiceHttpGet" binding="tns:WebServiceHttpGet">
+      <http:address location="http://eptest.mfeka.com:1100/PROFILE_IMAGE/WebService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WebServiceHttpPost" binding="tns:WebServiceHttpPost">
+      <http:address location="http://eptest.mfeka.com:1100/PROFILE_IMAGE/WebService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

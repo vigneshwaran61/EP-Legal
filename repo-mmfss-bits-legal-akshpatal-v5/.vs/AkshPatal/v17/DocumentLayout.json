@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\100007441\\repo-mmfss-bits-legal-akshpatal-v5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{546E7984-16C5-4CCD-808F-7C33F8D4D0E3}|AkshPatal\\AkshPatal.csproj|E:\\100007441\\repo-mmfss-bits-legal-akshpatal-v5\\akshpatal\\transaction\\casetracking\\caserecording.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{546E7984-16C5-4CCD-808F-7C33F8D4D0E3}|AkshPatal\\AkshPatal.csproj|solutionrelative:akshpatal\\transaction\\casetracking\\caserecording.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A824933-1B34-4721-973E-A56F0A2FBBEC}|DataAccessLayer\\DataAccessLayer.csproj|e:\\100007441\\repo-mmfss-bits-legal-akshpatal-v5\\dataaccesslayer\\caserecordingdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A824933-1B34-4721-973E-A56F0A2FBBEC}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\caserecordingdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{546E7984-16C5-4CCD-808F-7C33F8D4D0E3}|AkshPatal\\AkshPatal.csproj|E:\\100007441\\repo-mmfss-bits-legal-akshpatal-v5\\akshpatal\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{546E7984-16C5-4CCD-808F-7C33F8D4D0E3}|AkshPatal\\AkshPatal.csproj|solutionrelative:akshpatal\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{546E7984-16C5-4CCD-808F-7C33F8D4D0E3}|AkshPatal\\AkshPatal.csproj|E:\\100007441\\repo-mmfss-bits-legal-akshpatal-v5\\akshpatal\\transaction\\casetracking\\caserecording.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{546E7984-16C5-4CCD-808F-7C33F8D4D0E3}|AkshPatal\\AkshPatal.csproj|solutionrelative:akshpatal\\transaction\\casetracking\\caserecording.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CaseRecordingDal.cs",
+              "DocumentMoniker": "E:\\100007441\\repo-mmfss-bits-legal-akshpatal-v5\\DataAccessLayer\\CaseRecordingDal.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\CaseRecordingDal.cs",
+              "ToolTip": "E:\\100007441\\repo-mmfss-bits-legal-akshpatal-v5\\DataAccessLayer\\CaseRecordingDal.cs",
+              "RelativeToolTip": "DataAccessLayer\\CaseRecordingDal.cs",
+              "ViewState": "AgIAAHILAAAAAAAAAAAIwKALAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:35:44.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Web.config",
+              "DocumentMoniker": "E:\\100007441\\repo-mmfss-bits-legal-akshpatal-v5\\AkshPatal\\Web.config",
+              "RelativeDocumentMoniker": "AkshPatal\\Web.config",
+              "ToolTip": "E:\\100007441\\repo-mmfss-bits-legal-akshpatal-v5\\AkshPatal\\Web.config",
+              "RelativeToolTip": "AkshPatal\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAADYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-15T13:30:58.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CaseRecording.aspx",
+              "DocumentMoniker": "E:\\100007441\\repo-mmfss-bits-legal-akshpatal-v5\\AkshPatal\\Transaction\\CaseTracking\\CaseRecording.aspx",
+              "RelativeDocumentMoniker": "AkshPatal\\Transaction\\CaseTracking\\CaseRecording.aspx",
+              "ToolTip": "E:\\100007441\\repo-mmfss-bits-legal-akshpatal-v5\\AkshPatal\\Transaction\\CaseTracking\\CaseRecording.aspx",
+              "RelativeToolTip": "AkshPatal\\Transaction\\CaseTracking\\CaseRecording.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-15T13:06:16.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CaseRecording.aspx.cs",
+              "DocumentMoniker": "E:\\100007441\\repo-mmfss-bits-legal-akshpatal-v5\\AkshPatal\\Transaction\\CaseTracking\\CaseRecording.aspx.cs",
+              "RelativeDocumentMoniker": "AkshPatal\\Transaction\\CaseTracking\\CaseRecording.aspx.cs",
+              "ToolTip": "E:\\100007441\\repo-mmfss-bits-legal-akshpatal-v5\\AkshPatal\\Transaction\\CaseTracking\\CaseRecording.aspx.cs",
+              "RelativeToolTip": "AkshPatal\\Transaction\\CaseTracking\\CaseRecording.aspx.cs",
+              "ViewState": "AgIAAA0NAAAAzczMzEwvwBgNAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:02:24.731Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

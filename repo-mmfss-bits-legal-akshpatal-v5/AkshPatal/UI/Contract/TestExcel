@@ -1,0 +1,7 @@
+<table cellspacing="0" rules="all" border="1" style="border-collapse:collapse;">
+	<tr>
+		<td>Name</td><td>FullName</td>
+	</tr><tr>
+		<td>Testing</td><td>FullTesting</td>
+	</tr>
+</table>

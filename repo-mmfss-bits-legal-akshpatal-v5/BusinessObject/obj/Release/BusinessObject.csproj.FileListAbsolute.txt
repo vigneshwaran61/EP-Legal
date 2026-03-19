@@ -1,0 +1,17 @@
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\bin\Release\BusinessObject.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\bin\Release\BusinessObject.pdb
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Release\BusinessObject.csprojAssemblyReference.cache
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Release\BusinessObject.csproj.CoreCompileInputs.cache
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Release\BusinessObject.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Release\BusinessObject.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\bin\Release\BusinessObject.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\bin\Release\BusinessObject.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Release\BusinessObject.csprojAssemblyReference.cache
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Release\BusinessObject.csproj.CoreCompileInputs.cache
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Release\BusinessObject.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Release\BusinessObject.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\bin\Release\BusinessObject.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\bin\Release\BusinessObject.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Release\BusinessObject.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Release\BusinessObject.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Release\BusinessObject.csprojResolveAssemblyReference.cache

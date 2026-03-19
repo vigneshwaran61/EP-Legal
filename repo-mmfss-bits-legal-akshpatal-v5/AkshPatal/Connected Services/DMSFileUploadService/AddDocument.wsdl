@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:intf="http://uat.mfdms.com/Webservice/AddDocument.jws" xmlns:apachesoap="http://xml.apache.org/xml-soap" xmlns:wsdlsoap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:impl="http://uat.mfdms.com/Webservice/AddDocument.jws" targetNamespace="http://uat.mfdms.com/Webservice/AddDocument.jws" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema xmlns="http://www.w3.org/2001/XMLSchema" targetNamespace="http://uat.mfdms.com/Webservice/AddDocument.jws">
+      <xsd:import namespace="http://schemas.xmlsoap.org/soap/encoding/" />
+      <xsd:complexType name="ArrayOf_xsd_string">
+        <xsd:complexContent mixed="false">
+          <xsd:restriction base="soapenc:Array">
+            <xsd:attribute wsdl:arrayType="xsd:string[]" ref="soapenc:arrayType" />
+          </xsd:restriction>
+        </xsd:complexContent>
+      </xsd:complexType>
+      <xsd:complexType name="ArrayOf_xsd_anyType">
+        <xsd:complexContent mixed="false">
+          <xsd:restriction base="soapenc:Array">
+            <xsd:attribute wsdl:arrayType="xsd:anyType[]" ref="soapenc:arrayType" />
+          </xsd:restriction>
+        </xsd:complexContent>
+      </xsd:complexType>
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="addDocumentResponse">
+    <wsdl:part name="addDocumentReturn" type="impl:ArrayOf_xsd_anyType" />
+  </wsdl:message>
+  <wsdl:message name="addDocumentRequest">
+    <wsdl:part name="mahindraAction" type="xsd:string" />
+    <wsdl:part name="documentType" type="xsd:string" />
+    <wsdl:part name="userName" type="xsd:string" />
+    <wsdl:part name="propsLableValueArray" type="impl:ArrayOf_xsd_string" />
+    <wsdl:part name="fileExt" type="xsd:string" />
+    <wsdl:part name="docObjArry" type="xsd:base64Binary" />
+  </wsdl:message>
+  <wsdl:portType name="AddDocument">
+    <wsdl:operation name="addDocument" parameterOrder="mahindraAction documentType userName propsLableValueArray fileExt docObjArry">
+      <wsdl:input name="addDocumentRequest" message="impl:addDocumentRequest" />
+      <wsdl:output name="addDocumentResponse" message="impl:addDocumentResponse" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="AddDocumentSoapBinding" type="impl:AddDocument">
+    <wsdlsoap:binding transport="http://schemas.xmlsoap.org/soap/http" style="rpc" />
+    <wsdl:operation name="addDocument">
+      <wsdlsoap:operation soapAction="" />
+      <wsdl:input name="addDocumentRequest">
+        <wsdlsoap:body use="encoded" namespace="http://DefaultNamespace" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:input>
+      <wsdl:output name="addDocumentResponse">
+        <wsdlsoap:body use="encoded" namespace="http://uat.mfdms.com/Webservice/AddDocument.jws" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="AddDocumentService">
+    <wsdl:port name="AddDocument" binding="impl:AddDocumentSoapBinding">
+      <wsdlsoap:address location="http://uat.mfdms.com/Webservice/AddDocument.jws" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

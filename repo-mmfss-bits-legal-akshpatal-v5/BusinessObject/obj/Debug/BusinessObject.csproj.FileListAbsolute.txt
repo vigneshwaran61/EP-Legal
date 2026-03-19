@@ -1,0 +1,34 @@
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\bin\Debug\BusinessObject.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\bin\Debug\BusinessObject.pdb
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.csproj.CoreCompileInputs.cache
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.dll
+F:\WorkingDrive\100003862\Bit_Bucket\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.pdb
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\bin\Debug\BusinessObject.dll
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\bin\Debug\BusinessObject.pdb
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.csprojAssemblyReference.cache
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.csproj.CoreCompileInputs.cache
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.dll
+F:\WorkingDrive\100003484\Working project\Akshpatal latest\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\bin\Debug\BusinessObject.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\bin\Debug\BusinessObject.pdb
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.csprojAssemblyReference.cache
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.csproj.CoreCompileInputs.cache
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.dll
+F:\WorkingDrive\100003862\Shivangi\Akshpatal Final\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.pdb
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\bin\Debug\BusinessObject.dll
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\bin\Debug\BusinessObject.pdb
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.csprojAssemblyReference.cache
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.csproj.CoreCompileInputs.cache
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.dll
+\\172.30.0.223\Central Document\Payal\Backup Solutions\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\bin\Debug\BusinessObject.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\bin\Debug\BusinessObject.pdb
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.csprojResolveAssemblyReference.cache
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.dll
+H:\100002912\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.pdb
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\bin\Debug\BusinessObject.dll
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\bin\Debug\BusinessObject.pdb
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.csproj.AssemblyReference.cache
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.csproj.CoreCompileInputs.cache
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.dll
+E:\100007441\repo-mmfss-bits-legal-akshpatal-v5\BusinessObject\obj\Debug\BusinessObject.pdb

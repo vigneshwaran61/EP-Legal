@@ -1,0 +1,221 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="AkshPatal.master.cs"
+    Inherits="AkshPatal.MasterPage.AkshPatal" %>
+
+<%@ Register Src="~/UserControl/CommonButton.ascx" TagName="UcCommonButton" TagPrefix="UcCommonButton" %>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="Head1" runat="server">
+    <title>AkshPatal Portal</title>
+    <style type="text/css">
+        .Label {
+            font-family: Verdana;
+            font-size: 8pt;
+            font-weight: normal;
+        }
+
+        .login_header1 {
+            background: #ffdf00;
+            height: 30px;
+        }
+
+        .login_header2 {
+            background: #ffe847;
+            height: 4px;
+        }
+
+        .login_header3 {
+            background: #ffef7e;
+            height: 4px;
+        }
+
+        .login_header4 {
+            background: #fff6b7;
+            height: 4px;
+        }
+
+        .login_header5 {
+            background: #fffce6;
+            height: 4px;
+        }
+
+        .style1 {
+            width: 493px;
+        }
+
+        .logHeader {
+            font-family: Arial;
+            font-size: 12pt;
+            font-weight: bold;
+            color: Black;
+        }
+    </style>
+    <script type="text/javascript" language="JavaScript">
+        var message = "Function Disabled!";
+        function clickIE4() {
+            if (event.button == 2) { alert(message); return false; }
+        }
+        function clickNS4(e) { if (document.layers || document.getElementById && !document.all) { if (e.which == 2 || e.which == 3) { alert(message); return false; } } } if (document.layers) { document.captureEvents(Event.MOUSEDOWN); document.onmousedown = clickNS4; } else if (document.all && !document.getElementById) { document.onmousedown = clickIE4; } document.oncontextmenu = new Function("alert(message);return false")
+
+    </script>
+       <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+
+
+</head>
+<body class="formbgc" style="margin: 0px">
+    <form id="form1" runat="server">
+
+        <link href='<%=ResolveClientUrl("~/j/jquery-ui.css")%>' rel="stylesheet" type="text/css" />
+        <link href='<%=ResolveClientUrl("~/CSS/jquery-ui.css")%>' rel="stylesheet" type="text/css" />
+        <link href='<%=ResolveClientUrl("~/j/Jqueryautocomplete.css")%>' rel="stylesheet" />
+        <link href='<%=ResolveClientUrl("~/j/Jqueryautocomplete.min.css")%>' rel="stylesheet" />
+        <script type="text/javascript" src='<%=ResolveClientUrl("~/j/jquery.min.js")%>'>
+        </script>
+        <script src='<%=ResolveClientUrl("~/j/app.js") %>' type="text/javascript"></script>
+        <script src='<%=ResolveClientUrl("~/j/quicksearch.js") %>' type="text/javascript"></script>
+        <script src='<%=ResolveClientUrl("~/j/jquery-ui.min.js") %>' type="text/javascript"></script>
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+        </asp:ContentPlaceHolder>
+        <ACKT:ToolkitScriptManager ID="tcm" runat="server">
+        </ACKT:ToolkitScriptManager>
+        <div>
+            <table style="width: 100%; height: 100%; margin-top: 0;" cellpadding="0" cellspacing="0"
+                border="0">
+                <tr style="background-color: #FFE300;">
+                    <td style="width: 100%" colspan="2">
+                        <table style="width: 100%">
+                            <td style="width: 30%;" class="logHeader">&nbsp;<asp:Label runat="server" ID="lblCompNm"></asp:Label>
+                                <%--<asp:Image ID="Image1" runat="server" ImageUrl="~/Images/mmfsllogo.jpg" />--%>
+                            </td>
+                            <td style="width: 70%;" align="right" valign="top">
+                                <table>
+                                    <tr>
+                                        <td>
+                                            <asp:Image ID="imgProfile" BorderWidth="1" ImageAlign="Middle" runat="server" ImageUrl="~/Images/icon_no_photo.png"
+                                                Visible="false" />|
+                                        </td>
+                                        <td>
+                                            <asp:LinkButton ID="lbHome" runat="server" Font-Underline="True" Font-Bold="false"
+                                                Text="Home" EnableViewState="false" Font-Names="Verdana" Font-Size="7.5pt" ForeColor="#5A0000"
+                                                OnClick="lbHome_Click"></asp:LinkButton>&nbsp;|
+                                        </td>
+                                        <td>
+                                            <asp:Label ID="lblwelcom" runat="server" Font-Bold="true" Text="Welcome : " Font-Names="Verdana"
+                                                Font-Size="7.5pt" ForeColor="#940010"></asp:Label>
+                                            <asp:Label ID="lblUserName" runat="server" Font-Names="Verdana" Font-Bold="false"
+                                                ForeColor="#6B0410" Font-Size="7.5pt"></asp:Label>&nbsp;|
+                                <asp:Label ID="lblcode" runat="server" Font-Bold="false" ForeColor="#6B0410" Font-Names="Verdana"
+                                    Font-Size="7.5pt"></asp:Label>&nbsp;|<asp:Label ID="lblEtype" runat="server" Font-Names="Verdana"
+                                        Font-Bold="false" ForeColor="#6B0410" Font-Size="7.5pt"></asp:Label>|<asp:Label ID="llblEntityname1"
+                                            runat="server" Font-Names="Verdana" Font-Bold="false" ForeColor="#6B0410" Font-Size="7.5pt"></asp:Label>|<asp:Label
+                                                ID="lblCompany1" runat="server" Font-Names="Verdana" Font-Size="7.5pt" ForeColor="#5A6542"></asp:Label>
+                                            &nbsp;|<asp:LinkButton ID="LinkButton3" runat="server" Font-Names="Verdana" Font-Underline="true"
+                                                Font-Bold="false" Text="Log Out" EnableViewState="false" ForeColor="#6B0410"
+                                                Font-Size="7.5pt" OnClick="LinkButton3_Click"></asp:LinkButton>&nbsp&nbsp
+                                        </td>
+                                        <td>
+                                            <%--<asp:Label ID="lblEntiyname" runat="server" Text="User Name : " Font-Names="Verdana"
+                                    Font-Size="7.5pt" ForeColor="#5A6542"></asp:Label>--%>
+                                        </td>
+                                        <td align="left">
+                                            <%-- <asp:Label ID="lblreportissues" runat="server" Text="Report Issues" Font-Names="Verdana"
+                                    Font-Size="7.5pt" ForeColor="#5A6542"></asp:Label>&nbsp;|--%>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="4">
+                        <div class="login_header2">
+                        </div>
+                        <div class="login_header3">
+                        </div>
+                        <div class="login_header4">
+                        </div>
+                        <div class="login_header5">
+                        </div>
+                    </td>
+                </tr>
+                <tr style="background-color: #FFFBEF;">
+                    <td colspan="2">
+                        <table style="width: 100%;" border="0">
+                            <tr valign="top">
+                                <td align="left" style="width: 15%;" height="100%" bgcolor="#FFE001">
+                                    <table border="0" style="height: 100%">
+                                        <tr valign="top">
+                                            <td>
+                                                <u>
+                                                    <asp:Label ID="Label1" runat="server" Font-Bold="True" Text="Legal Phase1" Font-Names="Verdana"
+                                                        Font-Size="10pt" ForeColor="#330000"></asp:Label></u>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td style="width: 35%;" align="left" valign="bottom" bgcolor="#E7FF73">
+                                    <UcCommonButton:UcCommonButton ID="ucButton1" OnAddClicked="ucButton1_AddClicked"
+                                        OnSearchClicked="ucButton1_SearchClicked" On
+                                        Clicked="ucButton1_CancelClicked"
+                                        OnEditClicked="ucButton1_EditClicked" OnReportClicked="ucButton1_ReportClicked"
+                                        OnQueryClicked="ucButton1_QueryClicked" OnSaveClicked="ucButton1_SaveClicked"
+                                        runat="server" />
+                                </td>
+                                 <td align="left" style="width: 50%;" bgcolor="#D2D2D2">
+                                    <asp:UpdatePanel ID="updapplcenter" runat="server">
+                                        <ContentTemplate>
+                                            <asp:Label ID="lblmsg" runat="server" Text="Application Message Center : " Font-Names="Verdana"
+                                                Font-Size="9pt" ForeColor="#606060"></asp:Label>
+
+                                            <asp:Label ID="lblErrormsg" runat="server" Font-Bold="true" Font-Names="Verdana"
+                                                Font-Size="9pt" ForeColor="red"></asp:Label>
+                                        </ContentTemplate>
+                                    </asp:UpdatePanel>
+                                    <%--<asp:Label ID="lblmsg" runat="server" Text="Application Message Center : " Font-Names="Verdana"
+                                        Font-Size="9pt" ForeColor="#606060"></asp:Label>
+                                    <asp:Label ID="lblErrormsg" runat="server" Font-Bold="true" Font-Names="Verdana"
+                                        Font-Size="9pt" ForeColor="red"></asp:Label>--%>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr valign="bottom">
+                    <td valign="top" style="width: 20%">
+                        <table style="background-color: #fff8c4; width: 184px; height: 450px;" border="0px;">
+                            <tr>
+                                <td>
+                                    <asp:DropDownList ID="ddlParentMenu" Width="184px" AutoPostBack="true" Font-Size="9pt"
+                                        runat="server" AppendDataBoundItems="true" ForeColor="#8C8A8C" OnSelectedIndexChanged="ddlParentMenu_SelectedIndexChanged"
+                                        Font-Names="Verdana">
+                                        <asp:ListItem Value="0" Text="Select Modules To Continue"></asp:ListItem>
+                                    </asp:DropDownList>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <asp:Label ID="lblFormName" runat="server" ForeColor="#B5654A" Font-Size="9pt" Font-Bold="True"
+                                        Font-Names="Verdana" Font-Underline="True"></asp:Label>
+                                </td>
+                            </tr>
+                            <tr valign="top">
+                                <td style="width: 184px; border-color: #b9bc6d; background-color: #fff8c4; height: 100%;">
+                                    <asp:Menu ID="CMen" runat="server" BackColor="#fff8c4" Width="184px" Orientation="Vertical"
+                                        OnMenuItemClick="CMen_MenuItemClick" Font-Names="Verdana" Font-Size="9pt" ForeColor="#834725"
+                                        Font-Underline="True">
+                                    </asp:Menu>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td rowspan="2" valign="top" align="left">
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                        </asp:ContentPlaceHolder>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </form>
+</body>
+</html>

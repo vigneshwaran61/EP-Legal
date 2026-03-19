@@ -1,0 +1,598 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit http://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <_PublishTargetUrl>H:\100007441\publish</_PublishTargetUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="App_Code/Utility.cs">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="bin/AjaxControlToolkit.dll">
+      <publishTime>06/23/2022 16:23:26</publishTime>
+    </File>
+    <File Include="bin/AkshPatal.dll">
+      <publishTime>06/05/2025 17:37:02</publishTime>
+    </File>
+    <File Include="bin/AkshPatal.dll.config">
+      <publishTime>06/05/2025 12:17:02</publishTime>
+    </File>
+    <File Include="bin/AkshPatal.pdb">
+      <publishTime>06/05/2025 17:37:02</publishTime>
+    </File>
+    <File Include="bin/AkshPatal.XmlSerializers.dll">
+      <publishTime>06/05/2025 12:07:37</publishTime>
+    </File>
+    <File Include="bin/App_Code.compiled">
+      <publishTime>06/05/2025 17:37:09</publishTime>
+    </File>
+    <File Include="bin/App_Code.dll">
+      <publishTime>06/05/2025 17:37:08</publishTime>
+    </File>
+    <File Include="bin/BusinessAnalysis.dll">
+      <publishTime>06/05/2025 17:10:25</publishTime>
+    </File>
+    <File Include="bin/BusinessAnalysis.pdb">
+      <publishTime>06/05/2025 17:10:25</publishTime>
+    </File>
+    <File Include="bin/BusinessObject.dll">
+      <publishTime>06/05/2025 17:10:22</publishTime>
+    </File>
+    <File Include="bin/BusinessObject.pdb">
+      <publishTime>06/05/2025 17:10:22</publishTime>
+    </File>
+    <File Include="bin/DataAccessLayer.dll">
+      <publishTime>06/05/2025 17:10:24</publishTime>
+    </File>
+    <File Include="bin/DataAccessLayer.pdb">
+      <publishTime>06/05/2025 17:10:24</publishTime>
+    </File>
+    <File Include="bin/DBHelper.dll">
+      <publishTime>08/11/2022 11:13:45</publishTime>
+    </File>
+    <File Include="bin/EPPlus.dll">
+      <publishTime>04/22/2015 16:31:02</publishTime>
+    </File>
+    <File Include="bin/ErrorLogwithPage.dll">
+      <publishTime>09/02/2021 12:47:16</publishTime>
+    </File>
+    <File Include="bin/ExceptionUtility.dll">
+      <publishTime>06/05/2025 17:10:22</publishTime>
+    </File>
+    <File Include="bin/ExceptionUtility.pdb">
+      <publishTime>06/05/2025 17:10:22</publishTime>
+    </File>
+    <File Include="bin/Interop.Microsoft.Office.Core.dll">
+      <publishTime>11/29/2022 18:14:02</publishTime>
+    </File>
+    <File Include="bin/Ionic.Zip.Reduced.dll">
+      <publishTime>09/02/2021 12:47:16</publishTime>
+    </File>
+    <File Include="bin/itextsharp.dll">
+      <publishTime>09/02/2021 12:48:48</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ApplicationBlocks.Data.DLL">
+      <publishTime>01/06/2012 20:37:28</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Office.Interop.Excel.dll">
+      <publishTime>03/10/2016 16:14:12</publishTime>
+    </File>
+    <File Include="bin/Newtonsoft.Json.Net20.dll">
+      <publishTime>09/02/2021 12:48:48</publishTime>
+    </File>
+    <File Include="bin/office.dll">
+      <publishTime>01/29/2014 21:44:34</publishTime>
+    </File>
+    <File Include="bin/XMLReader.dll">
+      <publishTime>09/02/2021 12:48:48</publishTime>
+    </File>
+    <File Include="CSS/Default.css">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="CSS/GridviewCSS.css">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="CSS/Style.css">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="CSS/Styles.css">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="CSS/StyleSheet.css">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="Documents/AwardUpdate_Template.xlsx">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="Documents/CaseStage.xlsx">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="Documents/CaseStage_Mig.xlsx">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="Documents/HearingUpdate_Template.xlsx">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="ErrorLog.txt">
+      <publishTime>10/27/2022 14:43:49</publishTime>
+    </File>
+    <File Include="excel/abc.xlsx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="excel/FinalExcel.xlsx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="ExcelExport/LinkToNoticeProcess.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Home/Authenticate.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Home/Default.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/33-1.gif">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/ajax_loader_large.gif">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/cal.gif">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/close.jpg">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/close.png">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/down-arrow.png">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/download.jpg">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/icon_download.png">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/icon_no_photo.png">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/Latestlogo.jpg">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/legal-module-logo.jpg">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/MahindraLogo.png">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/mmfsllogo.jpg">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/Process.gif">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/progress-indicator.gif">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/Signature.png">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Images/SIGNATURE_CH.BMP">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="j/app.js">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="j/jquery-1.4.1.min.js">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="j/jquery-ui.css">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="j/jquery-ui.min.js">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="j/jquery.min.js">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="j/Jqueryautocomplete.css">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="j/Jqueryautocomplete.min.css">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="j/quicksearch.js">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="j/ScrollableGridPlugin.js">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="Master/CommonSearch/Lkp_Advocate.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Master/CommonSearch/Lkp_Employee.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Master/CommonSearch/Lkp_Employee1.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Master/CommonSearch/Lkp_Employee2.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Master/CommonSearch/Lkp_Employee3.aspx">
+      <publishTime>09/11/2023 11:22:00</publishTime>
+    </File>
+    <File Include="Master/CommonSearch/Lkp_Employee4.aspx">
+      <publishTime>09/11/2023 11:21:33</publishTime>
+    </File>
+    <File Include="Master/CommonSearch/LookUp.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Master/CommonSearch/MasterSearch.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Master/CommonSearchs.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Master/Legal/AdvocateAcountLink.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Master/Legal/AdvocateBranchLink.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Master/Legal/AdvocateBranchMapping.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Master/Legal/AdvocateMaster.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Master/Legal/AdvocateMasterOld.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Master/Legal/Allegation.aspx">
+      <publishTime>12/20/2022 14:31:30</publishTime>
+    </File>
+    <File Include="Master/Legal/CaseDescription.aspx">
+      <publishTime>12/20/2022 14:31:54</publishTime>
+    </File>
+    <File Include="Master/Legal/CaseStage.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Master/Legal/ClassificationMaster.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Master/Legal/CourtBranchMapping.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Master/Legal/CourtName.aspx">
+      <publishTime>07/14/2023 06:16:14</publishTime>
+    </File>
+    <File Include="Master/Legal/CourtType.aspx">
+      <publishTime>07/14/2023 06:16:14</publishTime>
+    </File>
+    <File Include="Master/Legal/NatureProceeding.aspx">
+      <publishTime>12/20/2022 14:35:51</publishTime>
+    </File>
+    <File Include="Master/Legal/SubAdvocateLink.aspx">
+      <publishTime>08/16/2023 12:41:33</publishTime>
+    </File>
+    <File Include="Master/Legal/SubAdvocateMaster.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Master/Legal/SubAllegation.aspx">
+      <publishTime>12/20/2022 14:36:46</publishTime>
+    </File>
+    <File Include="Master/Legal/SubCaseStage.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Master/Legal/UpdateAdvocateInfo.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="MasterPage/AkshPatal.Master">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="MasterPage/LegalEmpolyee.Master">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="MasterPage/LegalMaster2.Master">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="PrecompiledApp.config">
+      <publishTime>06/05/2025 17:37:03</publishTime>
+    </File>
+    <File Include="Template/BulkContractFormat.xls">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Template/BulkContractFormat.xlsx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/CaseClosure.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/CaseRecording.aspx">
+      <publishTime>05/20/2025 15:39:26</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/HearingUpdateBulkCreation.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/HearingUpdates.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/LAAwardUpdateBulkCreation.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/LACaseRecording.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/LAHearingUpdateBulkCreation.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/LAHearingUpdateBulkCreation_MigData.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/LAHearingUpdates.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/LANewCaseStageBulkCreation.aspx">
+      <publishTime>09/09/2023 14:28:00</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/LANewCaseStageBulkCreation_MIG.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/LANewCaseStageEntry.aspx">
+      <publishTime>10/27/2022 14:43:50</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/LAOrderUpdate.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/NewCaseStageBulkCreation.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/NewCaseStageEntry.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/NonContractCase.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/NonContractCaseInformationEntry.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/OrderUpdate.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/OrderUpdateBulkCreation.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/Search.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/Search_LA.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="Transaction/CaseTracking/UploadFile.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="Transfer/TransferContract.aspx">
+      <publishTime>05/20/2025 15:22:15</publishTime>
+    </File>
+    <File Include="Transfer/TransferContractApproval.aspx">
+      <publishTime>06/19/2023 11:46:38</publishTime>
+    </File>
+    <File Include="Transfer/TransferContractStatus.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="Transfer/TransferCourtName.aspx">
+      <publishTime>06/27/2023 15:55:04</publishTime>
+    </File>
+    <File Include="Transfer/TransferCourtNameApproval.aspx">
+      <publishTime>06/27/2023 15:55:04</publishTime>
+    </File>
+    <File Include="Transfer/TransferCourtNameStatus.aspx">
+      <publishTime>06/27/2023 15:55:04</publishTime>
+    </File>
+    <File Include="UI/AdvocateBranchLink.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/BD_DN_Notices_Generation.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/BKUP_DL_Notices_Generation.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/BranchAllocationReport.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/CaseTranRpt.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/CheckUserLinks.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/ConfirmContract.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/ConfirmContract_New.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/Contract/Contract_Download.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/Contract/Contract_Upload.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/Contract/MyFiles.xls">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/Contract/test.xls">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/Contract/TestExcel">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/Contract/TestExcel %286%29.xls">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/Contract/TestExcel %287%29.xls">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/Contract/TestExcel.xls">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/ContractAllocationBranchWise_Rpt.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/ContractAllocationException.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/ContractAllocationExceptionV2.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/ContractAllocationExc_Rpt.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/ContractAllocationNew.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/ContractAllocationReport.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/DL_Notices_Generation.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/DownloadContractsNo.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/DownloadContractsNo_New.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/EmployeeBranchLink.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/EmployeeStateLink.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/frmNoticeDownload.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/LegalPortfolio.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/LegalPortfolioEntry.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/LegalPortfolioReport.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/LinkPreviuosMonthData.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/Lkp_Advocate.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/Lkp_Branch.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/Lkp_Employee.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/MonthlyProcess.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/MonthWiseBranchAlloc.aspx">
+      <publishTime>10/27/2022 14:43:51</publishTime>
+    </File>
+    <File Include="UI/Notice/CSOA.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/Notice/CSOA_Recall.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/Notice/Notice.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/Notice/PreClouser.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/Notice/Preclouser.htm">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/NoticeRequest_New.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/Notice_Generation.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/PeriodWiseReceiptReport.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/Recall Notices/Reminder Notices/Reminder Notices_201006/201301ABC.pdf">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/RecallAdminProcess.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/Report.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/SearchBasic.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/StateAllocationAuth1.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/StateAllocationAuth2.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/StateWiseContractAllocation.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/test_seq.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/UnallocatedBranchReport.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/UploadContractDetail.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/UserImage.ashx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/ValidContract.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UI/viewContractdetails.aspx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UserControl/CommonButton.ascx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="UserControl/DynamicDropdownFilter.ascx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="Web References/Sequence/Reference.map">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>06/05/2025 17:10:28</publishTime>
+    </File>
+    <File Include="WebLive.config">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="WebService.asmx">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="XML/Report.xml">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+    <File Include="XML/ReportFormat.xml">
+      <publishTime>10/27/2022 14:43:52</publishTime>
+    </File>
+  </ItemGroup>
+</Project>
